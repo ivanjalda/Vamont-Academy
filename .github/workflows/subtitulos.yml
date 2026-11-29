@@ -1,0 +1,48 @@
+name: Subtítulos en inglés de los cursos (gratis)
+
+on:
+  workflow_dispatch:
+    inputs:
+      curso:
+        description: "Curso (o «todos»)"
+        required: true
+        default: todos
+        type: choice
+        options:
+          - todos
+          - trading-course-in-spanish
+          - learn-about-the-stock-market-course-in-spanish
+          - real-estate-courses-on-the-stock-market-in-spanish
+
+permissions:
+  contents: read
+
+jobs:
+  subtitulos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        curso: [trading-course-in-spanish, learn-about-the-stock-market-course-in-spanish, real-estate-courses-on-the-stock-market-in-spanish]
+    steps:
+      - uses: actions/checkout@v4
+        if: inputs.curso == 'todos' || inputs.curso == matrix.curso
+      - uses: actions/setup-python@v5
+        if: inputs.curso == 'todos' || inputs.curso == matrix.curso
+        with:
+          python-version: "3.12"
+      - name: Herramientas (Whisper, descarga de Drive, descompresor)
+        if: inputs.curso == 'todos' || inputs.curso == matrix.curso
+        run: |
+          pip install --quiet faster-whisper gdown
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg p7zip-full p7zip-rar || true
+      - name: Crear subtítulos en español e inglés
+        if: inputs.curso == 'todos' || inputs.curso == matrix.curso
+        run: python scripts/subtitulos.py ${{ matrix.curso }}
+      - uses: actions/upload-artifact@v4
+        if: always() && (inputs.curso == 'todos' || inputs.curso == matrix.curso)
+        with:
+          name: subtitulos-${{ matrix.curso }}
+          path: _subtitulos/${{ matrix.curso }}
+          retention-days: 90
