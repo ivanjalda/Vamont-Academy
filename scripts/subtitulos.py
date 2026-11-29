@@ -50,7 +50,7 @@ def main():
     os.makedirs(src, exist_ok=True)
     os.makedirs(out, exist_ok=True)
     import gdown
-    gdown.download_folder(id=COURSES[cid], output=src, quiet=False, remaining_ok=True)
+    gdown.download_folder(id=COURSES[cid], output=src, quiet=False)
     for arc in glob.glob(os.path.join(src, "**", "*.rar"), recursive=True) + glob.glob(os.path.join(src, "**", "*.zip"), recursive=True):
         log(f"Descomprimiendo {os.path.basename(arc)}")
         subprocess.run(["7z", "x", "-y", f"-o{os.path.dirname(arc)}", arc], check=False)
