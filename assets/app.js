@@ -117,7 +117,7 @@
       '<div class="subs">' + plat("nexus", false) + plat("equity", false) + '</div></section>';
   }
   function home() {
-    return '<section class="hero"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p><div><a class="btn" href="#/s/free">' + t("cta") + '</a> <a class="btn ghost" href="#/s/book">' + t("ctaB") + '</a></div></section>' +
+    return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p><div><a class="btn" href="#/s/free">' + t("cta") + '</a> <a class="btn ghost" href="#/s/book">' + t("ctaB") + '</a></div></section>' +
       edBar() + section("free", 4) + section("book", 8) + promo() + section("guide", 8) + section("course", 6) + subs();
   }
   function product(id) {
@@ -168,6 +168,16 @@
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });
     window.scrollTo(0, 0);
   }
+  (function brandLook() {  // sello V&C en la cabecera y como icono de la pestaña
+    try {
+      var mk = document.querySelector(".brand .mark");
+      if (mk && !mk.querySelector("img")) { mk.className = "mark mark-seal"; mk.innerHTML = '<img src="assets/brand/vc-seal-96.png" alt="V&amp;C">'; }
+      var ic = document.createElement("link"); ic.rel = "icon"; ic.type = "image/png"; ic.href = "assets/brand/vc-seal-96.png";
+      document.head.appendChild(ic);
+      var ap = document.createElement("link"); ap.rel = "apple-touch-icon"; ap.href = "assets/apple-touch-icon.png";
+      document.head.appendChild(ap);
+    } catch (x) {}
+  })();
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-l]");
     if (b) { L = b.getAttribute("data-l"); ED = "auto"; try { localStorage.setItem("vl_lang", L); } catch (x) {} render(); return; }
