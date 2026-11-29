@@ -1,0 +1,37 @@
+name: Reunión semanal (ventas y servicio al alumno)
+
+on:
+  schedule:
+    - cron: "34 7 * * *"   # cada día lo comprueba; la reunión se hace una vez por semana (lunes)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academia
+  cancel-in-progress: false
+
+jobs:
+  reunion:
+    runs-on: ubuntu-latest
+    env:
+      STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reunión de dirección de la academia
+        run: python scripts/reunion.py
+      - name: Guardar el acta
+        run: |
+          git config user.name "valmont-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Academia: acta de la reunión semanal"
+          git pull --rebase -X ours || true
+          git push
