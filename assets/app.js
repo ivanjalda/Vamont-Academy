@@ -3,7 +3,7 @@
   "use strict";
   var T = {
     es: {
-      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/s/subs", "Suscripciones"]],
+      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/mercados", "Escuela de Mercados"], ["#/s/subs", "Suscripciones"]],
       hero: "Aprende a invertir en bolsa con método",
       heroSub: "Libros digitales, guías ilustradas y cursos en vídeo sobre el mercado de valores. Descarga inmediata tras el pago.",
       cta: "Empieza gratis", ctaB: "Ver libros",
@@ -28,10 +28,18 @@
       join: "Unirme", none: "Pronto habrá productos aquí.",
       thanks: "¡Gracias por tu compra!", thanksD: "Tu enlace de descarga aparece en la página de pago y en el correo de Stripe. Si tienes cualquier problema, escríbenos.",
       legal: "Aviso legal", privacy: "Privacidad", terms: "Condiciones", refunds: "Devoluciones",
-      disc: "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida."
+      disc: "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida.",
+      libT: "Biblioteca gratuita Valmont", libD: "Descarga nuestras introducciones y lee gratis capítulos completos de los libros y guías. Sin registro, sin tarjeta.",
+      readT: "Lee gratis el primer capítulo", readD: "Fragmentos reales de nuestros libros y guías, para que conozcas el método antes de comprar.",
+      read: "Leer gratis", readFrag: "Leer un fragmento gratis", sample: "Fragmento gratuito", fullT: "¿Te ha gustado? Consigue la obra completa",
+      fullD: "Continúa donde lo has dejado con la edición digital completa. Descarga inmediata tras el pago.", getFull: "Conseguir la obra completa",
+      courseFree: "Empieza gratis con la guía de este tema", downloads: "Descargas gratuitas",
+      schoolT: "Escuela de Mercados Valmont", schoolD: "El mercado de valores explicado con el rigor de las grandes escuelas de negocio: cómo funciona, quién lo mueve y cómo empezar con método.",
+      schoolCta: "Entrar en la Escuela de Mercados",
+      waT: "¿Dudas? Escríbenos por WhatsApp"
     },
     en: {
-      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/s/subs", "Subscriptions"]],
+      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/s/subs", "Subscriptions"]],
       hero: "Learn to invest in the stock market with a method",
       heroSub: "Digital books, illustrated guides and video courses on the stock market. Instant download after payment.",
       cta: "Start free", ctaB: "See books",
@@ -56,10 +64,20 @@
       join: "Join", none: "Products coming soon.",
       thanks: "Thank you for your purchase!", thanksD: "Your download link is shown on the payment page and in the Stripe email. If anything goes wrong, write to us.",
       legal: "Legal notice", privacy: "Privacy", terms: "Terms", refunds: "Refunds",
-      disc: "Educational content. Not personalised financial advice. Investing involves risk of loss."
+      disc: "Educational content. Not personalised financial advice. Investing involves risk of loss.",
+      libT: "The Valmont free library", libD: "Download our introductions and read full chapters of our books and guides for free. No sign-up, no card.",
+      readT: "Read the first chapter free", readD: "Real excerpts from our books and guides, so you can get to know the method before you buy.",
+      read: "Read free", readFrag: "Read a free excerpt", sample: "Free excerpt", fullT: "Enjoyed it? Get the complete edition",
+      fullD: "Pick up where you left off with the full digital edition. Instant download after payment.", getFull: "Get the complete edition",
+      courseFree: "Start free with the guide on this topic", downloads: "Free downloads",
+      schoolT: "Valmont Markets School", schoolD: "The stock market explained with the rigour of the great business schools: how it works, who moves it and how to start with a method.",
+      schoolCta: "Enter the Markets School",
+      waT: "Questions? Message us on WhatsApp"
     }
   };
-  var L = "es", CAT = { products: [], links: {} }, ED = "auto";
+  var L = "es", CAT = { products: [], links: {} }, ED = "auto", MU = {};
+  /* cursos en vídeo -> guía gratuita del mismo tema */
+  var COURSE_GUIDE = { "trading-course-in-spanish": "complete-trading-guide-spanish-version", "learn-about-the-stock-market-course-in-spanish": "get-to-know-the-stock-market-spanish-version", "real-estate-courses-on-the-stock-market-in-spanish": "guide-to-real-estate-on-the-stock-market", "real-estate-guide-to-the-stock-market-english-version-digital": "real-estate-guide-to-the-stock-market-english-version-digital" };
   try { L = localStorage.getItem("vl_lang") || ((navigator.language || "es").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
   if (/[?&]lang=en/.test(location.search)) L = "en";
   function t(k) { return T[L][k]; }
@@ -116,9 +134,47 @@
     return '<section class="promo"><div class="promo-t"><span class="tag">Valmont &amp; Co. · Partners</span><h2>' + t("promoT") + '</h2><p>' + t("promoD") + '</p></div>' +
       '<div class="subs">' + plat("nexus", false) + plat("equity", false) + '</div></section>';
   }
+  function byId(id) { return CAT.products.filter(function (x) { return x.id === id; })[0]; }
+  function readCard(p) {
+    var img = p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '<div class="ph">V</div>';
+    return '<a class="card rc" href="#/m/' + esc(p.id) + '">' + img + '<span class="flag">' + (p.lang || "es").toUpperCase() + '</span><span class="ribbon">' + t("sample") + '</span>' +
+      '<h3>' + esc(p.title) + '</h3><div class="price">' + t("read") + ' →</div></a>';
+  }
+  function readList() {
+    return CAT.products.filter(function (p) {
+      if (!MU[p.id]) return false;
+      if (ED === "all") return true;
+      return p.lang === (ED === "auto" ? L : ED);
+    });
+  }
+  function readSection(limit) {
+    var items = readList(); if (limit) items = items.slice(0, limit);
+    if (!items.length) return "";
+    return '<section class="sec"><div class="sec-h"><h2>' + t("readT") + '</h2><p>' + t("readD") + '</p></div><div class="grid">' + items.map(readCard).join("") + '</div></section>';
+  }
+  function freePage() {
+    return '<section class="lib-hero"><img src="assets/brand/vc-seal.png" alt="Valmont &amp; Co." class="lib-seal"><div><span class="tag">Valmont &amp; Co.</span><h1>' + t("libT") + '</h1><p>' + t("libD") + '</p></div></section>' +
+      edBar() + readSection() + section("free") + schoolTeaser();
+  }
+  function sample(id) {
+    var p = byId(id);
+    if (!p || !MU[id]) return freePage();
+    var img = p.images && p.images[0] ? '<img src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '<div class="ph big">V</div>';
+    var buy = p.pay_url ? '<a class="btn" href="' + esc(p.pay_url) + '">' + t("getFull") + ' · ' + money(p.price_usd) + '</a>' : '<a class="btn" href="#/p/' + esc(p.id) + '">' + t("getFull") + '</a>';
+    return '<a class="back" href="#/s/free">' + t("back") + '</a><article class="reader"><aside class="r-side"><div class="r-cover">' + img + '</div>' +
+      '<span class="flag">' + (p.lang || "es").toUpperCase() + '</span><h1>' + esc(p.title) + '</h1>' + buy + '<p class="muted small">' + t("instant") + '</p></aside>' +
+      '<div class="r-main"><div class="r-head"><img src="assets/brand/vc-seal-96.png" alt="V&amp;C"><span>' + t("sample") + ' · Valmont &amp; Co.</span></div>' +
+      '<div class="r-text">' + MU[id] + '</div>' +
+      '<div class="r-end"><img src="assets/brand/vc-seal-96.png" alt="V&amp;C"><h2>' + t("fullT") + '</h2><p>' + t("fullD") + '</p>' + buy + '</div>' +
+      '<p class="muted small">' + t("disc") + '</p></div></article>' + promo();
+  }
+  function schoolTeaser() {
+    return '<section class="school-t"><div><span class="tag">' + (L === "es" ? "Nuevo" : "New") + '</span><h2>' + t("schoolT") + '</h2><p>' + t("schoolD") + '</p><a class="btn" href="#/mercados">' + t("schoolCta") + ' →</a></div>' +
+      '<div class="school-clock" id="mini-clock"></div></section>';
+  }
   function home() {
     return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p><div><a class="btn" href="#/s/free">' + t("cta") + '</a> <a class="btn ghost" href="#/s/book">' + t("ctaB") + '</a></div></section>' +
-      edBar() + section("free", 4) + section("book", 8) + promo() + section("guide", 8) + section("course", 6) + subs();
+      edBar() + section("free", 4) + readSection(4) + section("book", 8) + promo() + schoolTeaser() + section("guide", 8) + section("course", 6) + subs();
   }
   function product(id) {
     var p = CAT.products.filter(function (x) { return x.id === id; })[0];
@@ -132,6 +188,8 @@
     if (p.kind === "free" && p.free_url) act = '<a class="btn" target="_blank" rel="noopener" href="' + esc(p.free_url) + '">' + t("get") + '</a>';
     else if (p.pay_url) act = '<a class="btn" href="' + esc(p.pay_url) + '">' + t("buy") + ' · ' + money(p.price_usd) + '</a><p class="muted small">' + t("instant") + '</p>';
     else act = '<span class="btn off">' + t("soon") + '</span>';
+    if (MU[p.id]) act += ' <a class="btn ghost" href="#/m/' + esc(p.id) + '">' + t("readFrag") + '</a>';
+    else if (COURSE_GUIDE[p.id] && MU[COURSE_GUIDE[p.id]]) act += ' <a class="btn ghost" href="#/m/' + esc(COURSE_GUIDE[p.id]) + '">' + t("courseFree") + '</a>';
     if (p.amazon_url || (CAT.amazon && p.kind === "book")) act += ' <a class="btn ghost" target="_blank" rel="noopener" href="' + esc(p.amazon_url || CAT.amazon) + '">' + t("amazon") + '</a>';
     return '<a class="back" href="#/">' + t("back") + '</a><article class="prod"><div class="gal">' + (gal || '<div class="ph big">V</div>') + '</div><div class="info">' +
       '<span class="flag">' + (p.kind === "course" ? "ES" : (p.lang || "es").toUpperCase()) + '</span><h1>' + esc(p.title) + '</h1>' +
@@ -156,14 +214,17 @@
     var h = location.hash || "#/", m;
     var html;
     if ((m = h.match(/^#\/p\/(.+)$/))) html = product(decodeURIComponent(m[1]));
-    else if ((m = h.match(/^#\/s\/(\w+)$/))) html = m[1] === "subs" ? subs() : edBar() + section(m[1]) + (m[1] === "free" ? "" : promo());
+    else if ((m = h.match(/^#\/m\/(.+)$/))) html = sample(decodeURIComponent(m[1]));
+    else if (h === "#/mercados") html = window.VMSchool ? window.VMSchool.page(L) : home();
+    else if ((m = h.match(/^#\/s\/(\w+)$/))) html = m[1] === "subs" ? subs() : m[1] === "free" ? freePage() : edBar() + section(m[1]) + promo();
     else if ((m = h.match(/^#\/l\/(\w+)$/))) html = legal(m[1]);
     else if (h === "#/gracias") html = '<section class="hero"><h1>' + t("thanks") + '</h1><p>' + t("thanksD") + '</p></section>';
     else html = home();
     $("app").innerHTML = html;
+    if (window.VMSchool) window.VMSchool.mount(L);
     $("nav").innerHTML = t("nav").map(function (n) { return '<a href="' + n[0] + '">' + n[1] + '</a>'; }).join("");
     $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="#/l/' + k + '">' + t(k) + '</a>'; }).join(" · ") +
-      '</div><p>' + t("disc") + '</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
+      '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
     document.documentElement.lang = L;
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });
     window.scrollTo(0, 0);
@@ -185,6 +246,7 @@
     if (d) { ED = d.getAttribute("data-ed"); render(); }
   });
   window.addEventListener("hashchange", render);
+  var muP = fetch("data/muestras.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (m) { MU = m || {}; }).catch(function () {});
   fetch("data/catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); })
-    .then(function (c) { CAT = c; render(); }).catch(function () { render(); });
+    .then(function (c) { CAT = c; return muP; }).then(render).catch(function () { render(); });
 })();
