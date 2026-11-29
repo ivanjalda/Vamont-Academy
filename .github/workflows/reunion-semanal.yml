@@ -1,4 +1,4 @@
-name: Reunión semanal (ventas y servicio al alumno)
+name: Reunión semanal e informe diario (ventas y servicio al alumno)
 
 on:
   schedule:
@@ -27,6 +27,10 @@ jobs:
           python-version: "3.12"
       - name: Reunión de dirección de la academia
         run: python scripts/reunion.py
+      - name: Informe diario por Telegram
+        env:
+          INFORME_YA: "1"
+        run: python scripts/informe_diario.py
       - name: Guardar el acta
         run: |
           git config user.name "valmont-bot"
