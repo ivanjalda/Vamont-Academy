@@ -101,6 +101,10 @@ def main():
     if not tg_ready():
         log("Sin TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID.")
         return 0
+    try:
+        telegram("deleteWebhook")
+    except Exception:
+        pass
     st = load_json("telegram_valmont.json", {"offset": 0})
     res = telegram("getUpdates", {"offset": st.get("offset", 0), "timeout": 0}) or {}
     chat_ok = str(env("TELEGRAM_CHAT_ID"))
