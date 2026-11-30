@@ -2,8 +2,15 @@ name: Academia (copia de Shopify, cobros, ventas y web)
 
 on:
   schedule:
-    - cron: "23 * * * *"   # cada hora (publica en redes solo 2 veces al día)
+    - cron: "23 * * * *"   # cada hora (publica en redes 2 veces al día: 13:00 y 20:00 de Madrid)
   workflow_dispatch:
+    inputs:
+      publicar_ahora:
+        description: "Publicar una pieza ahora mismo"
+        required: false
+        default: "no"
+        type: choice
+        options: ["no", "video", "leccion"]
   push:
     paths:
       - "data/config.json"
@@ -26,6 +33,11 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,9 +49,9 @@ jobs:
         run: |
           pip install --quiet pillow
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - name: Redes sociales (2 publicaciones al día con el logo de Valmont)
+      - name: Contenido diario (13:00 vídeo y 20:00 lección) en TikTok, Instagram, Facebook, Threads y Telegram
         continue-on-error: true
-        run: python scripts/meta_publisher.py
+        run: python scripts/contenido_diario.py ${{ (inputs.publicar_ahora == 'video' || inputs.publicar_ahora == 'leccion') && format('--ahora {0}', inputs.publicar_ahora) || '' }}
       - name: Guardar cambios
         run: |
           git config user.name "valmont-bot"
