@@ -9,6 +9,7 @@ on:
     - cron: "7 19 * * *"
     - cron: "37 19 * * *"
     - cron: "52 20 * * *"
+    - cron: "41 */2 * * *"   # cada 2 horas: publica lo que ya tiene tu visto bueno o lleva 24 h esperando
   workflow_dispatch:
     inputs:
       publicar_ahora:
@@ -54,7 +55,7 @@ jobs:
         run: |
           git config user.name "valmont-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/contenido_diario.json || true
+          git add data/contenido_diario.json data/aprobaciones.json || true
           git diff --cached --quiet || git commit -m "Redes: pieza del día publicada"
           git pull --rebase -X ours || true
           git push || true
