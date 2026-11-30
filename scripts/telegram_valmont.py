@@ -110,6 +110,18 @@ def main():
     chat_ok = str(env("TELEGRAM_CHAT_ID"))
     for u in res.get("result", []):
         st["offset"] = u["update_id"] + 1
+        cq = u.get("callback_query") or {}
+        if cq.get("data", "").startswith(("vpub:", "vno:")):   # botones del visto bueno de redes
+            act, iid = cq["data"].split(":", 1)
+            ap = load_json("aprobaciones.json", {})
+            ap[iid] = "pub" if act == "vpub" else "no"
+            save_json("aprobaciones.json", ap)
+            try:
+                telegram("answerCallbackQuery", {"callback_query_id": cq["id"],
+                                                 "text": "✅ Se publica en el próximo turno" if act == "vpub" else "❌ No se publicará"})
+            except Exception:
+                pass
+            continue
         msg = u.get("message") or {}
         if str((msg.get("chat") or {}).get("id")) != chat_ok:
             continue

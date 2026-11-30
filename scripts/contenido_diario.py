@@ -12,7 +12,8 @@ Publica donde haya llave:
   META_PAGE_TOKEN                                        → Instagram + Facebook
   THREADS_TOKEN                                          → Threads
   TIKTOK_CLIENT_KEY + TIKTOK_CLIENT_SECRET + TIKTOK_REFRESH_TOKEN → TikTok
-Y SIEMPRE te manda la pieza terminada por Telegram (lista para subir con un toque si falta alguna llave).
+Antes de publicar te manda la pieza por Telegram con dos botones (✅ Publicar ya / ❌ No publicar);
+si no contestas en 24 horas, se publica sola.
 Lo publicado se guarda en data/contenido_diario.json (nunca repite la misma lección ni el mismo producto seguido).
 """
 
@@ -481,6 +482,119 @@ def telegram_piece(kind, path, cap, summary):
         log(f"Telegram no aceptó la pieza: {str(e)[:150]}")
 
 
+# ------------------------------------------------------------------ visto bueno por Telegram
+APPROVALS = "aprobaciones.json"
+WAIT_HOURS = 24
+
+
+def ask_approval(item, files):
+    """Manda la pieza por Telegram con dos botones: publicar ya / no publicar."""
+    if not tg_ready():
+        return False
+    kb = json.dumps({"inline_keyboard": [[{"text": "✅ Publicar ya", "callback_data": f"vpub:{item['id']}"},
+                                          {"text": "❌ No publicar", "callback_data": f"vno:{item['id']}"}]]})
+    head = (f"✦ Valmont · {item['summary']}\n"
+            f"Para Facebook, Instagram, Threads y TikTok. Si no contestas en {WAIT_HOURS} h, se publica sola.\n\n")
+    ok = False
+    for kind, path in files:
+        try:
+            last = kind == files[-1][0] and path == files[-1][1]
+            fields = {"chat_id": env("TELEGRAM_CHAT_ID"), "caption": (head + item["caption"])[:1000]}
+            if last:
+                fields["reply_markup"] = kb
+            telegram("sendVideo" if kind == "video" else "sendPhoto", fields,
+                     {"video" if kind == "video" else "photo": path})
+            ok = True
+        except Exception as e:
+            log(f"Telegram no aceptó la pieza: {str(e)[:150]}")
+    return ok
+
+
+def read_decisions():
+    """Respuestas a los botones: las que guardó el asistente y las que aún esperan en Telegram."""
+    dec = dict(load_json(APPROVALS, {}))
+    if tg_ready():
+        try:
+            st = load_json("telegram_valmont.json", {"offset": 0})
+            res = telegram("getUpdates", {"offset": st.get("offset", 0), "timeout": 0,
+                                          "allowed_updates": json.dumps(["message", "callback_query"])}) or {}
+            for u in res.get("result", []):
+                cq = u.get("callback_query") or {}
+                data = cq.get("data", "")
+                if data.startswith(("vpub:", "vno:")):
+                    act, iid = data.split(":", 1)
+                    dec[iid] = "pub" if act == "vpub" else "no"
+                    try:
+                        telegram("answerCallbackQuery", {"callback_query_id": cq["id"],
+                                                         "text": "✅ Se publica ahora" if act == "vpub" else "❌ No se publicará"})
+                    except Exception:
+                        pass
+        except Exception as e:
+            log(f"No pude leer las respuestas de Telegram: {str(e)[:120]}")
+    return dec
+
+
+def fetch(url, path):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "valmont-bot"}), timeout=180) as r:
+        open(path, "wb").write(r.read())
+    return path
+
+
+def publish_item(item, state):
+    tmp = tempfile.mkdtemp(prefix="pub_")
+    res = {"slot": item["slot"], "kind": item["kind"], "decision": item.get("decision", "")}
+    cap = item["caption"]
+    if item["kind"] == "leccion":
+        photo = fetch(item["urls"]["photo"], os.path.join(tmp, "leccion.jpg"))
+        video = fetch(item["urls"]["video"], os.path.join(tmp, "leccion.mp4"))
+        res.update(meta_publish("photo", photo, cap))
+        res.update(threads_publish("photo", item["urls"]["photo"], cap))
+        res.update(tiktok_publish(video, tiktok_title(cap), state))
+    else:
+        video = fetch(item["urls"]["video"], os.path.join(tmp, "valmont.mp4"))
+        res.update(meta_publish("video", video, cap))
+        res.update(threads_publish("video", item["urls"]["video"], cap))
+        res.update(tiktok_publish(video, tiktok_title(cap), state))
+    ok = [n for n, k in (("Instagram", "instagram"), ("Facebook", "facebook"), ("Threads", "threads"), ("TikTok", "tiktok"))
+          if res.get(k) and not str(res.get(k)).startswith("sin ")]
+    errs = {k: v for k, v in res.items() if k.endswith("_error")}
+    missing = [v for k, v in res.items() if k in ("meta", "threads", "tiktok") and str(v).startswith("sin ")]
+    why = "con tu visto bueno" if item.get("decision") == "pub" else f"sin respuesta en {WAIT_HOURS} h"
+    msg = f"✦ Valmont · {item['summary']} ({why}): publicado en {', '.join(ok) if ok else 'ninguna red todavía'}."
+    if missing:
+        msg += "\nFaltan llaves para: " + "; ".join(missing) + "."
+    if errs:
+        msg += "\n" + "\n".join(f"• {k.replace('_error', '')}: {v[:160]}" for k, v in errs.items())
+    if res.get("tiktok_note"):
+        msg += f"\n• TikTok: {res['tiktok_note']}"
+    notify(msg)
+    log(json.dumps(res, ensure_ascii=False))
+    return res
+
+
+def process_pending(state):
+    pend = state.get("pending", [])
+    if not pend:
+        return
+    dec = read_decisions()
+    now = time.time()
+    keep = []
+    for it in pend:
+        d = dec.get(it["id"])
+        if d == "no":
+            state["log"] = (state.get("log", []) + [{"slot": it["slot"], "kind": it["kind"], "decision": "rechazada"}])[-120:]
+            notify(f"✦ Valmont · {it['summary']}: no se publica, como has pedido.")
+            continue
+        if d == "pub" or now - it["created"] >= WAIT_HOURS * 3600:
+            it["decision"] = d or "auto"
+            state["log"] = (state.get("log", []) + [publish_item(it, state)])[-120:]
+            continue
+        keep.append(it)
+    state["pending"] = keep
+    used = {it["id"] for it in pend}
+    save_json(APPROVALS, {k: v for k, v in dec.items() if k not in used or k in {i["id"] for i in keep}})
+
+
 # ------------------------------------------------------------------ principal
 def current_slot(now_utc):
     madrid = now_utc + timedelta(hours=1)   # Madrid en invierno (UTC+1)
@@ -493,23 +607,10 @@ def current_slot(now_utc):
     return f"{madrid:%Y-%m-%d}-{h}", SLOTS_MADRID[h], madrid
 
 
-def main():
-    force = "--ahora" in sys.argv
-    now = datetime.now(timezone.utc)
-    slot, kind, madrid = current_slot(now)
-    state = load_json(STATE_FILE, {"done": [], "lessons": [], "products": [], "log": []})
-    if force:
-        kind = sys.argv[sys.argv.index("--ahora") + 1] if len(sys.argv) > sys.argv.index("--ahora") + 1 else "leccion"
-        slot = f"manual-{now:%Y%m%d%H%M}"
-    if not slot:
-        log(f"Aún no toca publicar (son las {madrid:%H:%M} en Madrid).")
-        return 0
-    if slot in state["done"]:
-        log(f"El turno {slot} ya está hecho.")
-        return 0
+def create_item(slot, kind, state):
     rng = random.Random(slot)
     tmp = tempfile.mkdtemp(prefix="valmont_")
-    result = {"slot": slot, "kind": kind}
+    iid = slot.replace(":", "").replace(" ", "")
     if kind == "leccion":
         used = state.get("lessons", [])[-(len(LESSONS) - 1):]
         idx = rng.choice([i for i in range(len(LESSONS)) if i not in used] or list(range(len(LESSONS))))
@@ -519,13 +620,10 @@ def main():
         photo = os.path.join(tmp, "leccion.jpg")
         lesson_card(lesson, "es").save(photo, "JPEG", quality=93)
         video = lesson_video(lesson, os.path.join(tmp, "leccion.mp4"))
-        result["lesson"] = lesson[0]
-        result.update(meta_publish("photo", photo, cap))
-        result.update(threads_publish("photo", host_public(photo, f"{slot}-leccion.jpg"), cap))
-        result.update(tiktok_publish(video, tiktok_title(cap), state))
-        summary = f"Lección del día: {lesson[0].capitalize()}"
-        telegram_piece("photo", photo, cap, summary)
-        telegram_piece("video", video, tiktok_title(cap), summary + " (vídeo para TikTok)")
+        item = {"id": iid, "slot": slot, "kind": kind, "caption": cap, "created": time.time(),
+                "summary": f"Lección del día: {lesson[0].capitalize()}",
+                "urls": {"photo": host_public(photo, f"{iid}-leccion.jpg"), "video": host_public(video, f"{iid}-leccion.mp4")}}
+        files = [("photo", photo), ("video", video)]
     else:
         cat = [p for p in load_json("catalog.json", {"products": []}).get("products", [])
                if p.get("images") and p.get("kind") in ("book", "guide", "course")]
@@ -543,27 +641,38 @@ def main():
         state["products"] = (state.get("products", []) + [p["id"] for p in items])[-60:]
         cap = product_caption(items)
         video = product_video(items, os.path.join(tmp, "valmont.mp4"), slot)
-        result["ids"] = [p["id"] for p in items]
-        result.update(meta_publish("video", video, cap))
-        result.update(threads_publish("video", host_public(video, f"{slot}-video.mp4"), cap))
-        result.update(tiktok_publish(video, tiktok_title(cap), state))
-        telegram_piece("video", video, cap, "Vídeo del día")
-    state["done"] = (state["done"] + [slot])[-200:]
-    state["log"] = (state.get("log", []) + [result])[-120:]
+        item = {"id": iid, "slot": slot, "kind": kind, "caption": cap, "created": time.time(),
+                "summary": "Vídeo del día", "urls": {"video": host_public(video, f"{iid}-video.mp4")}}
+        files = [("video", video)]
+    if not all(item["urls"].values()):
+        log("Sin copia pública de la pieza: se publica directamente.")
+        item["decision"] = "auto"
+        ask_approval(item, files)
+        return publish_item(item, state)
+    if not ask_approval(item, files):
+        item["decision"] = "auto"
+        return publish_item(item, state)
+    state.setdefault("pending", []).append(item)
+    return {"slot": slot, "kind": kind, "estado": "esperando tu visto bueno en Telegram"}
+
+
+def main():
+    force = "--ahora" in sys.argv
+    now = datetime.now(timezone.utc)
+    slot, kind, madrid = current_slot(now)
+    state = load_json(STATE_FILE, {"done": [], "lessons": [], "products": [], "log": [], "pending": []})
+    process_pending(state)                     # 1) lo que ya tiene respuesta o lleva 24 h esperando
+    if force:
+        kind = sys.argv[sys.argv.index("--ahora") + 1] if len(sys.argv) > sys.argv.index("--ahora") + 1 else "leccion"
+        slot = f"manual-{now:%Y%m%d%H%M}"
+    if slot and slot not in state["done"]:     # 2) la pieza nueva del turno
+        res = create_item(slot, kind, state)
+        state["done"] = (state["done"] + [slot])[-200:]
+        state["log"] = (state.get("log", []) + [res])[-120:]
+        log(json.dumps(res, ensure_ascii=False))
+    else:
+        log(f"Sin pieza nueva ahora (son las {madrid:%H:%M} en Madrid).")
     save_json(STATE_FILE, state)
-    ok = [n for n, k in (("Instagram", "instagram"), ("Facebook", "facebook"), ("Threads", "threads"), ("TikTok", "tiktok"))
-          if result.get(k) and not str(result.get(k)).startswith("sin ")]
-    errs = {k: v for k, v in result.items() if k.endswith("_error")}
-    missing = [v for k, v in result.items() if k in ("meta", "threads", "tiktok") and str(v).startswith("sin ")]
-    msg = f"✦ Valmont ({'vídeo' if kind == 'video' else 'lección'}): publicado en {', '.join(ok) if ok else 'ninguna red todavía'}."
-    if missing:
-        msg += "\nPara publicar solo en todas las redes faltan: " + "; ".join(missing) + ". Te he mandado la pieza aquí para subirla."
-    if errs:
-        msg += "\n" + "\n".join(f"• {k.replace('_error', '')}: {v[:160]}" for k, v in errs.items())
-    if result.get("tiktok_note"):
-        msg += f"\n• TikTok: {result['tiktok_note']}"
-    notify(msg)
-    log(json.dumps(result, ensure_ascii=False))
     return 0
 
 
