@@ -1,0 +1,60 @@
+name: Redes de Valmont (contenido diario a las 13:00 y 20:00)
+
+# Horas fijas (más fiables que «cada hora»): cada turno tiene 3 intentos; si uno ya publicó, los demás no repiten.
+on:
+  schedule:
+    - cron: "7 12 * * *"
+    - cron: "37 12 * * *"
+    - cron: "52 13 * * *"
+    - cron: "7 19 * * *"
+    - cron: "37 19 * * *"
+    - cron: "52 20 * * *"
+  workflow_dispatch:
+    inputs:
+      publicar_ahora:
+        description: "Publicar una pieza ahora mismo"
+        required: false
+        default: "no"
+        type: choice
+        options: ["no", "video", "leccion"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academia
+  cancel-in-progress: false
+
+jobs:
+  redes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Herramientas para fotos y vídeos
+        run: |
+          pip install --quiet pillow
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Crear y publicar la pieza del día
+        run: python scripts/contenido_diario.py ${{ (inputs.publicar_ahora == 'video' || inputs.publicar_ahora == 'leccion') && format('--ahora {0}', inputs.publicar_ahora) || '' }}
+      - name: Guardar lo publicado
+        if: always()
+        run: |
+          git config user.name "valmont-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/contenido_diario.json || true
+          git diff --cached --quiet || git commit -m "Redes: pieza del día publicada"
+          git pull --rebase -X ours || true
+          git push || true
