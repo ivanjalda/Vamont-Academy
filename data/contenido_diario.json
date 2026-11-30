@@ -1,0 +1,23 @@
+{
+  "done": [
+    "manual-202611301624"
+  ],
+  "lessons": [],
+  "products": [
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
+    "real-estate-guide-to-the-stock-market-english-version-digital"
+  ],
+  "log": [
+    {
+      "slot": "manual-202611301624",
+      "kind": "video",
+      "ids": [
+        "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
+        "real-estate-guide-to-the-stock-market-english-version-digital"
+      ],
+      "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    }
+  ]
+}
