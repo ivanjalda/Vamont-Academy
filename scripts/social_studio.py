@@ -171,8 +171,26 @@ def card_valmont(img, title, kicker="THE VALMONT LIBRARY"):
     shadow(can, p, (W - p.width) // 2, 245 + (780 - p.height) // 2, strength=200, blur=34, dy=30)
     d = ImageDraw.Draw(can)
     spaced(d, (W / 2, 1105), kicker.upper(), f(SANS, 18, 600), gold, 6)
-    t = (title or "")[:60]
-    d.text((W / 2, 1170), t, font=f(SERIF, 40), fill=ivory, anchor="mm")
+    # título entero, en una o dos líneas y del tamaño justo para que nunca se corte
+    t = (title or "").strip()
+    size, lines = 40, [t]
+    for size in (40, 36, 32, 28):
+        fnt = f(SERIF, size)
+        words, lines, cur = t.split(), [], ""
+        for w in words:
+            nxt = (cur + " " + w).strip()
+            if d.textlength(nxt, font=fnt) <= W - 160:
+                cur = nxt
+            else:
+                lines.append(cur)
+                cur = w
+        lines.append(cur)
+        if len(lines) <= 2:
+            break
+    lines = lines[:2]
+    y0 = 1170 if len(lines) == 1 else 1150
+    for i, ln in enumerate(lines):
+        d.text((W / 2, y0 + i * (size + 10)), ln, font=f(SERIF, size), fill=ivory, anchor="mm")
     d.text((W / 2, 1250), "valmontco.com", font=f(SANS, 20, 400), fill=(147, 160, 184), anchor="mm")
     return can.convert("RGB")
 
