@@ -415,8 +415,13 @@ def host_public(path, name):
             sha = call(f"{api_base}/git/ref/heads/main")["object"]["sha"]
             call(f"{api_base}/git/refs", {"ref": "refs/heads/redes", "sha": sha}, "POST")
         rel = f"redes/{name}"
-        call(f"{api_base}/contents/{rel}", {"message": f"Pieza de redes {name}", "branch": "redes",
-                                           "content": base64.b64encode(open(path, "rb").read()).decode()}, "PUT")
+        body = {"message": f"Pieza de redes {name}", "branch": "redes",
+                "content": base64.b64encode(open(path, "rb").read()).decode()}
+        try:   # si ya existe un archivo con ese nombre, se sustituye
+            body["sha"] = call(f"{api_base}/contents/{rel}?ref=redes")["sha"]
+        except Exception:
+            pass
+        call(f"{api_base}/contents/{rel}", body, "PUT")
         return f"https://raw.githubusercontent.com/{repo}/redes/{rel}"
     except Exception as e:
         log(f"No pude guardar la copia pública: {str(e)[:150]}")
@@ -534,7 +539,11 @@ def read_decisions():
     return dec
 
 
-def fetch(url, path):
+def fetch(url, path, local=None):
+    if not url:   # sin copia pública: se usa el archivo recién creado
+        if local and os.path.exists(local):
+            return local
+        raise RuntimeError("la pieza no tiene copia pública ni archivo local")
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "valmont-bot"}), timeout=180) as r:
         open(path, "wb").write(r.read())
     return path
@@ -545,13 +554,14 @@ def publish_item(item, state):
     res = {"slot": item["slot"], "kind": item["kind"], "decision": item.get("decision", "")}
     cap = item["caption"]
     if item["kind"] == "leccion":
-        photo = fetch(item["urls"]["photo"], os.path.join(tmp, "leccion.jpg"))
-        video = fetch(item["urls"]["video"], os.path.join(tmp, "leccion.mp4"))
+        loc = item.get("local", {})
+        photo = fetch(item["urls"]["photo"], os.path.join(tmp, "leccion.jpg"), loc.get("photo"))
+        video = fetch(item["urls"]["video"], os.path.join(tmp, "leccion.mp4"), loc.get("video"))
         res.update(meta_publish("photo", photo, cap))
         res.update(threads_publish("photo", item["urls"]["photo"], cap))
         res.update(tiktok_publish(video, tiktok_title(cap), state))
     else:
-        video = fetch(item["urls"]["video"], os.path.join(tmp, "valmont.mp4"))
+        video = fetch(item["urls"]["video"], os.path.join(tmp, "valmont.mp4"), item.get("local", {}).get("video"))
         res.update(meta_publish("video", video, cap))
         res.update(threads_publish("video", item["urls"]["video"], cap))
         res.update(tiktok_publish(video, tiktok_title(cap), state))
@@ -645,8 +655,11 @@ def create_item(slot, kind, state):
     if not all(item["urls"].values()):
         log("Sin copia pública de la pieza: se publica directamente.")
         item["decision"] = "auto"
+        item["local"] = dict(files)
         ask_approval(item, files)
-        return publish_item(item, state)
+        res = publish_item(item, state)
+        item.pop("local", None)
+        return res
     if not ask_approval(item, files):
         item["decision"] = "auto"
         return publish_item(item, state)
