@@ -597,14 +597,12 @@ def process_pending(state):
 
 # ------------------------------------------------------------------ principal
 def current_slot(now_utc):
+    """Devuelve TODOS los turnos de hoy que ya han pasado (para recuperar los perdidos)."""
     madrid = now_utc + timedelta(hours=1)   # Madrid en invierno (UTC+1)
     if 3 < madrid.month < 10 or (madrid.month == 3 and madrid.day >= 29) or (madrid.month == 10 and madrid.day < 25):
         madrid = now_utc + timedelta(hours=2)  # horario de verano aproximado
-    passed = [h for h in sorted(SLOTS_MADRID) if h <= madrid.hour]
-    if not passed:
-        return None, None, madrid
-    h = passed[-1]
-    return f"{madrid:%Y-%m-%d}-{h}", SLOTS_MADRID[h], madrid
+    passed = [(f"{madrid:%Y-%m-%d}-{h}", SLOTS_MADRID[h]) for h in sorted(SLOTS_MADRID) if h <= madrid.hour]
+    return passed, madrid
 
 
 def create_item(slot, kind, state):
@@ -659,19 +657,33 @@ def create_item(slot, kind, state):
 def main():
     force = "--ahora" in sys.argv
     now = datetime.now(timezone.utc)
-    slot, kind, madrid = current_slot(now)
+    slots, madrid = current_slot(now)
     state = load_json(STATE_FILE, {"done": [], "lessons": [], "products": [], "log": [], "pending": []})
+    for k in ("done", "lessons", "products", "log", "pending"):
+        state.setdefault(k, [])
     process_pending(state)                     # 1) lo que ya tiene respuesta o lleva 24 h esperando
+    save_json(STATE_FILE, state)
     if force:
         kind = sys.argv[sys.argv.index("--ahora") + 1] if len(sys.argv) > sys.argv.index("--ahora") + 1 else "leccion"
-        slot = f"manual-{now:%Y%m%d%H%M}"
-    if slot and slot not in state["done"]:     # 2) la pieza nueva del turno
-        res = create_item(slot, kind, state)
-        state["done"] = (state["done"] + [slot])[-200:]
-        state["log"] = (state.get("log", []) + [res])[-120:]
-        log(json.dumps(res, ensure_ascii=False))
-    else:
+        slots = [(f"manual-{now:%Y%m%d%H%M}", kind)]
+    todo = [(sl, kd) for sl, kd in slots if sl not in state["done"]]
+    if not todo:
         log(f"Sin pieza nueva ahora (son las {madrid:%H:%M} en Madrid).")
+    for slot, kind in todo:                    # 2) todas las piezas de hoy que falten
+        try:
+            res = create_item(slot, kind, state)
+        except Exception as e:
+            res = {"slot": slot, "error": str(e)[:300]}
+            log(f"Error creando {slot}: {e}")
+            try:
+                notify(f"⚠️ Valmont redes: no se pudo crear la pieza {slot}. Se reintenta en la próxima vuelta.")
+            except Exception:
+                pass
+            continue
+        state["done"] = (state["done"] + [slot])[-200:]
+        state["log"] = (state["log"] + [res])[-120:]
+        log(json.dumps(res, ensure_ascii=False))
+        save_json(STATE_FILE, state)           # se guarda tras cada pieza
     save_json(STATE_FILE, state)
     return 0
 
