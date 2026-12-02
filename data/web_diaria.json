@@ -16,6 +16,18 @@
         "destacado"
       ],
       "fallo": "gemini-2.5-flash: HTTP 404 This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the  | gemini-2.5-flash-lite: HTTP 40"
+    },
+    {
+      "date": "2026-12-02",
+      "nuevo": [
+        "destacado",
+        "articulo"
+      ],
+      "fallo": ""
     }
-  ]
+  ],
+  "used_topics": [
+    56
+  ],
+  "article_date": "2026-12-02"
 }

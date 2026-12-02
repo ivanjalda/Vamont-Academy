@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "time": "2026-12-02 15:17 UTC",
+  "time": "2026-12-02 15:22 UTC",
   "problems": [
     "Catálogo para Google/Pinterest con 16 fallos:\n   - beyond-the-abcs-advanced-strategies-to-multiply-yo: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - beyond-the-abcs-advanced-strategies-to-multiply-yo: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - the-abcs-of-the-digital-stock-market-english-versi: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - el-abc-de-la-bolsa: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - protect-yourself-from-inflation-english-version-di: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - protect-yourself-against-inflation-spanish-version: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - get-to-know-the-stock-market-spanish-version: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - learn-about-the-stock-market-english-version-digit: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - guide-to-real-estate-on-the-stock-market: el texto de description lleva códigos tipo «&amp;» (doble escape)\n   - complete-trading-guide-english-version-digital: el texto de description lleva códigos tipo «&amp;» (doble escape)",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
@@ -8,7 +8,7 @@
   "ok": [
     "catálogo: 23 productos revisados (fotos y botones)",
     "catálogo de Google: 17 productos",
-    "mapa del sitio: 24 direcciones",
+    "mapa del sitio: 27 direcciones",
     "portada: móvil y dirección principal",
     "publicaciones pendientes revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
