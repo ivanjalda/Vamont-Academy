@@ -27,6 +27,12 @@ try:
 except ImportError:
     from common import DATA, ROOT, load_json, notify, save_json  # academia Valmont
 
+try:
+    from common import gemini_models as _models  # elige solo los modelos de Gemini que existen hoy
+except ImportError:
+    def _models(key):
+        return ("gemini-flash-latest", "gemini-flash-lite-latest")
+
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
 
@@ -62,7 +68,7 @@ def gemini(prompt):
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7}}).encode()
     for key in keys:
-        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"):
+        for model in _models(key):
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
             try:
                 req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})

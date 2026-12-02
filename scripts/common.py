@@ -129,3 +129,38 @@ def notify(text):
                                      "disable_web_page_preview": "true"})
     except Exception as e:
         print(f"[telegram] no se pudo enviar el aviso: {str(e)[:120]}")
+
+
+_GEMINI_CACHE = {}
+GEMINI_FALLBACK = ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.5-flash")
+
+
+def gemini_models(key):
+    """Modelos de Gemini que hay HOY para esta clave (Google los cambia a menudo).
+    Pregunta la lista a Google y elige los «flash» que escriben texto, del más nuevo al más viejo."""
+    if key in _GEMINI_CACHE:
+        return _GEMINI_CACHE[key]
+    found = []
+    try:
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={key}",
+                                     headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            for m in json.loads(r.read().decode()).get("models", []):
+                name = m.get("name", "").split("/")[-1]
+                if "generateContent" not in m.get("supportedGenerationMethods", []):
+                    continue
+                if "flash" not in name or re.search(r"image|tts|audio|live|embed|vision|thinking|exp", name):
+                    continue
+                found.append(name)
+    except Exception as e:
+        print(f"[gemini] no pude leer la lista de modelos: {str(e)[:120]}")
+
+    def rank(n):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return (-(float(v.group(1)) if v else 0), "preview" in n, "lite" in n, len(n))
+    models = sorted(set(found), key=rank)[:6]
+    for f in GEMINI_FALLBACK:
+        if f not in models:
+            models.append(f)
+    _GEMINI_CACHE[key] = models
+    return models

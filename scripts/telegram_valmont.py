@@ -18,7 +18,7 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DATA, TODAY, env, load_json, save_json, telegram, tg_ready  # noqa: E402
+from common import DATA, TODAY, env, load_json, save_json, telegram, tg_ready, gemini_models  # noqa: E402
 
 
 def log(m):
@@ -30,7 +30,7 @@ def gemini(prompt):
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.4}}).encode()
     for key in keys:
-        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"):
+        for model in gemini_models(key):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
