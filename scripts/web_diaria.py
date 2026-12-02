@@ -23,6 +23,7 @@ import os
 import random
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -34,7 +35,7 @@ SITE = CFG.get("site_url", "https://valmontco.com").rstrip("/")
 STATE_FILE = "web_diaria.json"
 ART_FILE = "articulos.json"
 DEST_FILE = "destacado.json"
-MODELS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-1.5-flash")
+MODELS = ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest")
 
 # Temas que rotan (español, inglés). Siempre educativos y atemporales.
 TOPICS = [
@@ -123,7 +124,7 @@ def gemini_json(prompt):
         return None, "falta la clave GEMINI_API_KEY"
     body = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}}).encode()
-    last = "Gemini no respondió"
+    errs = []
     for key in keys:
         for model in MODELS:
             try:
@@ -134,10 +135,15 @@ def gemini_json(prompt):
                     txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
                 txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip())
                 return json.loads(txt), ""
+            except urllib.error.HTTPError as e:
+                try:
+                    detail = json.loads(e.read().decode())["error"]["message"][:140]
+                except Exception:
+                    detail = ""
+                errs.append(f"{model}: HTTP {e.code} {detail}")
             except Exception as e:
-                last = f"{model}: {str(e)[:120]}"
-                continue
-    return None, last
+                errs.append(f"{model}: {str(e)[:140]}")
+    return None, " | ".join(errs) or "Gemini no respondió"
 
 
 def plain(s):
