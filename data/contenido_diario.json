@@ -1,9 +1,12 @@
 {
   "done": [
     "manual-202611301624",
-    "2026-12-02-13"
+    "2026-12-02-13",
+    "2026-12-02-20"
   ],
-  "lessons": [],
+  "lessons": [
+    13
+  ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
     "real-estate-guide-to-the-stock-market-english-version-digital",
@@ -26,6 +29,14 @@
       "slot": "2026-12-02-13",
       "kind": "video",
       "estado": "esperando tu visto bueno en Telegram"
+    },
+    {
+      "slot": "2026-12-02-20",
+      "kind": "leccion",
+      "decision": "auto",
+      "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
   "pending": [
