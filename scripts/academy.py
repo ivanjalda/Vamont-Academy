@@ -236,40 +236,112 @@ KIND_ES = {"book": "Libro digital", "guide": "Guía", "course": "Curso en vídeo
 KIND_EN = {"book": "Digital book", "guide": "Guide", "course": "Video course", "free": "Free", "subscription": "Subscription"}
 
 
+PAGE_CSS = """:root{--bg:#0b1220;--card:#111a2e;--line:#1f2b45;--gold:#c9a45c;--gold2:#e6c98a;--txt:#e9edf5;--mut:#93a0b8}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--gold2);text-decoration:none}img{max-width:100%;display:block}
+.top{display:flex;align-items:center;gap:16px;padding:12px clamp(16px,3vw,56px);border-bottom:1px solid var(--line);background:rgba(11,18,32,.96);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--txt);font:600 21px Georgia,serif}.brand em{color:var(--gold);font-style:normal}.brand img{width:40px;height:40px;border-radius:50%}
+.top nav{display:flex;gap:18px;flex:1;justify-content:flex-end;flex-wrap:wrap}.top nav a{color:var(--mut);font-size:14px;text-transform:uppercase;letter-spacing:1px}
+main{width:100%;padding:clamp(20px,3vw,56px) clamp(16px,4vw,72px);display:grid;grid-template-columns:minmax(260px,.9fr) 1.1fr;gap:clamp(24px,4vw,72px);align-items:start}
+.gal{display:grid;gap:12px}.gal img{width:100%;border:1px solid var(--line);background:#0e1628}
+.tag{display:inline-block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:2px 8px}
+h1{font:600 clamp(28px,3.4vw,52px)/1.15 Georgia,serif;margin:12px 0 14px}
+.price{font:600 clamp(26px,2.4vw,36px) Georgia,serif;color:var(--gold2);margin:0 0 18px}.price s{color:var(--mut);font-size:.6em;font-weight:400;margin-right:8px}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:14px 26px;font-weight:700;letter-spacing:.5px;border:1px solid var(--gold);margin:4px 8px 4px 0}.btn:hover{background:var(--gold2)}
+.btn.ghost{background:none;color:var(--gold2)}.btn.off{background:#26324d;border-color:#26324d;color:var(--mut)}
+.muted{color:var(--mut);font-size:14px}
+.body{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);color:#cfd6e4;font-size:17px}.body h2,.body h3{font-family:Georgia,serif;color:var(--gold2)}
+footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;padding:28px 20px;font-size:13px}
+@media(max-width:860px){main{grid-template-columns:1fr}}"""
+
+PAGE_TXT = {
+    "es": {"buy": "Comprar", "free": "Descargar gratis", "soon": "Muy pronto", "see": "Ver en la academia",
+           "instant": "Descarga inmediata · Pago seguro con Stripe", "home": "Academia", "lib": "Biblioteca gratis", "arts": "Artículos",
+           "disc": "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida."},
+    "en": {"buy": "Buy", "free": "Free download", "soon": "Coming soon", "see": "View in the academy",
+           "instant": "Instant download · Secure payment with Stripe", "home": "Academy", "lib": "Free library", "arts": "Articles",
+           "disc": "Educational content. Not personalised financial advice. Investing involves risk of loss."},
+}
+
+
 def page_html(p):
-    title = html.escape(p["title"])
-    desc = html.escape(re.sub(r"<[^>]+>", " ", p.get("body", ""))[:155].strip())
+    """Página real de producto (para Google y Merchant Center): foto, precio, descripción y botón de compra."""
+    e = lambda x: html.escape(str(x or ""), quote=True)
+    lang = p["lang"] if p.get("lang") in ("es", "en") else "es"
+    tx = PAGE_TXT[lang]
+    title = e(p["title"])
+    plain_body = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p.get("body", "")))).strip()
+    desc = e(plain_body[:155])
     img = f"{SITE}/{p['images'][0]}" if p.get("images") else f"{SITE}/assets/og.jpg"
-    lang = p["lang"]
-    ld = {"@context": "https://schema.org", "@type": "Book" if p["kind"] in ("book", "guide", "free") else "Course",
-          "name": p["title"], "image": img, "inLanguage": lang, "description": desc,
-          "publisher": {"@type": "Organization", "name": "Valmont & Co."}}
-    if p["kind"] != "course":
-        ld["bookFormat"] = "https://schema.org/EBook"
-    if p["price_usd"] > 0:
+    url = f"{SITE}/p/{p['id']}/"
+    acad = f"{SITE}/#/p/{p['id']}"
+    kind = (KIND_ES if lang == "es" else KIND_EN).get(p["kind"], "")
+    ld = {"@context": "https://schema.org", "@type": "Product", "name": p["title"], "image": [f"{SITE}/{i}" for i in p.get("images") or []] or [img],
+          "description": plain_body[:5000] or p["title"], "sku": p["id"], "category": kind, "inLanguage": lang, "url": url,
+          "brand": {"@type": "Brand", "name": "Valmont & Co."}}
+    paid = p.get("price_usd", 0) > 0 and p["kind"] != "subscription"
+    if paid:
         ld["offers"] = {"@type": "Offer", "price": f"{p['price_usd']:.2f}", "priceCurrency": "USD",
-                        "availability": "https://schema.org/InStock", "url": f"{SITE}/p/{p['id']}/"}
+                        "availability": "https://schema.org/InStock", "url": url,
+                        "seller": {"@type": "Organization", "name": "Valmont & Co."}}
+    if p["kind"] == "free":
+        act = (f'<a class="btn" target="_blank" rel="noopener" href="{e(p["free_url"])}">{tx["free"]}</a>' if p.get("free_url")
+               else f'<a class="btn" href="{acad}">{tx["free"]}</a>')
+    elif paid and p.get("pay_url"):
+        act = f'<a class="btn" href="{e(p["pay_url"])}">{tx["buy"]} · ${p["price_usd"]:.2f}</a>'
+    elif paid:
+        act = f'<span class="btn off">{tx["soon"]}</span>'
+    else:
+        act = ""
+    act += f'<a class="btn ghost" href="{acad}">{tx["see"]} →</a>'
+    if paid:
+        act += f'<p class="muted">{tx["instant"]}</p>'
+    price = ""
+    if p.get("price_usd", 0) > 0:
+        old = f"<s>${p['compare_usd']:.2f}</s>" if p.get("compare_usd") else ""
+        price = f'<div class="price">{old}${p["price_usd"]:.2f} USD</div>'
+    lazy = ' loading="lazy"'
+    gal = "".join(f'<img src="/{e(i)}" alt="{title}"{lazy if n else ""}>' for n, i in enumerate((p.get("images") or [])[:6]))
+    ld_txt = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Valmont &amp; Co.</title><meta name="description" content="{desc}">
-<link rel="canonical" href="{SITE}/p/{p['id']}/">
-<meta property="og:title" content="{title}"><meta property="og:image" content="{img}"><meta property="og:type" content="product">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-<meta http-equiv="refresh" content="0;url={SITE}/#/p/{p['id']}">
-</head><body><h1>{title}</h1><p>{desc}</p><a href="{SITE}/#/p/{p['id']}">Valmont &amp; Co.</a></body></html>"""
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{e(img)}">
+<meta property="og:type" content="product"><meta property="og:url" content="{url}">
+<link rel="icon" type="image/png" href="/assets/brand/vc-seal-96.png">
+<script type="application/ld+json">{ld_txt}</script>
+<style>{PAGE_CSS}</style></head><body>
+<header class="top"><a class="brand" href="{SITE}/"><img src="/assets/brand/vc-seal-96.png" alt="Valmont &amp; Co."><span>Valmont <em>&amp;</em> Co.</span></a>
+<nav><a href="{SITE}/">{tx["home"]}</a><a href="{SITE}/#/s/free">{tx["lib"]}</a><a href="{SITE}/#/articulos">{tx["arts"]}</a></nav></header>
+<main><div class="gal">{gal or '<img src="/assets/og.jpg" alt="Valmont &amp; Co.">'}</div>
+<div class="info"><span class="tag">{e(kind)} · {"ES" if p["kind"] == "course" else lang.upper()}</span><h1>{title}</h1>{price}{act}
+<div class="body">{p.get("body", "")}</div><p class="muted">{tx["disc"]}</p></div></main>
+<footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675</p></footer>
+</body></html>
+"""
 
 
 def write_feed(visible):
     """feeds/catalogo.xml: catálogo para Pinterest, Bing y Meta (libros, guías y cursos de pago)."""
     esc = lambda x: html.escape(str(x or ""), quote=True)
+
+    def unent(x):  # quita entidades HTML (&amp; → &) antes de escapar una sola vez: evita «&amp;amp;»
+        x = str(x or "")
+        for _ in range(3):
+            y = html.unescape(x)
+            if y == x:
+                break
+            x = y
+        return x
     items = []
     for p in visible:
         if p["kind"] not in ("book", "guide", "course") or p.get("price_usd", 0) <= 0 or not p.get("images"):
             continue
-        desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", p.get("body", ""))).strip()[:4900] or p["title"]
+        desc = re.sub(r"\s+", " ", unent(re.sub(r"<[^>]+>", " ", p.get("body", "")))).strip()[:4900] or unent(p["title"])
         kind = (KIND_ES if p["lang"] == "es" else KIND_EN)[p["kind"]]
         items.append("<item>" + "".join([
-            f"<g:id>{esc(p['id'])}</g:id>", f"<title>{esc(p['title'])}</title>",
+            f"<g:id>{esc(p['id'])}</g:id>", f"<title>{esc(unent(p['title'])[:150])}</title>",
             f"<description>{esc(desc)}</description>", f"<link>{SITE}/p/{esc(p['id'])}/</link>",
             f"<g:image_link>{SITE}/{esc(p['images'][0])}</g:image_link>",
             "".join(f"<g:additional_image_link>{SITE}/{esc(i)}</g:additional_image_link>" for i in p["images"][1:5]),
@@ -306,10 +378,14 @@ def build_site(db):
             f.write(page_html(p))
         urls.append(f"{SITE}/p/{p['id']}/")
     write_feed(visible)
+    arts = load_json("articulos.json", {"articulos": []}).get("articulos", [])  # artículos del día (web_diaria.py)
+    art_urls = [(f"{SITE}/articulos/", TODAY)] if arts else []
+    for a in arts:
+        art_urls += [(f"{SITE}/articulos/{a['slug']}/", a["date"]), (f"{SITE}/articulos/{a['slug']}/en/", a["date"])]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
-        for u in urls:
-            f.write(f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n")
+        for u, d in [(u, TODAY) for u in urls] + art_urls:
+            f.write(f"  <url><loc>{html.escape(u)}</loc><lastmod>{d}</lastmod></url>\n")
         f.write("</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
