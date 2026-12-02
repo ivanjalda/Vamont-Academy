@@ -3,7 +3,7 @@
   "use strict";
   var T = {
     es: {
-      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/mercados", "Escuela de Mercados"], ["#/s/subs", "Suscripciones"]],
+      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/mercados", "Escuela de Mercados"], ["#/articulos", "Artículos"], ["#/s/subs", "Suscripciones"]],
       hero: "Aprende a invertir en bolsa con método",
       heroSub: "Libros digitales, guías ilustradas y cursos en vídeo sobre el mercado de valores. Descarga inmediata tras el pago.",
       cta: "Empieza gratis", ctaB: "Ver libros",
@@ -36,10 +36,14 @@
       courseFree: "Empieza gratis con la guía de este tema", downloads: "Descargas gratuitas",
       schoolT: "Escuela de Mercados Valmont", schoolD: "El mercado de valores explicado con el rigor de las grandes escuelas de negocio: cómo funciona, quién lo mueve y cómo empezar con método.",
       schoolCta: "Entrar en la Escuela de Mercados",
-      waT: "¿Dudas? Escríbenos por WhatsApp"
+      waT: "¿Dudas? Escríbenos por WhatsApp",
+      artsT: "Artículos de inversión y bolsa", artsD: "Un artículo nuevo cada día para aprender a invertir con método. En español y en inglés.",
+      artDay: "Artículo del día", featDay: "Destacado del día", readArt: "Leer el artículo", seeAll: "Ver todos los artículos",
+      artNone: "Muy pronto publicaremos el primer artículo.", artEnd: "Sigue aprendiendo gratis", artEndD: "Introducciones y capítulos completos de nuestros libros, sin registro y sin tarjeta.",
+      seeProd: "Ver producto"
     },
     en: {
-      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/s/subs", "Subscriptions"]],
+      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/articulos", "Articles"], ["#/s/subs", "Subscriptions"]],
       hero: "Learn to invest in the stock market with a method",
       heroSub: "Digital books, illustrated guides and video courses on the stock market. Instant download after payment.",
       cta: "Start free", ctaB: "See books",
@@ -72,10 +76,14 @@
       courseFree: "Start free with the guide on this topic", downloads: "Free downloads",
       schoolT: "Valmont Markets School", schoolD: "The stock market explained with the rigour of the great business schools: how it works, who moves it and how to start with a method.",
       schoolCta: "Enter the Markets School",
-      waT: "Questions? Message us on WhatsApp"
+      waT: "Questions? Message us on WhatsApp",
+      artsT: "Investing and stock market articles", artsD: "A new article every day to learn to invest with a method. In English and Spanish.",
+      artDay: "Article of the day", featDay: "Featured today", readArt: "Read the article", seeAll: "See all articles",
+      artNone: "Our first article is coming very soon.", artEnd: "Keep learning for free", artEndD: "Introductions and full chapters of our books, with no sign-up and no card.",
+      seeProd: "View product"
     }
   };
-  var L = "es", CAT = { products: [], links: {} }, ED = "auto", MU = {};
+  var L = "es", CAT = { products: [], links: {} }, ED = "auto", MU = {}, ART = [], DEST = {};
   /* cursos en vídeo -> guía gratuita del mismo tema */
   var COURSE_GUIDE = { "trading-course-in-spanish": "complete-trading-guide-spanish-version", "learn-about-the-stock-market-course-in-spanish": "get-to-know-the-stock-market-spanish-version", "real-estate-courses-on-the-stock-market-in-spanish": "guide-to-real-estate-on-the-stock-market", "real-estate-guide-to-the-stock-market-english-version-digital": "real-estate-guide-to-the-stock-market-english-version-digital" };
   try { L = localStorage.getItem("vl_lang") || ((navigator.language || "es").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
@@ -172,9 +180,38 @@
     return '<section class="school-t"><div><span class="tag">' + (L === "es" ? "Nuevo" : "New") + '</span><h2>' + t("schoolT") + '</h2><p>' + t("schoolD") + '</p><a class="btn" href="#/mercados">' + t("schoolCta") + ' →</a></div>' +
       '<div class="school-clock" id="mini-clock"></div></section>';
   }
+  /* Artículo del día y producto destacado (data/articulos.json y data/destacado.json, los crea web_diaria.py) */
+  function artV(a) { return a[L] || a.es || a.en; }
+  function artCard(a) {
+    var v = artV(a);
+    return '<a class="card art-c" href="#/a/' + esc(a.slug) + '"><span class="tag">' + esc(a.date) + ' · ' + L.toUpperCase() + '</span>' +
+      '<h3>' + esc(v.title) + '</h3><p class="muted">' + esc(v.summary) + '</p><div class="price">' + t("readArt") + ' →</div></a>';
+  }
+  function articles() {
+    return '<section class="lib-hero"><img src="assets/brand/vc-seal.png" alt="Valmont &amp; Co." class="lib-seal"><div><span class="tag">Valmont &amp; Co.</span><h1>' + t("artsT") + '</h1><p>' + t("artsD") + '</p></div></section>' +
+      '<section class="sec">' + (ART.length ? '<div class="art-grid">' + ART.map(artCard).join("") + '</div>' : '<p class="muted">' + t("artNone") + '</p>') + '</section>' + promo();
+  }
+  function article(sl) {
+    var a = ART.filter(function (x) { return x.slug === sl; })[0];
+    if (!a) return articles();
+    var v = artV(a);
+    return '<a class="back" href="#/articulos">' + t("back") + '</a><article class="reader"><aside class="r-side"><div class="r-cover"><img src="assets/brand/vc-seal.png" alt="Valmont &amp; Co."></div>' +
+      '<span class="flag">' + L.toUpperCase() + '</span><h1>' + esc(v.title) + '</h1><p class="muted small">' + esc(a.date) + '</p><a class="btn" href="#/s/free">' + t("cta") + '</a></aside>' +
+      '<div class="r-main"><div class="r-head"><img src="assets/brand/vc-seal-96.png" alt="V&amp;C"><span>' + t("artDay") + ' · Valmont &amp; Co.</span></div>' +
+      '<p class="art-lead">' + esc(v.summary) + '</p><div class="r-text">' + (v.html || "") + '</div>' +
+      '<div class="r-end"><img src="assets/brand/vc-seal-96.png" alt="V&amp;C"><h2>' + t("artEnd") + '</h2><p>' + t("artEndD") + '</p><a class="btn" href="#/s/free">' + t("cta") + ' →</a> <a class="btn ghost" href="#/articulos">' + t("seeAll") + '</a></div>' +
+      '<p class="muted small">' + t("disc") + '</p></div></article>' + promo();
+  }
+  function dayStrip() {
+    var a = ART[0], p = DEST.id ? byId(DEST.id) : null, out = "";
+    if (a) { var v = artV(a); out += '<a class="day-box" href="#/a/' + esc(a.slug) + '"><span class="tag">' + t("artDay") + '</span><h3>' + esc(v.title) + '</h3><p>' + esc(v.summary) + '</p><span class="price">' + t("readArt") + ' →</span></a>'; }
+    if (p) out += '<a class="day-box day-p" href="#/p/' + esc(p.id) + '">' + (p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '') +
+      '<div><span class="tag">' + t("featDay") + '</span><h3>' + esc(p.title) + '</h3><span class="price">' + (p.price_usd > 0 ? money(p.price_usd) + ' · ' : '') + t("seeProd") + ' →</span></div></a>';
+    return out ? '<section class="day-strip">' + out + '</section>' : "";
+  }
   function home() {
     return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p><div><a class="btn" href="#/s/free">' + t("cta") + '</a> <a class="btn ghost" href="#/s/book">' + t("ctaB") + '</a></div></section>' +
-      edBar() + section("free", 4) + readSection(4) + section("book", 8) + promo() + schoolTeaser() + section("guide", 8) + section("course", 6) + subs();
+      dayStrip() + edBar() + section("free", 4) + readSection(4) + section("book", 8) + promo() + schoolTeaser() + section("guide", 8) + section("course", 6) + subs();
   }
   function product(id) {
     var p = CAT.products.filter(function (x) { return x.id === id; })[0];
@@ -216,6 +253,8 @@
     if ((m = h.match(/^#\/p\/(.+)$/))) html = product(decodeURIComponent(m[1]));
     else if ((m = h.match(/^#\/m\/(.+)$/))) html = sample(decodeURIComponent(m[1]));
     else if (h === "#/mercados") html = window.VMSchool ? window.VMSchool.page(L) : home();
+    else if (h === "#/articulos") html = articles();
+    else if ((m = h.match(/^#\/a\/(.+)$/))) html = article(decodeURIComponent(m[1]));
     else if ((m = h.match(/^#\/s\/(\w+)$/))) html = m[1] === "subs" ? subs() : m[1] === "free" ? freePage() : edBar() + section(m[1]) + promo();
     else if ((m = h.match(/^#\/l\/(\w+)$/))) html = legal(m[1]);
     else if (h === "#/gracias") html = '<section class="hero"><h1>' + t("thanks") + '</h1><p>' + t("thanksD") + '</p></section>';
@@ -247,6 +286,8 @@
   });
   window.addEventListener("hashchange", render);
   var muP = fetch("data/muestras.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (m) { MU = m || {}; }).catch(function () {});
+  var artP = fetch("data/articulos.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (a) { ART = (a && a.articulos) || []; }).catch(function () {});
+  var destP = fetch("data/destacado.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { DEST = d || {}; }).catch(function () {});
   fetch("data/catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); })
-    .then(function (c) { CAT = c; return muP; }).then(render).catch(function () { render(); });
+    .then(function (c) { CAT = c; return Promise.all([muP, artP, destP]); }).then(render).catch(function () { render(); });
 })();

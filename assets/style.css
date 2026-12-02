@@ -90,3 +90,12 @@ footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;paddi
 .glo{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0}.glo dt,.glo dd{border-top:1px solid #1a2540;padding:10px 0;margin:0}.glo dt{color:var(--gold2);font-weight:600;padding-right:18px}.glo dd{color:#cfd6e4}
 .wa{display:inline-block;background:#25d366;color:#0b1220!important;font-weight:700;padding:9px 18px;border-radius:6px;text-decoration:none!important}
 @media(max-width:860px){.reader,.school-t,.calc,.two{grid-template-columns:1fr}.r-side{position:static}.calc-out{grid-template-columns:1fr 1fr}.lib-hero{flex-direction:column;text-align:center}}
+
+/* Artículo del día, destacado del día y lista de artículos (web_diaria.py) */
+.day-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(14px,1.4vw,24px);margin:28px 0 10px}
+.day-box{display:block;background:radial-gradient(circle at 10% 0,#1a2a4c,transparent 65%),var(--card);border:1px solid rgba(201,164,92,.35);padding:clamp(18px,2vw,30px);color:var(--txt);transition:.2s}
+.day-box:hover{border-color:var(--gold);transform:translateY(-2px)}.day-box h3{font:600 clamp(20px,1.6vw,28px)/1.25 var(--serif);margin:6px 0 8px}.day-box p{color:var(--mut);margin:0 0 12px}
+.day-p{display:grid;grid-template-columns:minmax(90px,140px) 1fr;gap:clamp(14px,1.6vw,26px);align-items:center}.day-p img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--line)}
+.art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:clamp(14px,1.4vw,24px)}
+.art-c{padding:clamp(18px,1.8vw,28px)}.art-c h3{font:600 clamp(19px,1.4vw,24px)/1.3 var(--serif);color:var(--gold2);margin:8px 0}.art-c p{margin:0 0 12px}
+.art-lead{font:italic clamp(18px,1.3vw,22px)/1.6 var(--serif);color:#cfd6e4;margin:6px 0 18px}
