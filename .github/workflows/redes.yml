@@ -55,7 +55,10 @@ jobs:
         run: |
           git config user.name "valmont-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/contenido_diario.json data/aprobaciones.json || true
+          git add data
           git diff --cached --quiet || git commit -m "Redes: pieza del día publicada"
-          git pull --rebase -X ours || true
-          git push || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*5))
+          done
