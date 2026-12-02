@@ -1,11 +1,14 @@
 {
   "done": [
-    "manual-202611301624"
+    "manual-202611301624",
+    "2026-12-02-13"
   ],
   "lessons": [],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
-    "real-estate-guide-to-the-stock-market-english-version-digital"
+    "real-estate-guide-to-the-stock-market-english-version-digital",
+    "the-abcs-of-the-digital-stock-market-english-version",
+    "get-to-know-the-stock-market-spanish-version"
   ],
   "log": [
     {
@@ -18,6 +21,24 @@
       "meta": "sin llave META_PAGE_TOKEN",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-02-13",
+      "kind": "video",
+      "estado": "esperando tu visto bueno en Telegram"
+    }
+  ],
+  "pending": [
+    {
+      "id": "2026-12-02-13",
+      "slot": "2026-12-02-13",
+      "kind": "video",
+      "caption": "\"THE ABCs OF THE STOCK MARKET (Digital Edition)\" (English version) · \"THE VALMONT GATEWAY: Global Market Initiation Protocol (Spanish Digital Edition)\"\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796224607.5419617,
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-02-13-video.mp4"
+      }
     }
   ]
 }
