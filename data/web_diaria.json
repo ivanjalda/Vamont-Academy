@@ -1,0 +1,14 @@
+{
+  "fail_notified": "2026-12-02",
+  "notified": "2026-12-02",
+  "date": "2026-12-02",
+  "log": [
+    {
+      "date": "2026-12-02",
+      "nuevo": [
+        "destacado"
+      ],
+      "fallo": "gemini-1.5-flash: HTTP Error 404: Not Found"
+    }
+  ]
+}
