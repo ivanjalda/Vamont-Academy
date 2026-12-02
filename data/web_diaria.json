@@ -9,6 +9,13 @@
         "destacado"
       ],
       "fallo": "gemini-1.5-flash: HTTP Error 404: Not Found"
+    },
+    {
+      "date": "2026-12-02",
+      "nuevo": [
+        "destacado"
+      ],
+      "fallo": "gemini-2.5-flash: HTTP 404 This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the  | gemini-2.5-flash-lite: HTTP 40"
     }
   ]
 }
