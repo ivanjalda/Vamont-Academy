@@ -2,7 +2,8 @@
   "done": [
     "manual-202611301624",
     "2026-12-02-13",
-    "2026-12-02-20"
+    "2026-12-02-20",
+    "2026-12-03-13"
   ],
   "lessons": [
     13
@@ -11,7 +12,9 @@
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
     "real-estate-guide-to-the-stock-market-english-version-digital",
     "the-abcs-of-the-digital-stock-market-english-version",
-    "get-to-know-the-stock-market-spanish-version"
+    "get-to-know-the-stock-market-spanish-version",
+    "el-abc-de-la-bolsa",
+    "learn-about-the-stock-market-course-in-spanish"
   ],
   "log": [
     {
@@ -33,6 +36,14 @@
     {
       "slot": "2026-12-02-20",
       "kind": "leccion",
+      "decision": "auto",
+      "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-03-13",
+      "kind": "video",
       "decision": "auto",
       "meta": "sin llave META_PAGE_TOKEN",
       "threads": "sin llave THREADS_TOKEN",
