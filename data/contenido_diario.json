@@ -4,7 +4,8 @@
     "2026-12-02-13",
     "2026-12-02-20",
     "2026-12-03-13",
-    "2026-12-03-20"
+    "2026-12-03-20",
+    "2026-12-04-13"
   ],
   "lessons": [
     13,
@@ -16,7 +17,9 @@
     "the-abcs-of-the-digital-stock-market-english-version",
     "get-to-know-the-stock-market-spanish-version",
     "el-abc-de-la-bolsa",
-    "learn-about-the-stock-market-course-in-spanish"
+    "learn-about-the-stock-market-course-in-spanish",
+    "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+    "the-new-yoke-when-power-abandoned-the-people-english-version-digital"
   ],
   "log": [
     {
@@ -62,6 +65,14 @@
     {
       "slot": "2026-12-03-20",
       "kind": "leccion",
+      "decision": "auto",
+      "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-04-13",
+      "kind": "video",
       "decision": "auto",
       "meta": "sin llave META_PAGE_TOKEN",
       "threads": "sin llave THREADS_TOKEN",
