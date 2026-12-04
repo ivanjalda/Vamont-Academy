@@ -1,7 +1,7 @@
 {
   "fail_notified": "2026-12-02",
-  "notified": "2026-12-02",
-  "date": "2026-12-02",
+  "notified": "2026-12-04",
+  "date": "2026-12-04",
   "log": [
     {
       "date": "2026-12-02",
@@ -24,10 +24,19 @@
         "articulo"
       ],
       "fallo": ""
+    },
+    {
+      "date": "2026-12-04",
+      "nuevo": [
+        "destacado",
+        "articulo"
+      ],
+      "fallo": ""
     }
   ],
   "used_topics": [
-    56
+    56,
+    21
   ],
-  "article_date": "2026-12-02"
+  "article_date": "2026-12-04"
 }

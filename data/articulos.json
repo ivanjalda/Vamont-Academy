@@ -1,6 +1,99 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "articulos": [
+    {
+      "slug": "dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision",
+      "date": "2026-12-04",
+      "topic": 21,
+      "es": {
+        "title": "Dominar los tipos de orden: clave para ejecutar con precisión",
+        "summary": "Descubre cómo funcionan las órdenes a mercado, limitadas y stop para controlar el precio de compra o venta en tus operaciones financieras.",
+        "takeaway": "Conocer la diferencia entre órdenes a mercado, limitadas y stop te permite ejecutar tus decisiones financieras con disciplina y control del riesgo.",
+        "sections": [
+          {
+            "heading": "La orden a mercado: rapidez frente a control de precio",
+            "paragraphs": [
+              "Cuando decides comprar o vender una acción de inmediato, la orden a mercado es la opción más directa. Su prioridad absoluta es la velocidad de ejecución: le pides a tu bróker que realice la transacción al mejor precio disponible en ese preciso instante en la bolsa.",
+              "Imagina que la empresa Alfa cotiza alrededor de 50 euros. Si lanzas una orden a mercado para comprar 10 acciones, se ejecutarán al instante. Sin embargo, si el mercado se mueve rápido o hay poca liquidez, podrías terminar pagando 50,10 euros o 50,25 euros por acción. Es una herramienta adecuada cuando necesitas entrar o salir ya de una posición, aceptando una pequeña variación en el coste final."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "La orden limitada: fija tu precio máximo o mínimo",
+            "paragraphs": [
+              "A diferencia del tipo anterior, la orden limitada antepone el control del precio a la inmediatez. Con ella, estableces un límite claro: el precio máximo al que estás dispuesto a comprar o el mínimo al que quieres vender tu activo.",
+              "Supongamos que Alfa cotiza a 50 euros, pero tu análisis indica que solo te interesa comprar si baja a 47 euros. Colocas una orden limitada de compra a 47 euros. La operación solo se ejecutará si la cotización cae a 47 euros o menos. Si el mercado nunca alcanza ese nivel, la orden sencillamente no se cumplirá. Te otorga una precisión total sobre tu dinero, aunque exige paciencia."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "La orden stop: protegiendo tu capital y automatizando salidas",
+            "paragraphs": [
+              "La orden stop funciona como un activador condicional. Permanece inactiva hasta que el mercado alcanza un nivel determinado, conocido como precio de disparo. En ese momento, se convierte automáticamente en una orden a mercado para cerrar o abrir una posición.",
+              "Si compraste acciones de Alfa a 50 euros y deseas limitar pérdidas si la situación se complica, puedes colocar un stop loss en 45 euros. Si el precio cae a 45 euros, la orden se activa y vende tus acciones inmediatamente. De este modo, evitas que una caída mayor afecte gravemente a tu cartera."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "¿Cuál debes elegir en cada situación?",
+            "paragraphs": [
+              "Elegir la orden adecuada depende de tu estrategia y del nivel de control que busques en cada momento. Ninguna es superior a otra; son herramientas complementarias diseñadas para diferentes necesidades de ejecución."
+            ],
+            "bullets": [
+              "Utiliza órdenes a mercado cuando la prioridad sea entrar o salir de inmediato.",
+              "Emplea órdenes limitadas si quieres asegurar un precio exacto de entrada o salida.",
+              "Recurre a las órdenes stop para gestionar el riesgo y automatizar la protección de tu capital."
+            ]
+          }
+        ],
+        "words": 413,
+        "html": "<h3>La orden a mercado: rapidez frente a control de precio</h3><p>Cuando decides comprar o vender una acción de inmediato, la orden a mercado es la opción más directa. Su prioridad absoluta es la velocidad de ejecución: le pides a tu bróker que realice la transacción al mejor precio disponible en ese preciso instante en la bolsa.</p><p>Imagina que la empresa Alfa cotiza alrededor de 50 euros. Si lanzas una orden a mercado para comprar 10 acciones, se ejecutarán al instante. Sin embargo, si el mercado se mueve rápido o hay poca liquidez, podrías terminar pagando 50,10 euros o 50,25 euros por acción. Es una herramienta adecuada cuando necesitas entrar o salir ya de una posición, aceptando una pequeña variación en el coste final.</p><h3>La orden limitada: fija tu precio máximo o mínimo</h3><p>A diferencia del tipo anterior, la orden limitada antepone el control del precio a la inmediatez. Con ella, estableces un límite claro: el precio máximo al que estás dispuesto a comprar o el mínimo al que quieres vender tu activo.</p><p>Supongamos que Alfa cotiza a 50 euros, pero tu análisis indica que solo te interesa comprar si baja a 47 euros. Colocas una orden limitada de compra a 47 euros. La operación solo se ejecutará si la cotización cae a 47 euros o menos. Si el mercado nunca alcanza ese nivel, la orden sencillamente no se cumplirá. Te otorga una precisión total sobre tu dinero, aunque exige paciencia.</p><h3>La orden stop: protegiendo tu capital y automatizando salidas</h3><p>La orden stop funciona como un activador condicional. Permanece inactiva hasta que el mercado alcanza un nivel determinado, conocido como precio de disparo. En ese momento, se convierte automáticamente en una orden a mercado para cerrar o abrir una posición.</p><p>Si compraste acciones de Alfa a 50 euros y deseas limitar pérdidas si la situación se complica, puedes colocar un stop loss en 45 euros. Si el precio cae a 45 euros, la orden se activa y vende tus acciones inmediatamente. De este modo, evitas que una caída mayor afecte gravemente a tu cartera.</p><h3>¿Cuál debes elegir en cada situación?</h3><p>Elegir la orden adecuada depende de tu estrategia y del nivel de control que busques en cada momento. Ninguna es superior a otra; son herramientas complementarias diseñadas para diferentes necesidades de ejecución.</p><ul><li>Utiliza órdenes a mercado cuando la prioridad sea entrar o salir de inmediato.</li><li>Emplea órdenes limitadas si quieres asegurar un precio exacto de entrada o salida.</li><li>Recurre a las órdenes stop para gestionar el riesgo y automatizar la protección de tu capital.</li></ul><p><strong>Idea clave:</strong> Conocer la diferencia entre órdenes a mercado, limitadas y stop te permite ejecutar tus decisiones financieras con disciplina y control del riesgo.</p>"
+      },
+      "en": {
+        "title": "Mastering Order Types: How to Control Every Trade",
+        "summary": "Learn the practical differences between market, limit, and stop orders to execute your stock transactions with clarity and risk control.",
+        "takeaway": "Understanding market, limit, and stop orders empowers you to execute trades with precision and manage risk effectively.",
+        "sections": [
+          {
+            "heading": "Market Orders: Prioritizing Speed Over Price",
+            "paragraphs": [
+              "A market order is the most straightforward way to buy or sell a security immediately. When you place a market order, you instruct your broker to execute the trade right away at the best available current market price.",
+              "Imagine company ABC is trading around 50 dollars. If you submit a market order to buy 10 shares, it will fill instantly. However, if market volatility is high, the final execution price might be slightly different, such as 50.15 dollars. This order type is ideal when your primary goal is to enter or exit a position without delay, accepting small price fluctuations."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Limit Orders: Setting Boundaries on Your Cost",
+            "paragraphs": [
+              "Unlike market orders, limit orders place price control above immediate execution. With a limit order, you specify the maximum price you are willing to pay when buying, or the minimum price you will accept when selling.",
+              "If ABC is currently trading at 50 dollars, but you only want to buy if the price drops to 47 dollars, you set a buy limit order at 47 dollars. The trade will only execute if the price reaches 47 dollars or lower. If the market never drops to that level, your order remains unfilled. This gives you exact price precision, though execution is not guaranteed."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Stop Orders: Automating Risk Control",
+            "paragraphs": [
+              "A stop order acts as a conditional trigger. It stays dormant until the market reaches a specific price, known as the stop price. Once triggered, it converts into a market order to execute the trade immediately.",
+              "For instance, if you bought shares of ABC at 50 dollars and want to limit potential downside, you can place a stop-loss order at 45 dollars. If the price falls to 45 dollars, your order triggers and sells your position to prevent further losses. Stop orders help you manage emotions by setting exit points in advance."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Choosing the Right Tool for Your Strategy",
+            "paragraphs": [
+              "Selecting among these order types depends on whether you value execution speed or price control. Each serves a distinct function within a well-planned investment strategy."
+            ],
+            "bullets": [
+              "Use market orders when getting into or out of a trade immediately is critical.",
+              "Use limit orders when you want strict control over your entry or exit prices.",
+              "Use stop orders to manage downside risk and protect your capital automatically."
+            ]
+          }
+        ],
+        "words": 379,
+        "html": "<h3>Market Orders: Prioritizing Speed Over Price</h3><p>A market order is the most straightforward way to buy or sell a security immediately. When you place a market order, you instruct your broker to execute the trade right away at the best available current market price.</p><p>Imagine company ABC is trading around 50 dollars. If you submit a market order to buy 10 shares, it will fill instantly. However, if market volatility is high, the final execution price might be slightly different, such as 50.15 dollars. This order type is ideal when your primary goal is to enter or exit a position without delay, accepting small price fluctuations.</p><h3>Limit Orders: Setting Boundaries on Your Cost</h3><p>Unlike market orders, limit orders place price control above immediate execution. With a limit order, you specify the maximum price you are willing to pay when buying, or the minimum price you will accept when selling.</p><p>If ABC is currently trading at 50 dollars, but you only want to buy if the price drops to 47 dollars, you set a buy limit order at 47 dollars. The trade will only execute if the price reaches 47 dollars or lower. If the market never drops to that level, your order remains unfilled. This gives you exact price precision, though execution is not guaranteed.</p><h3>Stop Orders: Automating Risk Control</h3><p>A stop order acts as a conditional trigger. It stays dormant until the market reaches a specific price, known as the stop price. Once triggered, it converts into a market order to execute the trade immediately.</p><p>For instance, if you bought shares of ABC at 50 dollars and want to limit potential downside, you can place a stop-loss order at 45 dollars. If the price falls to 45 dollars, your order triggers and sells your position to prevent further losses. Stop orders help you manage emotions by setting exit points in advance.</p><h3>Choosing the Right Tool for Your Strategy</h3><p>Selecting among these order types depends on whether you value execution speed or price control. Each serves a distinct function within a well-planned investment strategy.</p><ul><li>Use market orders when getting into or out of a trade immediately is critical.</li><li>Use limit orders when you want strict control over your entry or exit prices.</li><li>Use stop orders to manage downside risk and protect your capital automatically.</li></ul><p><strong>Key takeaway:</strong> Understanding market, limit, and stop orders empowers you to execute trades with precision and manage risk effectively.</p>"
+      }
+    },
     {
       "slug": "entendiendo-los-margenes-bruto-operativo-y-neto",
       "date": "2026-12-02",
