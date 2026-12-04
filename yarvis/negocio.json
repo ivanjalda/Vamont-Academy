@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "repo": "Vamont-Academy",
+  "url": "https://ivanjalda.github.io/Vamont-Academy/",
+  "nombre": "Valmont & Co.",
+  "marca": {
+    "nombre": "Valmont & Co.",
+    "logo": "https://valmontco.com/assets/logo-512.jpg",
+    "colores": [
+      "#635bff",
+      "#25d366"
+    ]
+  },
+  "tipo": "tienda",
+  "descripcion": "Academia que ofrece libros digitales, guías y cursos sobre bolsa e inversión a personas interesadas en el mercado de valores.",
+  "productos": [],
+  "enlaces_pago": [],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [],
+  "publico": "Personas interesadas en aprender sobre bolsa e inversión en el mercado de valores",
+  "llamada_a_la_accion": "",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "vamont-academy"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "academia.yml",
+    "asistente-telegram.yml",
+    "mantenimiento.yml",
+    "publicar-web.yml",
+    "redes.yml",
+    "reunion-semanal.yml",
+    "subtitulos.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
