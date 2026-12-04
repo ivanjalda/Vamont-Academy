@@ -5,11 +5,13 @@
     "2026-12-02-20",
     "2026-12-03-13",
     "2026-12-03-20",
-    "2026-12-04-13"
+    "2026-12-04-13",
+    "2026-12-04-20"
   ],
   "lessons": [
     13,
-    8
+    8,
+    7
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -73,6 +75,14 @@
     {
       "slot": "2026-12-04-13",
       "kind": "video",
+      "decision": "auto",
+      "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-04-20",
+      "kind": "leccion",
       "decision": "auto",
       "meta": "sin llave META_PAGE_TOKEN",
       "threads": "sin llave THREADS_TOKEN",
