@@ -317,6 +317,16 @@ def auto_setup(cfg):
 
 def discover(conf, token):
     """Encuentra la página por su nombre y el Instagram conectado a ella (no hace falta copiar números)."""
+    try:   # si la llave es la de la propia página (la que no caduca), ella misma dice quién es
+        me = api("me", {"fields": "id,name,instagram_business_account", "access_token": token}, "GET")
+        if me.get("instagram_business_account") is not None or \
+                (me.get("name") or "").strip().lower() == conf.get("page_name", "").lower():
+            conf["page_id"] = me["id"]
+            if not conf.get("ig_user_id") and me.get("instagram_business_account"):
+                conf["ig_user_id"] = me["instagram_business_account"]["id"]
+            return conf
+    except Exception:
+        pass
     try:
         acc = api("me/accounts", {"fields": "id,name,instagram_business_account", "limit": 100,
                                    "access_token": token}, "GET").get("data", [])
