@@ -7,12 +7,14 @@
     "2026-12-03-20",
     "2026-12-04-13",
     "2026-12-04-20",
-    "2026-12-05-13"
+    "2026-12-05-13",
+    "2026-12-05-20"
   ],
   "lessons": [
     13,
     8,
-    7
+    7,
+    4
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -96,6 +98,15 @@
       "kind": "video",
       "decision": "auto",
       "meta": "sin llave META_PAGE_TOKEN",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-05-20",
+      "kind": "leccion",
+      "decision": "auto",
+      "facebook": "1409240272281768_122098364577574214",
+      "instagram_error": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede p",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
     }
