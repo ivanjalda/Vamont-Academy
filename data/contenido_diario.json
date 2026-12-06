@@ -8,7 +8,8 @@
     "2026-12-04-13",
     "2026-12-04-20",
     "2026-12-05-13",
-    "2026-12-05-20"
+    "2026-12-05-20",
+    "2026-12-06-13"
   ],
   "lessons": [
     13,
@@ -26,7 +27,9 @@
     "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
     "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
     "protect-yourself-against-inflation-spanish-version",
-    "trading-course-in-spanish"
+    "trading-course-in-spanish",
+    "complete-trading-guide-spanish-version",
+    "protect-yourself-from-inflation-english-version-digital-guide"
   ],
   "log": [
     {
@@ -107,6 +110,15 @@
       "decision": "auto",
       "facebook": "1409240272281768_122098364577574214",
       "instagram_error": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede p",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-06-13",
+      "kind": "video",
+      "decision": "auto",
+      "facebook": "4538846389708786",
+      "instagram_error": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
     }
