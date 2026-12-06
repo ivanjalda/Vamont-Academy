@@ -40,7 +40,11 @@
       artsT: "Artículos de inversión y bolsa", artsD: "Un artículo nuevo cada día para aprender a invertir con método. En español y en inglés.",
       artDay: "Artículo del día", featDay: "Destacado del día", readArt: "Leer el artículo", seeAll: "Ver todos los artículos",
       artNone: "Muy pronto publicaremos el primer artículo.", artEnd: "Sigue aprendiendo gratis", artEndD: "Introducciones y capítulos completos de nuestros libros, sin registro y sin tarjeta.",
-      seeProd: "Ver producto"
+      seeProd: "Ver producto",
+      from: "Desde", trust: "Pago seguro con Stripe · Descarga inmediata · Español e inglés", buyNow: "Comprar",
+      planFreeT: "Plan Gratis", planFreeP: "0 $ · para siempre", planFreeL: ["Biblioteca gratuita: introducciones y prólogos", "Capítulos completos para leer en la web", "Un artículo nuevo de inversión cada día", "Escuela de Mercados: bolsas del mundo, rutas y calculadora"],
+      planFreeC: "Empezar gratis", planFreeM: "Recibir el artículo del día por correo", perMonth: "/mes", planPaidTag: "Premium · suscripción mensual por correo",
+      subsSoon: "Muy pronto · Avísame", subsFree: "Gratis y Premium: empieza gratis hoy y pasa a Premium cuando quieras."
     },
     en: {
       nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/articulos", "Articles"], ["#/s/subs", "Subscriptions"]],
@@ -80,7 +84,11 @@
       artsT: "Investing and stock market articles", artsD: "A new article every day to learn to invest with a method. In English and Spanish.",
       artDay: "Article of the day", featDay: "Featured today", readArt: "Read the article", seeAll: "See all articles",
       artNone: "Our first article is coming very soon.", artEnd: "Keep learning for free", artEndD: "Introductions and full chapters of our books, with no sign-up and no card.",
-      seeProd: "View product"
+      seeProd: "View product",
+      from: "From", trust: "Secure payment with Stripe · Instant download · English and Spanish", buyNow: "Buy",
+      planFreeT: "Free plan", planFreeP: "$0 · forever", planFreeL: ["Free library: introductions and prologues", "Full chapters to read on the site", "A new investing article every day", "Markets School: world exchanges, learning path and calculator"],
+      planFreeC: "Start free", planFreeM: "Get the article of the day by email", perMonth: "/month", planPaidTag: "Premium · monthly email subscription",
+      subsSoon: "Coming soon · Notify me", subsFree: "Free and Premium: start free today and upgrade whenever you like."
     }
   };
   var L = "es", CAT = { products: [], links: {} }, ED = "auto", MU = {}, ART = [], DEST = {};
@@ -97,11 +105,17 @@
     var img = p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '<div class="ph">V</div>';
     var flag = p.kind === "course" ? "ES" : (p.lang || "es").toUpperCase();
     return '<a class="card" href="#/p/' + esc(p.id) + '">' + img + '<span class="flag">' + flag + '</span>' +
-      '<h3>' + esc(p.title) + '</h3><div class="price">' + (p.price_usd > 0 ? (p.compare_usd ? '<s>' + money(p.compare_usd) + '</s> ' : '') + money(p.price_usd) : t("get")) + '</div></a>';
+      '<h3>' + esc(p.title) + '</h3><div class="price">' + (p.price_usd > 0 ? (p.compare_usd ? '<s>' + money(p.compare_usd) + '</s> ' : '') + money(p.price_usd) : t("get")) + '</div>' +
+      (p.pay_url && p.price_usd > 0 ? '<span class="buy-mini">' + t("buyNow") + ' →</span>' : '') + '</a>';
+  }
+  function kindOf(p) { return p.kind === "book" && /(^|-)guide(-|$)/.test(p.id) ? "guide" : p.kind; }
+  function minPrice() {
+    var v = CAT.products.filter(function (p) { return p.pay_url && p.price_usd > 0; }).map(function (p) { return +p.price_usd; });
+    return v.length ? Math.min.apply(null, v) : 0;
   }
   function list(kind) {
     return CAT.products.filter(function (p) {
-      if (p.kind !== kind) return false;
+      if (kindOf(p) !== kind) return false;
       if (kind === "course" || ED === "all") return true;
       var want = ED === "auto" ? L : ED;
       return p.lang === want;
@@ -109,6 +123,7 @@
   }
   function section(kind, limit) {
     var items = list(kind); if (limit) items = items.slice(0, limit);
+    if (!items.length && limit) return "";
     return '<section class="sec"><div class="sec-h"><h2>' + t(kind) + '</h2><p>' + t(kind + "Sub") + '</p></div>' +
       (items.length ? '<div class="grid">' + items.map(card).join("") + '</div>' : '<p class="muted">' + t("none") + '</p>') + '</section>';
   }
@@ -134,14 +149,25 @@
       '<p class="free-note">' + esc(t(key + "F")) + '</p>' +
       '<div class="plat-f"><span class="pp">' + esc(t(key + "P")) + '</span><span class="btn">' + esc(t(key + "C")) + ' →</span></div></a>';
   }
+  function planFree() {
+    return '<div class="sub plan plan-free"><span class="tag">' + t("planFreeT") + '</span><h3>Valmont &amp; Co. · ' + t("planFreeT") + '</h3><div class="pp">' + t("planFreeP") + '</div>' +
+      '<ul>' + t("planFreeL").map(function (x) { return '<li>' + x + '</li>'; }).join("") + '</ul>' +
+      '<div class="plat-f"><a class="btn" href="#/s/free">' + t("planFreeC") + ' →</a> <a class="btn ghost" href="mailto:info@valmontco.com?subject=' + encodeURIComponent(L === "es" ? "Alta gratis: artículo del día" : "Free sign-up: article of the day") + '">' + t("planFreeM") + '</a></div></div>';
+  }
+  function planPaid(p) {
+    var txt = String(p.body || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 220);
+    var act = p.pay_url ? '<a class="btn" href="' + esc(p.pay_url) + '">' + t("buyNow") + ' · ' + money(p.price_usd) + t("perMonth") + '</a>'
+      : '<a class="btn off" href="mailto:info@valmontco.com?subject=' + encodeURIComponent(p.title.replace(/"/g, "")) + '">' + t("subsSoon") + '</a>';
+    return '<div class="sub plan plan-paid">' + (p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '') +
+      '<span class="tag">' + t("planPaidTag") + '</span><h3>' + esc(p.title.replace(/^"|"$/g, "")) + '</h3><div class="pp">' + (p.compare_usd ? '<s>' + money(p.compare_usd) + '</s> ' : '') + money(p.price_usd) + t("perMonth") + '</div>' +
+      '<p>' + esc(txt) + '…</p><div class="plat-f">' + act + ' <a class="btn ghost" href="#/p/' + esc(p.id) + '">' + t("seeProd") + '</a></div></div>';
+  }
   function subs() {
-    return '<section class="sec"><div class="sec-h"><h2>' + t("subs") + '</h2><p>' + t("subsSub") + '</p></div><div class="subs">' +
-      plat("nexus", true) + plat("equity", true) + '</div></section>';
+    var paid = CAT.products.filter(function (p) { return p.kind === "subscription"; });
+    return '<section class="sec" id="suscripciones"><div class="sec-h"><h2>' + t("subs") + '</h2><p>' + t("subsFree") + '</p></div><div class="subs">' +
+      planFree() + paid.map(planPaid).join("") + '</div></section>';
   }
-  function promo() {
-    return '<section class="promo"><div class="promo-t"><span class="tag">Valmont &amp; Co. · Partners</span><h2>' + t("promoT") + '</h2><p>' + t("promoD") + '</p></div>' +
-      '<div class="subs">' + plat("nexus", false) + plat("equity", false) + '</div></section>';
-  }
+  function promo() { return ""; }  /* Valmont solo muestra sus propios productos (regla de no mezclar negocios) */
   function byId(id) { return CAT.products.filter(function (x) { return x.id === id; })[0]; }
   function readCard(p) {
     var img = p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '<div class="ph">V</div>';
@@ -210,7 +236,9 @@
     return out ? '<section class="day-strip">' + out + '</section>' : "";
   }
   function home() {
-    return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p><div><a class="btn" href="#/s/free">' + t("cta") + '</a> <a class="btn ghost" href="#/s/book">' + t("ctaB") + '</a></div></section>' +
+    return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p>' +
+      (minPrice() ? '<p class="hero-price"><b>' + t("from") + ' ' + money(minPrice()) + '</b> · ' + t("trust") + '</p>' : '') +
+      '<div><a class="btn" href="#/s/book">' + t("ctaB") + '</a> <a class="btn ghost" href="#/s/free">' + t("cta") + '</a></div></section>' +
       dayStrip() + edBar() + section("free", 4) + readSection(4) + section("book", 8) + promo() + schoolTeaser() + section("guide", 8) + section("course", 6) + subs();
   }
   function product(id) {
@@ -218,9 +246,9 @@
     if (!p) return home();
     var gal = (p.images || []).map(function (s) { return '<img src="' + esc(s) + '" alt="' + esc(p.title) + '">'; }).join("");
     var act;
-    if (p.kind === "subscription") {  /* las suscripciones van a su plataforma: Nexus (trading) o Equity (inversión) */
-      var k = /nexus|trading|alert|señal|signal|cripto|crypto|forex/i.test(p.title + " " + (p.body || "")) ? "nexus" : "equity";
-      return '<a class="back" href="#/s/subs">' + t("back") + '</a><section class="sec"><div class="sec-h"><h2>' + esc(p.title) + '</h2><p>' + t("subsSub") + '</p></div><div class="subs">' + plat(k, true) + '</div></section>';
+    if (p.kind === "subscription") {
+      return '<a class="back" href="#/s/subs">' + t("back") + '</a><section class="sec"><div class="sec-h"><h2>' + esc(p.title.replace(/^"|"$/g, "")) + '</h2><p>' + t("subsFree") + '</p></div><div class="subs">' + planPaid(p) + planFree() + '</div>' +
+        '<div class="body">' + (p.body || "") + '</div><p class="muted small">' + t("disc") + '</p></section>';
     }
     if (p.kind === "free" && p.free_url) act = '<a class="btn" target="_blank" rel="noopener" href="' + esc(p.free_url) + '">' + t("get") + '</a>';
     else if (p.pay_url) act = '<a class="btn" href="' + esc(p.pay_url) + '">' + t("buy") + ' · ' + money(p.price_usd) + '</a><p class="muted small">' + t("instant") + '</p>';
@@ -234,14 +262,14 @@
       '<div class="body">' + (p.body || "") + '</div><p class="muted small">' + t("disc") + '</p></div></article>' + promo();
   }
   function legal(k) {
-    var c = 'Valmont &amp; Co. — Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com';
+    var c = 'Valmont &amp; Co. — Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com';
     var txt = {
       es: { legal: "Valmont &amp; Co. es una marca de Community16 LLC (Nuevo México, EE. UU.). " + c,
-            privacy: "Solo tratamos los datos necesarios para cobrar y entregar tu compra. Los pagos los procesa Stripe; no guardamos datos de tarjetas. Puedes pedir la eliminación de tus datos escribiendo a community16jalda@gmail.com.",
+            privacy: "Solo tratamos los datos necesarios para cobrar y entregar tu compra. Los pagos los procesa Stripe; no guardamos datos de tarjetas. Puedes pedir la eliminación de tus datos escribiendo a info@valmontco.com.",
             terms: "Los productos son contenido digital para uso personal. Queda prohibida su redistribución. El contenido es educativo y no constituye asesoramiento financiero.",
             refunds: "Al ser contenido digital de descarga inmediata, al comprar aceptas que la entrega empiece en el acto. Si el archivo no funciona o no lo recibes, escríbenos en 14 días y lo solucionamos o te devolvemos el dinero." },
       en: { legal: "Valmont &amp; Co. is a brand of Community16 LLC (New Mexico, USA). " + c,
-            privacy: "We only process the data needed to charge and deliver your purchase. Payments are processed by Stripe; we never store card data. To request deletion of your data, write to community16jalda@gmail.com.",
+            privacy: "We only process the data needed to charge and deliver your purchase. Payments are processed by Stripe; we never store card data. To request deletion of your data, write to info@valmontco.com.",
             terms: "Products are digital content for personal use. Redistribution is prohibited. Content is educational and not financial advice.",
             refunds: "As instantly downloadable digital content, by buying you agree that delivery starts immediately. If the file doesn't work or you don't receive it, contact us within 14 days and we'll fix it or refund you." }
     };
@@ -263,7 +291,7 @@
     if (window.VMSchool) window.VMSchool.mount(L);
     $("nav").innerHTML = t("nav").map(function (n) { return '<a href="' + n[0] + '">' + n[1] + '</a>'; }).join("");
     $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="#/l/' + k + '">' + t(k) + '</a>'; }).join(" · ") +
-      '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
+      '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
     document.documentElement.lang = L;
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });
     window.scrollTo(0, 0);
