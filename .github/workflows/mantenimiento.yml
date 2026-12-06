@@ -44,6 +44,9 @@ jobs:
       - name: Web diaria (artículo del día ES/EN y producto destacado)
         continue-on-error: true
         run: python scripts/web_diaria.py ${{ (inputs.forzar == 'articulo' || inputs.forzar == 'todo') && '--forzar' || '' }}
+      - name: Avisar a Bing de las páginas nuevas (IndexNow, gratis y sin cuenta)
+        continue-on-error: true
+        run: python scripts/indexnow.py
       - name: Mantenimiento y revisión (aviso por Telegram)
         continue-on-error: true
         run: python scripts/mantenimiento.py
