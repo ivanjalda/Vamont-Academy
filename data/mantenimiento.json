@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-05",
-  "time": "2026-12-05 22:01 UTC",
+  "date": "2026-12-06",
+  "time": "2026-12-06 15:36 UTC",
   "problems": [
-    "Motores de GitHub con fallos:\n   - Asistente de Valmont por Telegram (cada hora) (asistente-telegram.yml) falló en su última vuelta (2026-12-05 19:17 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/47558697537\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
+    "Motores de GitHub con fallos:\n   - Asistente de Valmont por Telegram (cada hora) (asistente-telegram.yml) falló en su última vuelta (2026-12-06 10:25 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/47638367272\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
     "catálogo: 23 productos revisados (fotos y botones)",
     "catálogo de Google: 17 productos",
-    "mapa del sitio: 31 direcciones",
+    "mapa del sitio: 33 direcciones",
     "portada: móvil y dirección principal",
     "publicaciones pendientes revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
     "motores de GitHub: 7 revisados"
   ],
-  "notified": "2026-12-05",
+  "notified": "2026-12-06",
   "notified_problems": [
-    "Motores de GitHub con fallos:\n   - Asistente de Valmont por Telegram (cada hora) (asistente-telegram.yml) falló en su última vuelta (2026-12-05 19:17 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/47558697537\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
+    "Motores de GitHub con fallos:\n   - Asistente de Valmont por Telegram (cada hora) (asistente-telegram.yml) falló en su última vuelta (2026-12-06 10:25 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/47638367272\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }
