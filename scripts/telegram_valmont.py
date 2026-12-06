@@ -6,7 +6,9 @@ Le escribes al bot de Valmont en español normal y:
   • te contesta con los datos reales de la academia (cursos, libros, guías, informe, reunión semanal);
   • "informe" → te manda el informe del día ahora;
   • cualquier petición de mejora (web, cursos, contenido gratis, redes, plataformas…) se guarda como
-    ORDEN DEL DUEÑO: la reunión semanal y los motores de la academia la tienen en cuenta.
+    ORDEN DEL DUEÑO: la reunión semanal y los motores de la academia la tienen en cuenta;
+  • botón «🚫 No publicar» de las piezas de redes: la pieza queda cancelada para siempre y el mensaje
+    cambia a «Cancelada». Si no lo pulsas, la pieza (ya revisada) sale sola a las 2 horas.
 Nunca toca precios ni pagos. Necesita los secretos TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID y GEMINI_API_KEY.
 """
 
@@ -111,16 +113,12 @@ def main():
     for u in res.get("result", []):
         st["offset"] = u["update_id"] + 1
         cq = u.get("callback_query") or {}
-        if cq.get("data", "").startswith(("vpub:", "vno:")):   # botones del visto bueno de redes
-            act, iid = cq["data"].split(":", 1)
-            ap = load_json("aprobaciones.json", {})
-            ap[iid] = "pub" if act == "vpub" else "no"
-            save_json("aprobaciones.json", ap)
+        if cq.get("data", "").startswith(("vveto:", "vno:", "vpub:")):   # botón «🚫 No publicar» de redes
             try:
-                telegram("answerCallbackQuery", {"callback_query_id": cq["id"],
-                                                 "text": "✅ Se publica en el próximo turno" if act == "vpub" else "❌ No se publicará"})
-            except Exception:
-                pass
+                from contenido_diario import handle_veto
+                handle_veto(cq)
+            except Exception as e:
+                log(f"no pude atender el botón: {str(e)[:120]}")
             continue
         msg = u.get("message") or {}
         if str((msg.get("chat") or {}).get("id")) != chat_ok:

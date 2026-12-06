@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publicar_ahora:
-        description: "Publicar una pieza ahora mismo"
+        description: "Crear una pieza ahora (se revisa sola y sale a las 2 h si no la frenas)"
         required: false
         default: "no"
         type: choice

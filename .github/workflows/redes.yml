@@ -9,11 +9,11 @@ on:
     - cron: "7 19 * * *"
     - cron: "37 19 * * *"
     - cron: "52 20 * * *"
-    - cron: "41 */2 * * *"   # cada 2 horas: publica lo que ya tiene tu visto bueno o lleva 24 h esperando
+    - cron: "41 */2 * * *"   # cada 2 horas: publica lo revisado que lleva 2 h sin que pulses «🚫 No publicar»
   workflow_dispatch:
     inputs:
       publicar_ahora:
-        description: "Publicar una pieza ahora mismo"
+        description: "Crear una pieza ahora (se revisa sola y sale a las 2 h si no la frenas)"
         required: false
         default: "no"
         type: choice
