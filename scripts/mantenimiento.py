@@ -11,7 +11,7 @@ Revisa cada día que todo esté bien y te avisa por Telegram SOLO de lo que fall
   • que el catálogo para Google/Pinterest/Bing (feeds/catalogo.xml) esté bien hecho;
   • que el mapa del sitio (sitemap.xml) y la portada (index.html) estén bien;
   • que los motores de GitHub (Actions) no hayan fallado y que el de redes haya funcionado en las últimas 26 h;
-  • que no haya publicaciones esperando tu visto bueno desde hace más de 30 h.
+  • que ninguna publicación revisada lleve más de 6 h esperando (deberían salir solas a las 2 h).
 No cambia nada de la web: solo revisa e informa. El último informe queda en data/mantenimiento.json.
 Uso: python scripts/mantenimiento.py            (todo)
      python scripts/mantenimiento.py --sin-red   (solo lo que no necesita Internet)
@@ -187,10 +187,10 @@ def check_pending(problems, ok):
             hours = (time.time() - float(it.get("created", 0))) / 3600
         except (TypeError, ValueError):
             continue
-        if hours > 30:
+        if hours > 6:
             old.append(f"{it.get('summary') or it.get('slot')} (hace {int(hours)} h)")
     if old:
-        problems.append(f"{len(old)} publicaciones esperan desde hace más de 30 h (deberían haberse publicado solas a las 24 h):\n   - "
+        problems.append(f"{len(old)} publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - "
                         + "\n   - ".join(old[:8]))
     ok.append("publicaciones pendientes revisadas")
 
