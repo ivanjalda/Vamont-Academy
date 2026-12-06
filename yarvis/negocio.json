@@ -1,27 +1,233 @@
 {
   "version": 1,
   "repo": "Vamont-Academy",
-  "url": "https://ivanjalda.github.io/Vamont-Academy/",
+  "url": "https://valmontco.com/",
   "nombre": "Valmont & Co.",
   "marca": {
     "nombre": "Valmont & Co.",
     "logo": "https://valmontco.com/assets/logo-512.jpg",
     "colores": [
-      "#635bff",
-      "#25d366"
+      "#0b1220",
+      "#c9a45c"
     ]
   },
   "tipo": "tienda",
   "descripcion": "Academia que ofrece libros digitales, guías y cursos sobre bolsa e inversión a personas interesadas en el mercado de valores.",
-  "productos": [],
-  "enlaces_pago": [],
+  "productos": [
+    {
+      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version",
+      "titulo": "LA VENTAJA VALMONT: Protocolo de trading de élite (Edición introductoria gratuita) (Versión en inglés)",
+      "tipo": "free",
+      "idioma": "en",
+      "precio_usd": 0.0,
+      "pago": false
+    },
+    {
+      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version",
+      "titulo": "THE VALMONT VANTAGE: Elite Trading Protocol (Free Intro Edition) (Spanish Version)",
+      "tipo": "free",
+      "idioma": "es",
+      "precio_usd": 0.0,
+      "pago": false
+    },
+    {
+      "id": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction",
+      "titulo": "LA PUERTA DE ENTRADA A VALMONT: Protocolo de acceso al mercado global (Edición digital en inglés)» (Introducción gratuita)",
+      "tipo": "free",
+      "idioma": "en",
+      "precio_usd": 0.0,
+      "pago": false
+    },
+    {
+      "id": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction",
+      "titulo": "THE VALMONT GATEWAY: Protocolo de entrada al mercado global (Edición digital en español)» (Introducción gratuita)",
+      "tipo": "free",
+      "idioma": "es",
+      "precio_usd": 0.0,
+      "pago": false
+    },
+    {
+      "id": "protect-yourself-against-inflation-spanish-version",
+      "titulo": "EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "protect-yourself-from-inflation-english-version-digital-guide",
+      "titulo": "EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Inglés)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "learn-about-the-stock-market-english-version-digital-guide",
+      "titulo": "LA INICIATIVA VALMONT: Fundamentos del Mercado Global (Edición Digital en Ingles)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "the-abcs-of-the-digital-stock-market-english-version",
+      "titulo": "LOS ABC DEL MERCADO DE VALORES (Edición Digital en Inglés)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 9.99,
+      "pago": true
+    },
+    {
+      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
+      "titulo": "MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Obra Maestra Digital)\" (Versión en Ingles)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 9.99,
+      "pago": true
+    },
+    {
+      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+      "titulo": "MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Versión Digital)\" (Versión en Español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 9.99,
+      "pago": true
+    },
+    {
+      "id": "guide-to-real-estate-on-the-stock-market",
+      "titulo": "THE VALMONT REALTY BLUEPRINT: El Protocolo Inmobiliario Líquido (Edición Digital en Español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "complete-trading-guide-english-version-digital",
+      "titulo": "THE VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Inglés)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "get-to-know-the-stock-market-spanish-version",
+      "titulo": "VALMONT GATEWAY: Protocolo de Iniciación al Mercado Global (Edición digital en español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "complete-trading-guide-spanish-version",
+      "titulo": "VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "el-abc-de-la-bolsa",
+      "titulo": "El ABC del mercado de valores (edición digital en español)",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 9.99,
+      "pago": true
+    },
+    {
+      "id": "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
+      "titulo": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (versión en inglés) (Edición digital Soberana)",
+      "tipo": "book",
+      "idioma": "en",
+      "precio_usd": 9.95,
+      "pago": true
+    },
+    {
+      "id": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "titulo": "The New Yoke: When Power Abandoned the People (versión en español) Edición Digital Premier",
+      "tipo": "book",
+      "idioma": "es",
+      "precio_usd": 9.95,
+      "pago": true
+    },
+    {
+      "id": "real-estate-courses-on-the-stock-market-in-spanish",
+      "titulo": "EL PROTOCOLO VALMONT REALTY: Inversión Inmobiliaria Estratégica en los Mercados Globales (Masterclass – Edición Digital en Español)",
+      "tipo": "course",
+      "idioma": "es",
+      "precio_usd": 59.9,
+      "pago": true
+    },
+    {
+      "id": "trading-course-in-spanish",
+      "titulo": "LA ASCENDENCIA VALMONT: Protocolo de Trading de Alto Rendimiento (Video Masterclass – Edición en Español)",
+      "tipo": "course",
+      "idioma": "es",
+      "precio_usd": 49.9,
+      "pago": true
+    },
+    {
+      "id": "learn-about-the-stock-market-course-in-spanish",
+      "titulo": "THE VALMONT MASTERY: La Iniciación al Mercado Global (Video Masterclass – Versión en Español)",
+      "tipo": "course",
+      "idioma": "es",
+      "precio_usd": 59.9,
+      "pago": true
+    },
+    {
+      "id": "real-estate-guide-to-the-stock-market-english-version-digital",
+      "titulo": "VALMONT EQUITY ESTATE: Una clase magistral en bienes raíces sintéticos (Edición digital en inglés)",
+      "tipo": "course",
+      "idioma": "en",
+      "precio_usd": 5.99,
+      "pago": true
+    },
+    {
+      "id": "trading-group-subscription-1-month",
+      "titulo": "EL PULSO DE VALMONT: Ejecución Táctica y Acción del Precio (Suscripción mensual por correo electrónico)",
+      "tipo": "subscription",
+      "idioma": "es",
+      "precio_usd": 9.99,
+      "pago": false
+    },
+    {
+      "id": "subscription-of-a-group-of-shares-on-the-stock-exchange",
+      "titulo": "THE VALMONT INSIDER: Informe de Inteligencia de Mercado (Suscripción Mensual por Correo Electrónico)",
+      "tipo": "subscription",
+      "idioma": "es",
+      "precio_usd": 9.99,
+      "pago": false
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/8x2aEY0EIdOY2Qe22a1gZ1a",
+    "https://buy.stripe.com/3cI28sbjmaCM4YmeOW1gZ14",
+    "https://buy.stripe.com/eVqaEY7365iseyW6iq1gZ13",
+    "https://buy.stripe.com/6oU4gAcnq26g76ucGO1gZ1f",
+    "https://buy.stripe.com/6oU14o5Z2aCMbmK6iq1gZ1d",
+    "https://buy.stripe.com/eVq6oIevy26g2Qe7mu1gZ1e",
+    "https://buy.stripe.com/cNicN6aficKUeyW5em1gZ1c",
+    "https://buy.stripe.com/5kQ4gAbjm5iseyWdKS1gZ15",
+    "https://buy.stripe.com/8x27sM1IM7qAcqO22a1gZ1b",
+    "https://buy.stripe.com/cNi7sM87acKU62q0Y61gZ19",
+    "https://buy.stripe.com/6oU28sfzCcKU0I636e1gZ1g",
+    "https://buy.stripe.com/3cI28s2MQ4eo0I64ai1gZ10",
+    "https://buy.stripe.com/7sY8wQ0EI8uEbmKbCK1gZ11",
+    "https://buy.stripe.com/9B614objm7qA62q5em1gZ17",
+    "https://buy.stripe.com/dRmcN63QUbGQ0I69uC1gZ18",
+    "https://buy.stripe.com/3cI28s9befX63UieOW1gZ16",
+    "https://buy.stripe.com/cNi9AUcnq12c3Ui22a1gZ12"
+  ],
   "idiomas": [
     "es",
     "en"
   ],
-  "paises": [],
+  "paises": [
+    "US",
+    "ES"
+  ],
   "publico": "Personas interesadas en aprender sobre bolsa e inversión en el mercado de valores",
-  "llamada_a_la_accion": "",
+  "llamada_a_la_accion": "Ver libros desde $5.99 · Empieza gratis",
   "objetivo_mensual_eur": null,
   "stripe": {
     "productos": [],
