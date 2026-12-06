@@ -1,0 +1,122 @@
+{
+ "negocio": "Valmont & Co.",
+ "repo": "Vamont-Academy",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:16+00:00",
+ "dominio": null,
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": false,
+  "redes_enlazadas": {
+   "instagram": true,
+   "facebook": false,
+   "tiktok": true,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://ivanjalda.github.io/Vamont-Academy/"
+ },
+ "canales": {
+  "stripe": true,
+  "meta": true,
+  "threads": true,
+  "tiktok": true,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": false,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "academia.yml": [
+   "23 * * * *"
+  ],
+  "asistente-telegram.yml": [
+   "17 * * * *"
+  ],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "mantenimiento.yml": [
+   "17 6 * * *",
+   "47 14 * * *",
+   "29 8 * * 1"
+  ],
+  "publicar-web.yml": [],
+  "redes.yml": [
+   "7 12 * * *",
+   "37 12 * * *",
+   "52 13 * * *",
+   "7 19 * * *",
+   "37 19 * * *",
+   "52 20 * * *",
+   "41 */2 * * *"
+  ],
+  "reunion-semanal.yml": [
+   "34 7 * * *"
+  ],
+  "subtitulos.yml": []
+ },
+ "ejecuciones": {
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:15:45Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-06T19:17:44Z",
+   "fallos_recientes": 9
+  },
+  "reunion-semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:32:30Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T15:38:13Z",
+   "fallos_recientes": 0
+  },
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:55:20Z",
+   "fallos_recientes": 0
+  },
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T12:08:25Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [
+  {
+   "gravedad": "alto",
+   "codigo": "fallo_asistente-telegram.yml",
+   "texto": "La última ejecución de asistente-telegram.yml falló"
+  }
+ ],
+ "pendientes": [
+  {
+   "codigo": "dominio",
+   "texto": "Falta dominio propio"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
