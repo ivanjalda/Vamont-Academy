@@ -9,13 +9,15 @@
     "2026-12-04-20",
     "2026-12-05-13",
     "2026-12-05-20",
-    "2026-12-06-13"
+    "2026-12-06-13",
+    "2026-12-06-20"
   ],
   "lessons": [
     13,
     8,
     7,
-    4
+    4,
+    9
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -119,6 +121,15 @@
       "decision": "auto",
       "facebook": "4538846389708786",
       "instagram_error": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-06-20",
+      "kind": "leccion",
+      "decision": "auto",
+      "facebook": "1409240272281768_122099218347574214",
+      "instagram": "18109395413017725",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
     }
