@@ -389,7 +389,44 @@ def build_site(db):
         f.write("</urlset>\n")
     with open(os.path.join(ROOT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    static_catalog(visible)
     log(f"Web generada: {len(visible)} productos.")
+
+
+def static_catalog(visible):
+    """Lista fija de productos con su botón de compra dentro de index.html (para buscadores y
+    navegadores sin JavaScript). Se rellena entre <!--CATALOGO--> y <!--/CATALOGO-->."""
+    ruta = os.path.join(ROOT, "index.html")
+    try:
+        page = open(ruta, encoding="utf-8").read()
+    except OSError:
+        return
+    if "<!--CATALOGO-->" not in page or "<!--/CATALOGO-->" not in page:
+        return
+    e = lambda x: html.escape(str(x or ""), quote=True)
+    nombres = {"free": "Gratis · Free", "book": "Libros · Books", "course": "Cursos · Courses", "subscription": "Suscripciones · Subscriptions"}
+    filas = []
+    for kind in ("book", "course", "subscription", "free"):
+        grupo = [p for p in visible if p.get("kind") == kind]
+        if not grupo:
+            continue
+        filas.append(f"<h2>{nombres[kind]}</h2><ul>")
+        for p in grupo:
+            titulo = e(str(p.get("title", "")).strip('"'))
+            precio = f" — ${e(p.get('price_usd'))}" if p.get("price_usd") else ""
+            if p.get("pay_url"):
+                boton = f' · <a href="{e(p["pay_url"])}">Comprar / Buy</a>'
+            elif p.get("free_url"):
+                boton = f' · <a href="{e(p["free_url"])}">Descargar gratis / Free download</a>'
+            else:
+                boton = ""
+            filas.append(f'<li><a href="{SITE}/p/{e(p["id"])}/">{titulo}</a>{precio}{boton}</li>')
+        filas.append("</ul>")
+    bloque = "<h1>Valmont &amp; Co. — Libros, guías y cursos de bolsa · Stock market books and courses</h1>" + "".join(filas)
+    nuevo = re.sub(r"<!--CATALOGO-->.*?<!--/CATALOGO-->", lambda m: "<!--CATALOGO-->" + bloque + "<!--/CATALOGO-->", page, flags=re.S)
+    if nuevo != page:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(nuevo)
 
 
 # ------------------------------------------------------------------ 5. Vigilante
