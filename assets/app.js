@@ -256,6 +256,7 @@
     if (MU[p.id]) act += ' <a class="btn ghost" href="#/m/' + esc(p.id) + '">' + t("readFrag") + '</a>';
     else if (COURSE_GUIDE[p.id] && MU[COURSE_GUIDE[p.id]]) act += ' <a class="btn ghost" href="#/m/' + esc(COURSE_GUIDE[p.id]) + '">' + t("courseFree") + '</a>';
     if (p.amazon_url || (CAT.amazon && p.kind === "book")) act += ' <a class="btn ghost" target="_blank" rel="noopener" href="' + esc(p.amazon_url || CAT.amazon) + '">' + t("amazon") + '</a>';
+    if (p.pair) act += '<p class="small"><a href="#/p/' + esc(p.pair) + '">' + (p.lang === "en" ? (L === "es" ? "Edición en español →" : "Spanish edition →") : (L === "es" ? "Edición en inglés →" : "English edition →")) + '</a></p>';
     return '<a class="back" href="#/">' + t("back") + '</a><article class="prod"><div class="gal">' + (gal || '<div class="ph big">V</div>') + '</div><div class="info">' +
       '<span class="flag">' + (p.kind === "course" ? "ES" : (p.lang || "es").toUpperCase()) + '</span><h1>' + esc(p.title) + '</h1>' +
       '<div class="price big">' + (p.price_usd > 0 ? money(p.price_usd) : t("get")) + '</div>' + act +
