@@ -107,7 +107,19 @@ def main():
         telegram("deleteWebhook")
     except Exception:
         pass
+    try:
+        telegram("getMe")
+    except Exception as e:
+        if "401" in str(e):
+            # Token caducado o cambiado: el asistente espera sin fallar hasta que llegue el nuevo (autorizaciones, punto 21).
+            print("::warning::El token del bot de Valmont ya no vale (error 401). Falta el token nuevo de @BotFather en el secreto TELEGRAM_BOT_TOKEN.")
+            stt = load_json("telegram_valmont.json", {"offset": 0})
+            stt["token"] = "caducado"
+            save_json("telegram_valmont.json", stt)
+            return 0
+        raise
     st = load_json("telegram_valmont.json", {"offset": 0})
+    st.pop("token", None)
     res = telegram("getUpdates", {"offset": st.get("offset", 0), "timeout": 0}) or {}
     chat_ok = str(env("TELEGRAM_CHAT_ID"))
     for u in res.get("result", []):
