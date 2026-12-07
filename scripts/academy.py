@@ -303,10 +303,17 @@ def page_html(p):
     lazy = ' loading="lazy"'
     gal = "".join(f'<img src="/{e(i)}" alt="{title}"{lazy if n else ""}>' for n, i in enumerate((p.get("images") or [])[:6]))
     ld_txt = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    other = PAIRS.get(p["id"])  # la misma obra en el otro idioma
+    alt = ""
+    if other:
+        o_lang = "es" if lang == "en" else "en"
+        alt = (f'<link rel="alternate" hreflang="{lang}" href="{url}">'
+               f'<link rel="alternate" hreflang="{o_lang}" href="{SITE}/p/{other}/">')
+        act += f'<p><a href="{SITE}/p/{other}/" hreflang="{o_lang}">{"Read it in Spanish →" if lang == "en" else "Léelo en inglés →"}</a></p>'
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} · Valmont &amp; Co.</title><meta name="description" content="{desc}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{e(img)}">
 <meta property="og:type" content="product"><meta property="og:url" content="{url}">
 <link rel="icon" type="image/png" href="/assets/brand/vc-seal-96.png">
@@ -379,8 +386,13 @@ def localized(p, tx):
     return q
 
 
+PAIRS = {}
+
+
 def build_site(db):
     tx = load_json("textos.json", {})
+    PAIRS.clear()
+    PAIRS.update({k: v["pair"] for k, v in tx.items() if isinstance(v, dict) and v.get("pair") in db})
     visible = [localized(p, tx) for p in db.values() if not p.get("hidden")]
     order = {"free": 0, "book": 1, "guide": 2, "course": 3, "subscription": 4}
     visible.sort(key=lambda p: (order.get(p["kind"], 9), -p.get("sales", 0), p["title"]))
@@ -389,7 +401,7 @@ def build_site(db):
         pub.append({k: p.get(k) for k in ("id", "title", "kind", "lang", "price_usd", "compare_usd", "body", "images",
                                           "pay_url", "amazon_url", "free_url", "sales")})
         t = tx.get(p["id"], {})
-        for k in ("title_en", "body_en", "title_es"):
+        for k in ("title_en", "body_en", "title_es", "pair"):
             if t.get(k):
                 pub[-1][k] = t[k]
     save_json("catalog.json", {"updated": TODAY, "products": pub,
