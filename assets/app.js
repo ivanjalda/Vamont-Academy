@@ -28,6 +28,8 @@
       join: "Unirme", none: "Pronto habrá productos aquí.",
       thanks: "¡Gracias por tu compra!", thanksD: "Tu enlace de descarga aparece en la página de pago y en el correo de Stripe. Si tienes cualquier problema, escríbenos.",
       legal: "Aviso legal", privacy: "Privacidad", terms: "Condiciones", refunds: "Devoluciones",
+      fFmt: "Formato", fLang: "Idioma", fDel: "Entrega", fPay: "Pago", fGuar: "Garantía", fBook: "Libro digital", fGuide: "Guía digital", fCourse: "Curso en vídeo", fFree: "Descarga gratis", fEs: "Español", fEn: "Inglés", fNow: "Inmediata, al terminar el pago", fStripe: "Seguro con Stripe", fG: "Si el archivo no funciona o no te llega, en 14 días te lo solucionamos o te devolvemos el dinero", fEdu: "Contenido educativo: sin promesas de rentabilidad",
+      w1: "Español e inglés", w2: "Descarga inmediata", w3: "Pago seguro con Stripe", w4: "Garantía de 14 días", w5: "Sin promesas falsas",
       disc: "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida.",
       libT: "Biblioteca gratuita Valmont", libD: "Descarga nuestras introducciones y lee gratis capítulos completos de los libros y guías. Sin registro, sin tarjeta.",
       readT: "Lee gratis el primer capítulo", readD: "Fragmentos reales de nuestros libros y guías, para que conozcas el método antes de comprar.",
@@ -72,6 +74,8 @@
       join: "Join", none: "Products coming soon.",
       thanks: "Thank you for your purchase!", thanksD: "Your download link is shown on the payment page and in the Stripe email. If anything goes wrong, write to us.",
       legal: "Legal notice", privacy: "Privacy", terms: "Terms", refunds: "Refunds",
+      fFmt: "Format", fLang: "Language", fDel: "Delivery", fPay: "Payment", fGuar: "Guarantee", fBook: "eBook", fGuide: "Digital guide", fCourse: "Video course", fFree: "Free download", fEs: "Spanish", fEn: "English", fNow: "Instant, right after payment", fStripe: "Secure with Stripe", fG: "If the file doesn't work or doesn't arrive, contact us within 14 days and we'll fix it or refund you", fEdu: "Educational content: no profit promises",
+      w1: "English & Spanish", w2: "Instant download", w3: "Secure payment with Stripe", w4: "14-day guarantee", w5: "No false promises",
       disc: "Educational content. Not personalised financial advice. Investing involves risk of loss.",
       libT: "The Valmont free library", libD: "Download our introductions and read full chapters of our books and guides for free. No sign-up, no card.",
       readT: "Read the first chapter free", readD: "Real excerpts from our books and guides, so you can get to know the method before you buy.",
@@ -239,6 +243,7 @@
     return '<section class="hero hero-lux"><img class="hero-logo" src="assets/brand/valmont-shield.jpg" alt="Valmont &amp; Co. — Investment &amp; Trading Academy" width="688" height="560"><h1>' + t("hero") + '</h1><p>' + t("heroSub") + '</p>' +
       (minPrice() ? '<p class="hero-price"><b>' + t("from") + ' ' + money(minPrice()) + '</b> · ' + t("trust") + '</p>' : '') +
       '<div><a class="btn" href="#/s/book">' + t("ctaB") + '</a> <a class="btn ghost" href="#/s/free">' + t("cta") + '</a></div></section>' +
+      '<ul class="why">' + ["w1", "w2", "w3", "w4", "w5"].map(function (k) { return '<li>✓ ' + t(k) + '</li>'; }).join("") + '</ul>' +
       dayStrip() + edBar() + section("free", 4) + readSection(4) + section("book", 8) + promo() + schoolTeaser() + section("guide", 8) + section("course", 6) + subs();
   }
   function product(id) {
@@ -256,6 +261,10 @@
     if (MU[p.id]) act += ' <a class="btn ghost" href="#/m/' + esc(p.id) + '">' + t("readFrag") + '</a>';
     else if (COURSE_GUIDE[p.id] && MU[COURSE_GUIDE[p.id]]) act += ' <a class="btn ghost" href="#/m/' + esc(COURSE_GUIDE[p.id]) + '">' + t("courseFree") + '</a>';
     if (p.amazon_url || (CAT.amazon && p.kind === "book")) act += ' <a class="btn ghost" target="_blank" rel="noopener" href="' + esc(p.amazon_url || CAT.amazon) + '">' + t("amazon") + '</a>';
+    var fk = p.kind === "free" ? "fFree" : (p.kind === "course" ? "fCourse" : (kindOf(p) === "guide" ? "fGuide" : "fBook"));
+    act += '<ul class="facts"><li><b>' + t("fFmt") + ':</b> ' + t(fk) + '</li><li><b>' + t("fLang") + ':</b> ' + t((p.kind === "course" || (p.lang || "es") === "es") ? "fEs" : "fEn") + '</li>' +
+      (p.price_usd > 0 ? '<li><b>' + t("fDel") + ':</b> ' + t("fNow") + '</li><li><b>' + t("fPay") + ':</b> ' + t("fStripe") + '</li><li><b>' + t("fGuar") + ':</b> ' + t("fG") + '</li>' : '') +
+      '<li>' + t("fEdu") + '</li></ul>';
     if (p.pair) act += '<p class="small"><a href="#/p/' + esc(p.pair) + '">' + (p.lang === "en" ? (L === "es" ? "Edición en español →" : "Spanish edition →") : (L === "es" ? "Edición en inglés →" : "English edition →")) + '</a></p>';
     return '<a class="back" href="#/">' + t("back") + '</a><article class="prod"><div class="gal">' + (gal || '<div class="ph big">V</div>') + '</div><div class="info">' +
       '<span class="flag">' + (p.kind === "course" ? "ES" : (p.lang || "es").toUpperCase()) + '</span><h1>' + esc(p.title) + '</h1>' +
