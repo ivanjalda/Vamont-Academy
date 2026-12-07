@@ -1,0 +1,222 @@
+{
+  "_nota": "Páginas de búsqueda (Google/Bing) para EE. UU. en inglés (/learn/) y español (/aprende/). Las genera scripts/guias_seo.py. Contenido educativo, sin consejos personalizados.",
+  "guias": [
+    {
+      "id": "start-investing",
+      "en": {
+        "slug": "how-to-start-investing-with-little-money",
+        "title": "How to Start Investing With Little Money (Beginner's Guide for the U.S.)",
+        "desc": "A plain-English guide to start investing in the U.S. with a small budget: emergency fund, brokerage account, ETFs, fractional shares and the mistakes to avoid.",
+        "h1": "How to start investing with little money",
+        "intro": "You don't need thousands of dollars to start. What you need is a clear order of steps and the discipline to repeat them every month.",
+        "sections": [
+          {"h": "1. Build a small safety cushion first", "p": "Before investing, keep some money aside for emergencies in a savings account. That way you won't be forced to sell your investments at a bad moment if something unexpected happens."},
+          {"h": "2. Open a brokerage account", "p": "A brokerage account is where you buy and sell stocks and funds. Many U.S. brokers have no minimum deposit and no commission on stock and ETF trades. Compare fees, ease of use and customer service before you choose."},
+          {"h": "3. Start with broad, low-cost funds", "p": "An index fund or ETF lets you own a small piece of hundreds of companies at once. It is one of the simplest ways for beginners to diversify and avoid betting everything on one company."},
+          {"h": "4. Use fractional shares and automatic deposits", "p": "Many brokers let you buy fractions of a share, so a small amount is enough to start. Setting up a fixed monthly deposit turns investing into a habit and smooths out the ups and downs of the market."},
+          {"h": "5. Avoid the classic beginner mistakes", "p": "Don't invest money you'll need soon, don't follow hot tips on social media, don't check prices every hour, and never invest in something you don't understand."}
+        ],
+        "faq": [
+          {"q": "How much money do I need to start investing?", "a": "With fractional shares, many brokers let you start with a very small amount. What matters most is investing regularly."},
+          {"q": "Is investing in the stock market safe?", "a": "Every investment carries risk, and you can lose money. Diversifying, thinking long term and only investing money you won't need soon reduce that risk."},
+          {"q": "Should I start with stocks or ETFs?", "a": "Many beginners start with broad ETFs because they spread the risk across many companies. Individual stocks require more study."}
+        ],
+        "products": ["learn-about-the-stock-market-english-version-digital-guide", "the-abcs-of-the-digital-stock-market-english-version"],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "como-empezar-a-invertir-con-poco-dinero",
+        "title": "Cómo empezar a invertir con poco dinero en Estados Unidos (guía en español)",
+        "desc": "Guía en español para empezar a invertir en EE. UU. con poco dinero: colchón de emergencia, cuenta de bolsa, ETF, fracciones de acciones y errores que debes evitar.",
+        "h1": "Cómo empezar a invertir con poco dinero",
+        "intro": "No hacen falta miles de dólares para empezar. Hace falta un orden claro de pasos y la constancia de repetirlos cada mes.",
+        "sections": [
+          {"h": "1. Primero, un pequeño colchón", "p": "Antes de invertir, guarda algo de dinero para emergencias en una cuenta de ahorro. Así no tendrás que vender tus inversiones en mal momento si surge un imprevisto."},
+          {"h": "2. Abre una cuenta en un bróker", "p": "La cuenta de bolsa es donde compras y vendes acciones y fondos. Muchos brókers de EE. UU. no piden depósito mínimo ni cobran comisión por comprar acciones o ETF. Compara costes, facilidad de uso y atención en español antes de elegir. Si no tienes número de Seguro Social, pregunta al bróker si acepta ITIN."},
+          {"h": "3. Empieza con fondos amplios y baratos", "p": "Un fondo indexado o un ETF te da un trocito de cientos de empresas a la vez. Es una de las formas más sencillas de repartir el riesgo y no apostarlo todo a una sola empresa."},
+          {"h": "4. Usa fracciones de acciones y aportes automáticos", "p": "Muchos brókers permiten comprar fracciones de una acción, así que con poco dinero ya puedes empezar. Programar un aporte fijo cada mes convierte la inversión en un hábito y suaviza las subidas y bajadas."},
+          {"h": "5. Evita los errores típicos", "p": "No inviertas dinero que vayas a necesitar pronto, no sigas «chivatazos» de redes sociales, no mires el precio cada hora y nunca inviertas en algo que no entiendas."}
+        ],
+        "faq": [
+          {"q": "¿Cuánto dinero necesito para empezar a invertir?", "a": "Con las fracciones de acciones, muchos brókers permiten empezar con muy poco. Lo importante es invertir con regularidad."},
+          {"q": "¿Puedo invertir en EE. UU. sin Seguro Social?", "a": "Algunos brókers aceptan el número ITIN. Cada bróker tiene sus requisitos, así que confírmalo directamente con ellos."},
+          {"q": "¿Es seguro invertir en bolsa?", "a": "Toda inversión tiene riesgo y se puede perder dinero. Diversificar, pensar a largo plazo e invertir solo lo que no vas a necesitar reduce ese riesgo."}
+        ],
+        "products": ["get-to-know-the-stock-market-spanish-version", "el-abc-de-la-bolsa"],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "reits",
+      "en": {
+        "slug": "what-is-a-reit-real-estate-investing-without-buying-property",
+        "title": "What Is a REIT? How to Invest in Real Estate Without Buying Property",
+        "desc": "Learn what REITs are, how they pay dividends, their types and risks, and how to invest in real estate through the stock market without a mortgage or tenants.",
+        "h1": "What is a REIT and how to invest in real estate without buying a house",
+        "intro": "A REIT lets you earn income from apartments, warehouses, offices or shopping centers without buying a property, taking a mortgage or dealing with tenants.",
+        "sections": [
+          {"h": "What a REIT is", "p": "A REIT (Real Estate Investment Trust) is a company that owns or finances income-producing real estate. Many REITs trade on the stock exchange, so you can buy and sell their shares like any stock."},
+          {"h": "How REITs pay you", "p": "In the U.S., REITs must distribute at least 90% of their taxable income to shareholders, which is why many of them pay regular dividends."},
+          {"h": "Main types", "p": "Equity REITs own buildings (homes, offices, warehouses, data centers). Mortgage REITs finance real estate and earn interest. There are also real estate ETFs that hold many REITs at once."},
+          {"h": "Advantages and risks", "p": "Advantages: small starting amount, diversification and the ability to sell any market day. Risks: prices move with the market and with interest rates, and dividends are not guaranteed."}
+        ],
+        "faq": [
+          {"q": "Are REIT dividends guaranteed?", "a": "No. They depend on the income of the properties and can be reduced."},
+          {"q": "Is a REIT better than buying a rental property?", "a": "It's different: a REIT needs far less money and no management, but you don't control the property. Many investors use both."},
+          {"q": "How do I buy a REIT?", "a": "Through any brokerage account, the same way you buy a stock or an ETF."}
+        ],
+        "products": ["real-estate-guide-to-the-stock-market-english-version-digital"],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "que-es-un-reit-invertir-en-bienes-raices-sin-comprar-casa",
+        "title": "Qué es un REIT: cómo invertir en bienes raíces sin comprar una casa",
+        "desc": "Qué son los REIT, cómo pagan dividendos, sus tipos y riesgos, y cómo invertir en bienes raíces desde la bolsa sin hipoteca ni inquilinos.",
+        "h1": "Qué es un REIT y cómo invertir en bienes raíces sin comprar una casa",
+        "intro": "Un REIT te permite cobrar rentas de apartamentos, almacenes, oficinas o centros comerciales sin comprar un inmueble, sin hipoteca y sin inquilinos.",
+        "sections": [
+          {"h": "Qué es un REIT", "p": "Un REIT (fideicomiso de inversión inmobiliaria) es una empresa que posee o financia inmuebles que generan ingresos. Muchos cotizan en bolsa, así que sus acciones se compran y se venden como cualquier otra."},
+          {"h": "Cómo te pagan", "p": "En EE. UU., los REIT deben repartir al menos el 90 % de sus ingresos imponibles entre sus accionistas; por eso muchos pagan dividendos con regularidad."},
+          {"h": "Tipos principales", "p": "Los REIT de capital poseen edificios (viviendas, oficinas, almacenes, centros de datos). Los REIT hipotecarios financian inmuebles y cobran intereses. También hay ETF inmobiliarios que reúnen muchos REIT a la vez."},
+          {"h": "Ventajas y riesgos", "p": "Ventajas: se empieza con poco dinero, se reparte el riesgo y se puede vender cualquier día de mercado. Riesgos: el precio sube y baja con la bolsa y con los tipos de interés, y los dividendos no están garantizados."}
+        ],
+        "faq": [
+          {"q": "¿Los dividendos de un REIT están garantizados?", "a": "No. Dependen de las rentas de los inmuebles y pueden bajar."},
+          {"q": "¿Es mejor un REIT que comprar una casa para alquilar?", "a": "Es distinto: el REIT pide mucho menos dinero y nada de gestión, pero no controlas el inmueble. Muchos inversores combinan ambos."},
+          {"q": "¿Cómo compro un REIT?", "a": "Desde cualquier cuenta de bróker, igual que compras una acción o un ETF."}
+        ],
+        "products": ["guide-to-real-estate-on-the-stock-market", "real-estate-courses-on-the-stock-market-in-spanish"],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "inflation",
+      "en": {
+        "slug": "how-to-protect-your-savings-from-inflation",
+        "title": "How to Protect Your Savings From Inflation: A Simple Guide",
+        "desc": "What inflation does to your savings and the main tools investors use to protect their buying power, with their pros and risks, explained simply.",
+        "h1": "How to protect your savings from inflation",
+        "intro": "When prices rise, money sitting still loses buying power every year. The goal is not to get rich fast, but to keep what you've earned working for you.",
+        "sections": [
+          {"h": "What inflation does to your money", "p": "If prices rise faster than the interest you earn, your savings buy less each year, even if the number in your account stays the same."},
+          {"h": "Inflation-protected bonds", "p": "The U.S. Treasury issues bonds whose value or interest adjusts with inflation, such as TIPS and I Bonds. They are designed to protect buying power, but each has its own rules and limits."},
+          {"h": "Stocks and real estate over the long term", "p": "Shares of solid companies and real estate (directly or through REITs) have historically helped investors keep up with inflation over long periods, although they can fall sharply in the short term."},
+          {"h": "Diversify and keep costs low", "p": "No single asset protects you in every situation. Combining several and keeping fees low is one of the most reliable ways to protect your money over time."}
+        ],
+        "faq": [
+          {"q": "Is keeping cash in the bank a bad idea?", "a": "Cash is useful for emergencies, but over long periods inflation reduces its buying power."},
+          {"q": "Does gold protect against inflation?", "a": "Some investors use it, but its price can swing a lot and it pays no income. It works best as a small part of a diversified portfolio."},
+          {"q": "What is the safest option?", "a": "It depends on your goals and timeline. Inflation-protected Treasury bonds are designed to keep buying power, with lower risk than stocks."}
+        ],
+        "products": ["protect-yourself-from-inflation-english-version-digital-guide"],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "como-proteger-tus-ahorros-de-la-inflacion",
+        "title": "Cómo proteger tus ahorros de la inflación: guía sencilla en español",
+        "desc": "Qué le hace la inflación a tus ahorros y las principales herramientas para proteger tu poder de compra, con sus ventajas y riesgos, explicadas con sencillez.",
+        "h1": "Cómo proteger tus ahorros de la inflación",
+        "intro": "Cuando los precios suben, el dinero quieto pierde poder de compra cada año. La meta no es hacerse rico rápido, sino que lo que has ganado siga trabajando para ti.",
+        "sections": [
+          {"h": "Qué le hace la inflación a tu dinero", "p": "Si los precios suben más que los intereses que recibes, tus ahorros compran menos cada año, aunque la cifra de tu cuenta siga igual."},
+          {"h": "Bonos protegidos contra la inflación", "p": "El Tesoro de EE. UU. emite bonos cuyo valor o interés se ajusta con la inflación, como los TIPS y los I Bonds. Están pensados para proteger el poder de compra, y cada uno tiene sus propias reglas y límites."},
+          {"h": "Acciones e inmuebles a largo plazo", "p": "Las acciones de empresas sólidas y los inmuebles (directamente o con REIT) han ayudado históricamente a seguir el ritmo de la inflación en plazos largos, aunque pueden caer mucho a corto plazo."},
+          {"h": "Diversifica y paga pocas comisiones", "p": "Ningún activo te protege en todas las situaciones. Combinar varios y pagar pocas comisiones es una de las formas más fiables de cuidar tu dinero con el tiempo."}
+        ],
+        "faq": [
+          {"q": "¿Es mala idea tener el dinero en el banco?", "a": "El efectivo es útil para emergencias, pero en plazos largos la inflación le resta poder de compra."},
+          {"q": "¿El oro protege de la inflación?", "a": "Algunos inversores lo usan, pero su precio puede variar mucho y no paga rentas. Funciona mejor como una parte pequeña de una cartera diversificada."},
+          {"q": "¿Cuál es la opción más segura?", "a": "Depende de tus metas y plazos. Los bonos del Tesoro protegidos contra la inflación están pensados para conservar el poder de compra, con menos riesgo que las acciones."}
+        ],
+        "products": ["protect-yourself-against-inflation-spanish-version"],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "trading",
+      "en": {
+        "slug": "trading-for-beginners-order-types-and-risk",
+        "title": "Trading for Beginners: Order Types, Trading Styles and Risk Management",
+        "desc": "Trading basics explained: market, limit and stop orders, day trading vs swing trading, position sizing and the trader psychology that protects your account.",
+        "h1": "Trading for beginners: orders, styles and risk",
+        "intro": "Trading is not guessing. It's a plan with clear rules: where you enter, where you exit and how much you're willing to lose on each trade.",
+        "sections": [
+          {"h": "The basic order types", "p": "A market order buys or sells right away at the current price. A limit order only executes at your price or better. A stop order triggers when the price reaches a level, and is often used to limit losses."},
+          {"h": "Trading styles", "p": "Scalping and day trading open and close positions within the same day. Swing trading holds for days or weeks. Position trading holds for months. Choose the style that fits your time and temperament."},
+          {"h": "Risk management first", "p": "Many traders risk only a small percentage of their account on each trade and always define their exit before entering. Protecting your capital comes before seeking profit."},
+          {"h": "Psychology and discipline", "p": "Fear and greed are a trader's biggest enemies. Writing your plan down, keeping a trading journal and respecting your stops builds the discipline that keeps you in the game."}
+        ],
+        "faq": [
+          {"q": "Is trading the same as investing?", "a": "No. Investing usually means holding assets for years; trading looks for shorter-term price moves and requires more time and risk control."},
+          {"q": "Can beginners make money trading?", "a": "It's possible but difficult, and many beginners lose money. Learning the rules and practicing with small amounts is essential."},
+          {"q": "What is a stop-loss?", "a": "An order that closes your position automatically at a set price to limit your loss."}
+        ],
+        "products": ["complete-trading-guide-english-version-digital"],
+        "free": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version"
+      },
+      "es": {
+        "slug": "trading-para-principiantes-ordenes-y-gestion-del-riesgo",
+        "title": "Trading para principiantes: tipos de órdenes, estilos y gestión del riesgo",
+        "desc": "Lo básico del trading en español: órdenes de mercado, límite y stop, day trading y swing trading, tamaño de posición y la psicología que protege tu cuenta.",
+        "h1": "Trading para principiantes: órdenes, estilos y riesgo",
+        "intro": "El trading no es adivinar. Es un plan con reglas claras: dónde entras, dónde sales y cuánto estás dispuesto a perder en cada operación.",
+        "sections": [
+          {"h": "Los tipos de órdenes básicos", "p": "La orden de mercado compra o vende al momento, al precio actual. La orden límite solo se ejecuta a tu precio o mejor. La orden stop se activa cuando el precio llega a un nivel y se usa a menudo para limitar pérdidas."},
+          {"h": "Estilos de trading", "p": "El scalping y el day trading abren y cierran posiciones en el mismo día. El swing trading mantiene días o semanas. El position trading, meses. Elige el estilo que encaje con tu tiempo y tu carácter."},
+          {"h": "Primero, el riesgo", "p": "Muchos traders arriesgan solo un pequeño porcentaje de su cuenta en cada operación y definen siempre la salida antes de entrar. Proteger el capital va antes que buscar ganancias."},
+          {"h": "Psicología y disciplina", "p": "El miedo y la avaricia son los grandes enemigos del trader. Escribir tu plan, llevar un diario de operaciones y respetar tus stops crea la disciplina que te mantiene en el juego."}
+        ],
+        "faq": [
+          {"q": "¿Trading e inversión son lo mismo?", "a": "No. Invertir suele ser mantener activos durante años; el trading busca movimientos de precio a más corto plazo y exige más tiempo y control del riesgo."},
+          {"q": "¿Un principiante puede ganar dinero con trading?", "a": "Es posible pero difícil, y muchos principiantes pierden dinero. Aprender las reglas y practicar con poco dinero es fundamental."},
+          {"q": "¿Qué es un stop-loss?", "a": "Una orden que cierra tu posición sola a un precio fijado para limitar la pérdida."}
+        ],
+        "products": ["complete-trading-guide-spanish-version", "trading-course-in-spanish"],
+        "free": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version"
+      }
+    },
+    {
+      "id": "stock-market-basics",
+      "en": {
+        "slug": "stock-market-for-beginners-how-it-works",
+        "title": "Stock Market for Beginners: How It Works, Step by Step",
+        "desc": "How the stock market works explained step by step: stocks, bonds, funds and ETFs, who sets prices, how you earn money and how to take your first steps.",
+        "h1": "The stock market for beginners: how it works",
+        "intro": "The stock market is simply a place where buyers and sellers trade pieces of companies. Once you understand who takes part and why prices move, investing becomes much less scary.",
+        "sections": [
+          {"h": "Stocks, bonds, funds and ETFs", "p": "A stock is a small piece of ownership in a company. A bond is a loan you make to a company or government in exchange for interest. Funds and ETFs bundle many stocks or bonds together."},
+          {"h": "Why prices move", "p": "Prices change with supply and demand: company results, interest rates, the economy and investor emotions all play a role."},
+          {"h": "How you can earn money", "p": "You can earn when the price of what you own rises, and through dividends that some companies pay to shareholders. You can also lose money if prices fall."},
+          {"h": "Your first steps", "p": "Learn the basics, define your goal and timeline, open a brokerage account, start small and diversified, and keep learning."}
+        ],
+        "faq": [
+          {"q": "What is the difference between a stock and an ETF?", "a": "A stock is one company; an ETF holds many companies or bonds in a single product."},
+          {"q": "When is the U.S. stock market open?", "a": "The main U.S. exchanges generally trade on weekdays during regular hours in New York time, except market holidays."},
+          {"q": "Do I need a lot of money?", "a": "No. Many brokers allow fractional shares, so you can start with a small amount."}
+        ],
+        "products": ["the-abcs-of-the-digital-stock-market-english-version", "learn-about-the-stock-market-english-version-digital-guide"],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "como-invertir-en-la-bolsa-de-estados-unidos-desde-cero",
+        "title": "Cómo invertir en la bolsa de Estados Unidos desde cero (en español)",
+        "desc": "La bolsa de EE. UU. explicada en español paso a paso: acciones, bonos, fondos y ETF, por qué se mueven los precios, cómo se gana dinero y cómo dar tus primeros pasos.",
+        "h1": "Cómo invertir en la bolsa de Estados Unidos desde cero",
+        "intro": "La bolsa es simplemente el lugar donde compradores y vendedores intercambian trocitos de empresas. Cuando entiendes quién participa y por qué se mueven los precios, invertir da mucho menos miedo.",
+        "sections": [
+          {"h": "Acciones, bonos, fondos y ETF", "p": "Una acción es una pequeña parte de una empresa. Un bono es un préstamo que haces a una empresa o a un gobierno a cambio de intereses. Los fondos y los ETF reúnen muchas acciones o bonos en un solo producto."},
+          {"h": "Por qué se mueven los precios", "p": "Los precios cambian según la oferta y la demanda: los resultados de las empresas, los tipos de interés, la economía y las emociones de los inversores influyen."},
+          {"h": "Cómo se gana dinero", "p": "Puedes ganar cuando sube el precio de lo que tienes y con los dividendos que algunas empresas reparten. También puedes perder si los precios bajan."},
+          {"h": "Tus primeros pasos", "p": "Aprende lo básico, define tu meta y tu plazo, abre una cuenta en un bróker (pregunta si atiende en español), empieza con poco y diversificado, y sigue aprendiendo."}
+        ],
+        "faq": [
+          {"q": "¿Qué diferencia hay entre una acción y un ETF?", "a": "Una acción es una sola empresa; un ETF reúne muchas empresas o bonos en un solo producto."},
+          {"q": "¿Puedo invertir en la bolsa de EE. UU. si hablo solo español?", "a": "Sí. Hay brókers con atención en español y formación como la nuestra, pensada para hispanohablantes."},
+          {"q": "¿Necesito mucho dinero?", "a": "No. Muchos brókers permiten comprar fracciones de acciones, así que se puede empezar con poco."}
+        ],
+        "products": ["el-abc-de-la-bolsa", "learn-about-the-stock-market-course-in-spanish"],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    }
+  ]
+}
