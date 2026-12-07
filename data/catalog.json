@@ -2,59 +2,8 @@
   "updated": "2026-12-07",
   "products": [
     {
-      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version",
-      "title": "\"LA VENTAJA VALMONT: Protocolo de trading de élite (Edición introductoria gratuita) (Versión en inglés)\"",
-      "kind": "free",
-      "lang": "en",
-      "price_usd": 0.0,
-      "compare_usd": null,
-      "body": "<p> Un informe introductorio exclusivo diseñado para presentar conceptos avanzados de trading institucional y ejecución sistemática en el mercado. Esta edición introductoria detalla los criterios críticos necesarios para evaluar tendencias del mercado, gestionar la volatilidad y aplicar técnicas de mitigación de riesgo de nivel élite en todas las clases de activos globales. </p> <p><b>Puntos Clave:</b></p> <ul> <li> <p><b>Perspectiva Institucional:</b> Comprensión de cómo los principales participantes del mercado analizan la estructura y la liquidez. </p> </li> <li> <p><b>Gestión de la Volatilidad:</b> Marcos esenciales para navegar con seguridad por los cambios impredecibles del mercado. </p> </li> <li> <p><b>Disciplina de Ejecución:</b> Estándares metodológicos estrictos para optimizar el momento de entrada y el control del riesgo. </p> </li> </ul>",
-      "images": [
-        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-0.png",
-        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-1.png"
-      ],
-      "pay_url": null,
-      "amazon_url": null,
-      "free_url": "https://drive.google.com/drive/folders/1FPZp1EsCJcmJGvUNy1Rrk-saPM3BrBJQ",
-      "sales": null
-    },
-    {
-      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version",
-      "title": "\"THE VALMONT VANTAGE: Elite Trading Protocol (Free Intro Edition) (Spanish Version)\"",
-      "kind": "free",
-      "lang": "es",
-      "price_usd": 0.0,
-      "compare_usd": null,
-      "body": "<p> Una edición introductoria y exclusiva orientada a revelar los fundamentos del trading institucional y el análisis táctico avanzado. Este documento gratuito establece los parámetros esenciales para comprender la liquidez, estructurar la gestión de riesgo y abordar los mercados financieros globales con una perspectiva estrictamente profesional. </p> <p><b>Puntos Clave:</b></p> <ul> <li> <p><b>Análisis de Liquidez:</b> Introducción a la lectura de flujos de capital institucionales. </p> </li> <li> <p><b>Mitigación de Riesgos:</b> Protocolos de control diseñados para proteger la integridad del capital. </p> </li> <li> <p><b>Enfoque Metodológico:</b> Bases para operar con disciplina y rigor analítico. </p> </li> </ul>",
-      "images": [
-        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-0.png",
-        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-1.png"
-      ],
-      "pay_url": null,
-      "amazon_url": null,
-      "free_url": "https://drive.google.com/drive/folders/1EF1g254n7eHAAS3JwOsKlS_ob7coUX7A",
-      "sales": null
-    },
-    {
-      "id": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction",
-      "title": "«LA PUERTA DE ENTRADA A VALMONT: Protocolo de acceso al mercado global (Edición digital en inglés)» (Introducción gratuita)",
-      "kind": "free",
-      "lang": "en",
-      "price_usd": 0.0,
-      "compare_usd": null,
-      "body": "<p> Una guía introductoria esencial para navegar en los mercados financieros globales con disciplina, claridad estructural y enfoque estratégico. Diseñada como un punto de entrada accesible a los principios de gestión de carteras de alto nivel, esta visión general gratuita establece el marco fundamental necesario para analizar el comportamiento de los activos, mitigar la exposición al riesgo y construir una estrategia de capital a largo plazo. </p> <p><b>Puntos Clave:</b></p> <ul> <li> <p><b>Dinámica Fundamental del Mercado:</b> Comprensión del flujo de capitales y la mecánica básica del mercado. </p> </li> <li> <p><b>Principios de Gestión de Riesgo:</b> Reglas clave para proteger el patrimonio antes de operar. </p> </li> <li> <p><b>Protocolo de Entrada Estratégico:</b> Pautas claras para instaurar una disciplina financiera estructurada. </p> </li> </ul>",
-      "images": [
-        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-0.png",
-        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-1.png"
-      ],
-      "pay_url": null,
-      "amazon_url": null,
-      "free_url": "https://drive.google.com/drive/folders/1HwH2-aZAyKTNCCCXKxsiVp0LIpBy8CKc",
-      "sales": null
-    },
-    {
       "id": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction",
-      "title": "«THE VALMONT GATEWAY: Protocolo de entrada al mercado global (Edición digital en español)» (Introducción gratuita)",
+      "title": "La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis (edición en español)",
       "kind": "free",
       "lang": "es",
       "price_usd": 0.0,
@@ -67,11 +16,115 @@
       "pay_url": null,
       "amazon_url": null,
       "free_url": "https://drive.google.com/drive/folders/1xO76qfcT2uM0uZh8ue2ImkW7pxBoE8Fv",
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Gateway: Global Market Entry Protocol — Free Intro (Spanish Edition)",
+      "body_en": "<p>A free starter guide, written in Spanish, for anyone who wants to understand the market before investing a single dollar.</p><ul><li><b>Market structure:</b> how the global market works.</li><li><b>Protect your money first:</b> first steps to limit risk.</li><li><b>How to start:</b> principles to enter the market with discipline.</li></ul>",
+      "title_es": "La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis (edición en español)"
+    },
+    {
+      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version",
+      "title": "La Ventaja Valmont: Protocolo de Trading de Élite — Introducción gratis (edición en español)",
+      "kind": "free",
+      "lang": "es",
+      "price_usd": 0.0,
+      "compare_usd": null,
+      "body": "<p> Una edición introductoria y exclusiva orientada a revelar los fundamentos del trading institucional y el análisis táctico avanzado. Este documento gratuito establece los parámetros esenciales para comprender la liquidez, estructurar la gestión de riesgo y abordar los mercados financieros globales con una perspectiva estrictamente profesional. </p> <p><b>Puntos Clave:</b></p> <ul> <li> <p><b>Análisis de Liquidez:</b> Introducción a la lectura de flujos de capital institucionales. </p> </li> <li> <p><b>Mitigación de Riesgos:</b> Protocolos de control diseñados para proteger la integridad del capital. </p> </li> <li> <p><b>Enfoque Metodológico:</b> Bases para operar con disciplina y rigor analítico. </p> </li> </ul>",
+      "images": [
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-0.png",
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-1.png"
+      ],
+      "pay_url": null,
+      "amazon_url": null,
+      "free_url": "https://drive.google.com/drive/folders/1EF1g254n7eHAAS3JwOsKlS_ob7coUX7A",
+      "sales": null,
+      "title_en": "The Valmont Vantage: Elite Trading Protocol — Free Intro (Spanish Edition)",
+      "body_en": "<p>A free introduction to the Valmont trading method, written in Spanish.</p><ul><li><b>Liquidity:</b> how to read where the money is moving.</li><li><b>Risk control:</b> simple rules to protect your capital.</li><li><b>Discipline:</b> a method to trade with clear rules instead of guesses.</li></ul><p>Download it free and see if the method fits you before buying the full guide.</p>",
+      "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite — Introducción gratis (edición en español)"
+    },
+    {
+      "id": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction",
+      "title": "The Valmont Gateway: Global Market Entry Protocol — Free Intro (English Edition)",
+      "kind": "free",
+      "lang": "en",
+      "price_usd": 0.0,
+      "compare_usd": null,
+      "body": "<p>A free, plain-English overview for first-time investors.</p><ul><li><b>Market basics:</b> how money flows and how the stock market works.</li><li><b>Risk rules:</b> what to do to protect your savings before you invest.</li><li><b>A clear entry plan:</b> simple steps to build a long-term strategy.</li></ul><p>Free download. No credit card needed.</p>",
+      "images": [
+        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-0.png",
+        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-1.png"
+      ],
+      "pay_url": null,
+      "amazon_url": null,
+      "free_url": "https://drive.google.com/drive/folders/1HwH2-aZAyKTNCCCXKxsiVp0LIpBy8CKc",
+      "sales": null,
+      "title_en": "The Valmont Gateway: Global Market Entry Protocol — Free Intro (English Edition)",
+      "body_en": "<p>A free, plain-English overview for first-time investors.</p><ul><li><b>Market basics:</b> how money flows and how the stock market works.</li><li><b>Risk rules:</b> what to do to protect your savings before you invest.</li><li><b>A clear entry plan:</b> simple steps to build a long-term strategy.</li></ul><p>Free download. No credit card needed.</p>",
+      "title_es": "La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis (edición en inglés)"
+    },
+    {
+      "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version",
+      "title": "The Valmont Vantage: Elite Trading Protocol — Free Intro (English Edition)",
+      "kind": "free",
+      "lang": "en",
+      "price_usd": 0.0,
+      "compare_usd": null,
+      "body": "<p>A free introductory report on how professional traders think about the market.</p><ul><li><b>The institutional view:</b> how big players read market structure and liquidity.</li><li><b>Volatility:</b> frameworks to stay calm when prices move fast.</li><li><b>Execution:</b> clear standards to plan every trade before you enter.</li></ul><p>Free download in English. A simple way to try the Valmont method.</p>",
+      "images": [
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-0.png",
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-1.png"
+      ],
+      "pay_url": null,
+      "amazon_url": null,
+      "free_url": "https://drive.google.com/drive/folders/1FPZp1EsCJcmJGvUNy1Rrk-saPM3BrBJQ",
+      "sales": null,
+      "title_en": "The Valmont Vantage: Elite Trading Protocol — Free Intro (English Edition)",
+      "body_en": "<p>A free introductory report on how professional traders think about the market.</p><ul><li><b>The institutional view:</b> how big players read market structure and liquidity.</li><li><b>Volatility:</b> frameworks to stay calm when prices move fast.</li><li><b>Execution:</b> clear standards to plan every trade before you enter.</li></ul><p>Free download in English. A simple way to try the Valmont method.</p>",
+      "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite — Introducción gratis (edición en inglés)"
+    },
+    {
+      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
+      "title": "Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)",
+      "kind": "book",
+      "lang": "en",
+      "price_usd": 9.99,
+      "compare_usd": 37.0,
+      "body": "<p>You already know the basics. This book is the next step.</p><ul><li>Advanced strategies used by experienced investors.</li><li>The psychology behind long-term success.</li><li>How to manage risk as your portfolio grows.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
+      "images": [
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-0.png",
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-1.png",
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-2.png"
+      ],
+      "pay_url": "https://buy.stripe.com/6oU14o5Z2aCMbmK6iq1gZ1d",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)",
+      "body_en": "<p>You already know the basics. This book is the next step.</p><ul><li>Advanced strategies used by experienced investors.</li><li>The psychology behind long-term success.</li><li>How to manage risk as your portfolio grows.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
+      "title_es": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en inglés)"
+    },
+    {
+      "id": "el-abc-de-la-bolsa",
+      "title": "El ABC del mercado de valores (edición en español)",
+      "kind": "book",
+      "lang": "es",
+      "price_usd": 9.99,
+      "compare_usd": 27.0,
+      "body": "<h3><b>La Arquitectura Definitiva para el Inversor Global: Paso a Paso (en español)</b></h3> <p>¿Quiere aprender a invertir en el mercado de valores pero se siente abrumado por dónde empezar? El camino hacia la riqueza no se construye con suerte, sino sobre una base de conocimiento profesional y una estrategia disciplinada.</p> <p><b>\"El ABC del Mercado de Valores\"</b> es la obra maestra fundamental escrita específicamente como un protocolo paso a paso para equiparlo con la inteligencia esencial necesaria para ingresar al mercado y multiplicar su capital. Escrito por <b>Ivan J. Valmont</b>, un experto en inversiones en el mercado de valores global, este libro unifica las estrategias atemporales de los más grandes maestros de la inversión —incluyendo a <b>Warren Buffett</b>, <b>Peter Lynch</b>, y <b>Benjamin Graham</b>— en un sistema cohesivo y poderoso.</p> <p><b>Construyendo Su Fundación Financiera</b> Bajo la filosofía <b>Valmont &amp; Co.</b>, creemos que las decisiones informadas son la única manera de construir un legado. Este libro está diseñado para eliminar la confusión y proporcionarle una hoja de ruta sólida y de nivel profesional para su futuro financiero.</p> <p><b>Lo Que Dominará en Esta Guía Fundamental:</b></p> <ul> <li> <p><b>Los Pilares del Capital</b>: Obtenga una comprensión profunda de los conceptos fundamentales del mercado de valores y cómo el dinero realmente fluye a través de los mercados globales.</p> </li> <li> <p><b>Análisis Estratégico de Mercado</b>: Aprenda los diferentes tipos de análisis —tanto Fundamental como Técnico— utilizados por los profesionales para identificar oportunidades ganadoras.</p> </li> <li> <p><b>Estrategias de Nivel Maestro</b>: Explore metodologías unificadas de los inversores más exitosos de la historia, adaptadas al entorno actual del mercado.</p> </li> <li> <p><b>Arquitectura de Cartera</b>: Aprenda a diseñar una cartera de inversión diversificada y resiliente desde cero.</p> </li> <li> <p><b>Protocolo de Ejecución</b>: Una visión clara y completa de cómo empezar a invertir de inmediato con las herramientas, los corredores y la mentalidad adecuadas.</p> </li> </ul> <p><b>El Primer Paso Hacia la Maestría Financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el punto de partida esencial para su viaje con <b>Valmont &amp; Co.</b>. Ya sea que busque asegurar su jubilación o construir un imperio global, todo comienza con la comprensión de los fundamentos a un nivel de élite.</p> <p><b>Deje de adivinar. Empiece a construir. Asegure su copia digital de El ABC del Mercado de Valores hoy.</b></p> <h3><b>Destacados de la Edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: El ABC del Mercado de Valores.</p> </li> <li> <p><b>Formato</b>: Edición Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Nivel Académico</b>: Nivel 1: Iniciación Fundamental – Colección Esencial <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del Autor</b>: Escrito y curado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Objetivo Principal</b>: Proporcionar el conocimiento necesario para tomar decisiones informadas y construir una cartera de inversión sólida y a largo plazo.</p> </li> </ul>",
+      "images": [
+        "assets/img/el-abc-de-la-bolsa-0.png",
+        "assets/img/el-abc-de-la-bolsa-1.png"
+      ],
+      "pay_url": "https://buy.stripe.com/6oU28sfzCcKU0I636e1gZ1g",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our step-by-step beginner's book: how the market works, the principles of the great investors and how to build your first portfolio.</p><p>Digital edition in Spanish. Instant download.</p>",
+      "title_es": "El ABC del mercado de valores (edición en español)"
     },
     {
       "id": "protect-yourself-against-inflation-spanish-version",
-      "title": "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Español)\"",
+      "title": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)",
       "kind": "book",
       "lang": "es",
       "price_usd": 5.99,
@@ -83,133 +136,34 @@
       "pay_url": "https://buy.stripe.com/8x2aEY0EIdOY2Qe22a1gZ1a",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Bulwark: Protect Your Savings From Inflation (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our guide to protecting your buying power from inflation, with the main tools investors use and their risks.</p><p>Digital guide in Spanish. Instant download.</p>",
+      "title_es": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)"
     },
     {
-      "id": "protect-yourself-from-inflation-english-version-digital-guide",
-      "title": "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Inglés)\"",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 5.99,
-      "compare_usd": 22.97,
-      "body": "<h3><b>El Estándar de Oro de la Protección de la Riqueza</b></h3> <p>La inflación no es solo una estadística económica; es la erosión silenciosa de su legado. Para el inversor de élite, mantener el status quo no es suficiente; hay que prosperar mientras otros retroceden. <b>\"El Baluarte Valmont\"</b> es una <b>Edición Digital en inglés</b> exclusiva diseñada por <b>Ivan J. Valmont</b> para servir como su hoja de ruta definitiva a través de la volatilidad de la era moderna.</p> <p>En un mundo donde el poder adquisitivo está bajo asedio, <b>Valmont &amp; Co.</b>&nbsp;proporciona las fortificaciones estratégicas necesarias para construir una cartera sólida y resistente a la inflación que resista el paso del tiempo.</p> <p><b>La Ciencia de la Apreciación Resiliente</b> Esta no es una guía para \"ahorrar\"; es una directriz sobre el <b>dominio del capital</b>. Vamos más allá de la incertidumbre de los mercados para ofrecer una arquitectura clara y concisa para tomar decisiones de inversión inteligentes, asegurando que su base financiera permanezca inquebrantable.</p> <p><b>Pilares Estratégicos del Baluarte Valmont:</b></p> <ul> <li> <p><b>Dominio del Sector</b>: Aprenda a identificar las acciones y los sectores industriales específicos que históricamente prosperan durante los ciclos inflacionarios, convirtiendo un desafío global en su ventaja privada.</p> </li> <li> <p><b>La Directriz de Diversificación</b>: Metodologías avanzadas para crear una cartera resiliente que minimice el riesgo y maximice la exposición a oportunidades de alto crecimiento.</p> </li> <li> <p><b>La Velocidad de la Riqueza</b>: Domine el uso sofisticado del interés compuesto y la reinversión de dividendos para acelerar el crecimiento de su capital, asegurando que sus sueños nunca se vean erosionados por los cambios del mercado.</p> </li> <li> <p><b>Anatomía de la Inflación</b>: Obtenga una comprensión profunda y experta del impacto económico, lo que le permitirá navegar por el mercado con la compostura del 1%.</p> </li> </ul> <p><b>Un Legado Comprobado de Éxito</b> Como se evidencia en el perfil profesional de <b>Ivan J. Valmont</b>, esta guía está respaldada por décadas de experiencia en el mercado y un compromiso para ayudar a miles a alcanzar sus objetivos financieros más ambiciosos. Esta es su invitación a asegurar su destino financiero con las mismas herramientas utilizadas por los inversores más exitosos del mundo.</p> <p><b>No permita que la economía dicte su futuro. Conviértase en el arquitecto de su propia preservación. Adquiera El Baluarte Valmont hoy.</b></p> <h3><b></b><br></h3> <ul> <li> <p><b>Nombre del producto</b>: El Baluarte Valmont: Estrategias Soberanas para la Preservación del Capital.</p> </li> <li> <p><b>Formato</b>: Guía digital de alta resolución (edición en inglés).</p> </li> <li> <p><b>Nivel académico</b>: Protección de activos avanzada – Colección privada <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autor</b>: Comisariado por <b>Ivan J. Valmont</b>, reconocido experto financiero.</p> </li> </ul>",
-      "images": [
-        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-0.png",
-        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-1.png"
-      ],
-      "pay_url": "https://buy.stripe.com/3cI28sbjmaCM4YmeOW1gZ14",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "learn-about-the-stock-market-english-version-digital-guide",
-      "title": "\"LA INICIATIVA VALMONT: Fundamentos del Mercado Global (Edición Digital en Ingles)\"",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 5.99,
-      "compare_usd": 22.97,
-      "body": "<h3><b>El Plan Maestro para la Soberanía Financiera</b></h3> <p>El verdadero poder comienza con el dominio de lo fundamental. Para aquellos listos para trascender el papel de espectador y entrar en la arena de la élite global, <b>\"La Iniciativa Valmont\"</b> es su pasaporte oficial. Esta exclusiva <b>Edición Digital en inglés</b> es la guía definitiva curada por <b>Ivan J. Valmont</b> para desmitificar las complejidades de la creación de riqueza.</p> <p>En una era donde el ruido financiero es ensordecedor, <b>Dynamite DAZ</b> ofrece la señal. Hemos eliminado la jerga innecesaria para proporcionarle una hoja de ruta clara, concisa y de alto estatus hacia el motor de creación de riqueza más poderoso de la historia: el Mercado de Valores.</p> <p><b>La Arquitectura de Su Futuro</b> Esta guía no es meramente una herramienta educativa; es un informe estratégico diseñado para empoderarlo con los mismos principios utilizados por los titanes de la industria. Ya sea que busque su primer millón o asegurar un legado, el <b>Protocolo Valmont</b> garantiza que comience desde una posición de absoluta claridad.</p> <p><b>Dentro de Esta Guía Digital Exclusiva:</b></p> <ul> <li> <p><b>Dominio de Instrumentos Clave</b>: Un análisis sofisticado de acciones, bonos y fondos mutuos, explicado a través del lente de la asignación de activos de alto nivel.</p> </li> <li> <p><b>La Directriz de Diversificación</b>: Estrategias para construir una cartera resistente y de clase mundial adaptada a su tolerancia personal al riesgo y visión a largo plazo.</p> </li> <li> <p><b>Inteligencia Operativa</b>: Claves prácticas para navegar plataformas y herramientas de élite, asegurando que sus primeros pasos se den con la confianza de un profesional experimentado.</p> </li> <li> <p><b>Mitigación de Riesgos y Maximización de Ganancias</b>: Aprenda el método Valmont para el análisis de empresas y la interpretación de gráficos para tomar decisiones informadas y de alta convicción.</p> </li> <li> <p><b>Dominio Psicológico</b>: Desmantelamos miedos y conceptos erróneos comunes, proporcionando la fortaleza mental necesaria para invertir con la compostura del 1%.</p> </li> </ul> <p><b>Un Legado de Excelencia</b> Como se indica en el perfil profesional de <b>Ivan J. Valmont</b>, su pasión por la inversión y su compromiso con la educación financiera han llevado a miles a alcanzar sus más altas metas financieras. Esta guía es la destilación de esa experiencia en un formato refinado y accesible.</p> <p><b>No sueñe simplemente con la libertad financiera. Constrúyala. Asegure su copia de la Iniciativa Valmont hoy y únase a las filas de los inversores mejor informados del mundo.</b><b></b></p> <p> </p> <ul> <li> <p><b>Formato</b>: Guía Digital de Alta Resolución (Edición en Inglés).</p> </li> <li> <p><b>Currículo</b>: Dominio Nivel Básico para la Colección Privada <b>Dynamite DAZ</b>.</p> </li> <li> <p><b>Autor</b>: Autorizado y curado por <b>Ivan J. Valmont</b>.</p> </li> </ul>",
-      "images": [
-        "assets/img/learn-about-the-stock-market-english-version-digital-guide-0.png",
-        "assets/img/learn-about-the-stock-market-english-version-digital-guide-1.png"
-      ],
-      "pay_url": "https://buy.stripe.com/eVqaEY7365iseyW6iq1gZ13",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "the-abcs-of-the-digital-stock-market-english-version",
-      "title": "\"LOS ABC DEL MERCADO DE VALORES (Edición Digital en Inglés)\"",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 9.99,
-      "compare_usd": 27.0,
-      "body": "<h3><b>La Arquitectura Definitiva Paso a Paso para el Inversor Global</b></h3> <p>¿Quiere dominar el arte de invertir en el mercado de valores, pero se siente abrumado por dónde empezar? El camino hacia la riqueza no se construye con suerte, sino sobre una base de conocimiento profesional y estrategia disciplinada.</p> <p><b>\"El ABC del Mercado de Valores\"</b> es la obra maestra fundamental escrita específicamente como un protocolo paso a paso para equiparlo con la inteligencia esencial necesaria para ingresar al mercado y multiplicar su capital. Escrito por <b>Ivan J. Valmont</b>, un reconocido experto en mercados globales, este libro sintetiza las estrategias atemporales de los más grandes maestros de la inversión —incluidos <b>Warren Buffett</b>, <b>Peter Lynch</b> y <b>Benjamin Graham</b>— en un sistema cohesivo y potente.</p> <p><b>Construyendo su Fundación Financiera</b> Bajo la filosofía <b>Valmont &amp; Co.</b>, creemos que las decisiones informadas son la única manera de construir un legado. Este libro está diseñado para eliminar la confusión y proporcionarle una hoja de ruta sólida y de nivel profesional.</p> <p><b>Lo que dominará en esta guía fundamental:</b></p> <ul> <li> <p><b>Los Pilares del Capital</b>: Comprenda los conceptos fundamentales del mercado de valores y cómo el dinero realmente se mueve a través de los mercados globales.</p> </li> <li> <p><b>Análisis Estratégico del Mercado</b>: Aprenda los diferentes tipos de análisis (Fundamental y Técnico) utilizados por los profesionales para identificar oportunidades ganadoras.</p> </li> <li> <p><b>Estrategias de Nivel Maestro</b>: Explore las metodologías unificadas de los inversores más exitosos de la historia, adaptadas al mercado moderno.</p> </li> <li> <p><b>Arquitectura de Cartera</b>: Aprenda a construir una cartera de inversiones diversificada y resiliente desde cero.</p> </li> <li> <p><b>Protocolo de Ejecución</b>: Una visión clara de cómo empezar a invertir de inmediato con las herramientas y la mentalidad adecuadas.</p> </li> </ul> <p><b>El Primer Paso Hacia la Maestría Financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el punto de partida esencial para su viaje con <b>Valmont &amp; Co.</b>. Ya sea que busque asegurar su jubilación o construir un imperio, todo comienza con la comprensión de los fundamentos a un nivel de élite.</p> <p><b>Deje de adivinar. Empiece a construir. Asegure su copia digital de El ABC del Mercado de Valores hoy.</b></p> <h3><b>Aspectos Destacados de la Edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: El ABC del Mercado de Valores.</p> </li> <li> <p><b>Formato</b>: Edición Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Nivel Académico</b>: Nivel 1: Iniciación Fundamental – Colección Esencial <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del Autor</b>: Escrito y comisariado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Objetivo</b>: Transformar a los principiantes en inversores informados y estratégicos.</p> </li> </ul>",
-      "images": [
-        "assets/img/the-abcs-of-the-digital-stock-market-english-version-0.png",
-        "assets/img/the-abcs-of-the-digital-stock-market-english-version-1.png",
-        "assets/img/the-abcs-of-the-digital-stock-market-english-version-2.png",
-        "assets/img/the-abcs-of-the-digital-stock-market-english-version-3.png"
-      ],
-      "pay_url": "https://buy.stripe.com/6oU4gAcnq26g76ucGO1gZ1f",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
-      "title": "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Obra Maestra Digital)\" (Versión en Ingles)",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 9.99,
-      "compare_usd": 37.0,
-      "body": "<h3><b>La evolución definitiva de inversor a arquitecto de riqueza</b></h3> <p>Has dominado lo básico. Entiendes el lenguaje de los mercados. Ahora, la pregunta sigue siendo: ¿Estás listo para ir más allá de los principios fundamentales y entrar en el ámbito de la inversión de alto riesgo y alta recompensa?</p> <p><b>\"Más allá del ABC: Estrategias avanzadas para multiplicar tu capital\"</b> es el manual indispensable para aquellos que se niegan a conformarse con rendimientos promedio. En esta obra maestra, <b>Ivan J. Valmont</b> desvela el mundo de las finanzas de alto nivel, revelando las estrategias sofisticadas y los secretos psicológicos utilizados por los inversores más exitosos del mundo para construir y mantener fortunas generacionales.</p> <p><b>La búsqueda de la maestría financiera</b> Este libro está diseñado para el inversor disciplinado que ha superado la fase introductoria y busca la profundidad técnica necesaria para dominar verdaderamente los mercados globales. Bajo el estándar <b>Valmont &amp; Co.</b>, proporcionamos los planos para un crecimiento exponencial.</p> <p><b>Lo que lograrás con esta obra maestra:</b></p> <ul> <li> <p><b>Inteligencia de mercado profunda</b>: Adquiere una comprensión profunda de los entornos financieros complejos y los instrumentos sofisticados que mueven el capital mundial.</p> </li> <li> <p><b>Toma de decisiones institucional</b>: Desarrolla las habilidades analíticas necesarias para tomar decisiones de alta convicción mientras reduces sistemáticamente el riesgo mediante técnicas avanzadas de cobertura y valoración.</p> </li> <li> <p><b>Ingeniería de carteras estratégica</b>: Aprende el arte de construir una cartera diversificada a largo plazo que no solo sobreviva a los ciclos del mercado, sino que prospere dentro de ellos.</p> </li> <li> <p><b>La ventaja profesional</b>: Descubre los \"secretos\" del 1% y aprende a aplicar estrategias de nivel institucional a tu capital personal.</p> </li> </ul> <p><b>Da el paso final hacia la soberanía financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el puente definitivo entre comprender el mercado y ser su dueño. Si tu objetivo es alcanzar tus sueños financieros más ambiciosos, debes ir más allá de lo básico. Debes ir <b>Más allá del ABC</b>.</p> <p><b>Deja de seguir al mercado. Empieza a liderar tu capital. Adquiere hoy tu copia digital de Más allá del ABC.</b></p> <h3><b>Aspectos destacados de la edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: Más allá del ABC: Estrategias avanzadas para multiplicar tu capital.</p> </li> <li> <p><b>Formato</b>: Edición digital de alta resolución (acceso instantáneo).</p> </li> <li> <p><b>Nivel académico</b>: Maestría avanzada – Colección estratégica <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del autor</b>: Escrito y curado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Requisito previo</b>: Diseñado para aquellos que han completado el \"ABC de la Bolsa\" o poseen conocimientos fundamentales del mercado.</p> </li> </ul>",
-      "images": [
-        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-0.png",
-        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-1.png",
-        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-2.png"
-      ],
-      "pay_url": "https://buy.stripe.com/6oU14o5Z2aCMbmK6iq1gZ1d",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
-      "title": "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Versión Digital)\" (Versión en Español)",
+      "id": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "title": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital)",
       "kind": "book",
       "lang": "es",
-      "price_usd": 9.99,
-      "compare_usd": 37.0,
-      "body": "<h3><b>La Evolución Definitiva: De Inversor a Arquitecto de Riqueza</b></h3> <p>Has dominado lo básico. Entiendes el lenguaje de los mercados. Ahora, la pregunta es: ¿Estás listo para ir más allá de los principios fundamentales y entrar en el ámbito de la inversión de alto nivel?</p> <p><b>\"Más allá del ABC: Estrategias Avanzadas para Multiplicar tu Capital\"</b> es el manual indispensable para aquellos que se niegan a conformarse con rendimientos promedio. En esta obra, <b>Ivan J. Valmont</b> revela las sofisticadas estrategias y secretos psicológicos que han llevado a los inversores más exitosos del mundo a construir y preservar fortunas duraderas.</p> <p><b>La Búsqueda de la Maestría Financiera</b> Este libro está diseñado para el inversor disciplinado que busca la profundidad técnica necesaria para dominar verdaderamente los mercados globales. Bajo el estándar de excelencia <b>Valmont &amp; Co.</b>, proporcionamos los planos para un crecimiento exponencial del capital.</p> <p><b>Tus Objetivos con Esta Obra Maestra:</b></p> <ul> <li> <p><b>Aumenta tus Conocimientos</b>: Adquiere una comprensión profunda y profesional de los mercados financieros y las estrategias de inversión más sofisticadas disponibles hoy en día.</p> </li> <li> <p><b>Toma Mejores Decisiones</b>: Desarrolla las habilidades críticas necesarias para tomar decisiones de inversión informadas y reducir sistemáticamente el riesgo a través de un análisis avanzado.</p> </li> <li> <p><b>Alcanza tus Metas Financieras</b>: Aprende a diseñar una cartera de inversiones diversificada y a largo plazo, diseñada para prosperar en cualquier ciclo económico.</p> </li> <li> <p><b>Invierte como un Profesional</b>: Descubre los secretos del 1% y aplica sus probadas estrategias institucionales a tu propia cartera personal.</p> </li> </ul> <p><b>El Último Paso hacia la Soberanía Financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el puente definitivo entre comprender el mercado y poseer tu lugar dentro de él. Si tu objetivo es alcanzar tus hitos financieros más ambiciosos, debes ir más allá. Es hora de ir <b>Más allá del ABC</b>.</p> <p><b>Deja de seguir al mercado. Empieza a liderar tu capital. Asegura tu copia digital de \"Más allá del ABC\" hoy mismo.</b></p> <h3><b>Aspectos Destacados de la Edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: Más allá del ABC: Estrategias Avanzadas para Multiplicar tu Capital.</p> </li> <li> <p><b>Formato</b>: Edición Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Nivel Académico</b>: Maestría Avanzada – Colección Estratégica <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del Autor</b>: Escrito y comisariado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Requisito Previo</b>: Recomendado para aquellos que han dominado el \"ABC de la Bolsa\" o poseen conocimientos fundamentales del mercado.</p> </li> </ul>",
+      "price_usd": 9.95,
+      "compare_usd": 14.97,
+      "body": "<h2><b>\"LA REVELACIÓN VALMONT: El Nuevo Yugo – Edición Digital Premier\"</b></h2> <p> </p> <h3><b>La Arquitectura de la Inteligencia Estratégica</b></h3> <p>En los niveles más altos del comercio financiero, la verdadera riqueza no se encuentra en los símbolos bursátiles, sino en la capacidad de decodificar la arquitectura misma del poder. <b>\"La Revelación Valmont\"</b> es más que un volumen digital; es un activo estratégico vital para el inversor que exige profundidad, rigor y una visión que trascienda el mercado común.</p> <p>Bajo la firma de <b>Ivan J. Valmont</b>, esta obra emerge como un grito ahogado desde las profundidades de una democracia agonizante. Sirve como una invitación exclusiva para comprender la migración sigilosa del poder de la soberanía popular a las manos de un actor político único y frío—un vórtice donde las decisiones se forjan sin nuestro consentimiento.</p> <p><b>Diseccionando al Nuevo Leviatán</b> Con prosa incisiva y elegante, Valmont desenmascara el oscuro complot que se cierne sobre el mercado global. Esto no se trata de conspiraciones en la sombra, sino de una arquitectura de poder implacable. Revela un nuevo Leviatán que extiende sus tentáculos a través de los mercados de valores, los fondos buitre y los algoritmos fríos que desmantelan economías y esculpen las vidas de cada ciudadano.</p> <p><b>Los Pilares de esta Obra Maestra Intelectual:</b></p> <ul> <li> <p><b>La Anatomía del Poder Contemporáneo</b>: Una inmersión profunda en las oficinas opacas donde las fuerzas económicas, disfrazadas de abstracciones financieras, ejercen una influencia determinante en nuestra existencia.</p> </li> <li> <p><b>Claridad Estratégica</b>: Con un estilo claro y conciso, Valmont guía al lector a través de conceptos complejos, revelando las cadenas invisibles que atan al participante moderno del mercado.</p> </li> <li> <p><b>Un Faro para el Visionario</b>: Esta obra siembra las semillas de la duda inteligente y la indignación necesaria, sirviendo como una lectura obligada para cualquiera que se niegue a ser un mero espectador en el drama de su propio destino.</p> </li> <li> <p><b>Un Llamado a la Acción Soberana</b>: Un urgente llamado de atención para entender cómo podemos recuperar el control que una vez se nos legó.</p> </li> </ul> <p><b>Invierta en su soberanía mental. Rompa las cadenas. Adéntrese en la luz de la era Valmont.</b></p> <ul> <li><strong>Cambio Conceptual: Emplear términos como \"Bienes Raíces Sintéticos\" o \"Activos de Capital\" para dotar al producto de la imagen de un instrumento financiero de alta gama, en lugar de presentarlo meramente como un libro.</strong></li> <li><strong>La Firma del Autor: Reforzar la noción de que esta guía es fruto de la vasta experiencia de Ivan J. Valmont en el mercado, tal como se destaca en su perfil profesional.</strong></li> <li><strong>Exclusividad: Enmarcar esta oferta como un \"Informe Digital Privado\", cultivando así la sensación de que el lector accede a información \"privilegiada\", del tipo típicamente reservado para los iniciados, utilizada por el 1%.</strong></li> </ul>",
       "images": [
-        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version-0.png"
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-0.png",
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-1.jpg"
       ],
-      "pay_url": "https://buy.stripe.com/eVq6oIevy26g2Qe7mu1gZ1e",
+      "pay_url": "https://buy.stripe.com/7sY8wQ0EI8uEbmKbCK1gZ11",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "guide-to-real-estate-on-the-stock-market",
-      "title": "\"THE VALMONT REALTY BLUEPRINT: El Protocolo Inmobiliario Líquido (Edición Digital en Español)\"",
-      "kind": "book",
-      "lang": "es",
-      "price_usd": 5.99,
-      "compare_usd": 22.97,
-      "body": "<h3><b>Construye Tu Imperio Inmobiliario: Sin Hipotecas, Sin Inquilinos, Sin Límites</b></h3> <p>La mayoría de la gente asocia la inversión inmobiliaria con deudas bancarias de por vida, gestión de inquilinos y falta de liquidez. <b>\"The Valmont Realty Blueprint\"</b> es la guía estratégica disruptiva diseñada por <b>Ivan J. Valmont</b> para romper ese paradigma. Esta es tu hoja de ruta para acceder a los beneficios del sector inmobiliario —ingresos pasivos y apreciación del capital— utilizando el poder y la transparencia del mercado de valores.</p> <p>A través de la metodología <b>Valmont &amp; Co.</b>, te enseñamos a construir tu riqueza utilizando \"ladrillos digitales\". Esta guía es tu acceso directo a recibir flujos de efectivo recurrentes mientras tu capital crece, eliminando la necesidad de préstamos que tardarían décadas en pagarse.</p> <p><b>La Ingeniería de las Rentas Modernas</b> Descubre cómo los líderes de capital global, siguiendo los pasos de leyendas como <b>Warren Buffett</b> o <b>Ray Dalio</b>, dominan el sector inmobiliario de forma líquida. Esta guía te enseña el proceso paso a paso para invertir en Bienes Raíces con la agilidad que solo el mercado de valores permite.</p> <p><b>Lo que Dominarás con Este Blueprint:</b></p> <ul> <li> <p><b>La Revolución de la Propiedad Líquida</b>: Descubre por qué no necesitas poseer físicamente un edificio para beneficiarte de sus rentas.</p> </li> <li> <p><b>Generación Estratégica de Flujo de Caja</b>: Aprende a configurar tu portafolio para recibir pagos mensuales, trimestrales o anuales de forma automática.</p> </li> <li> <p><b>Inversión en Activos de Grado Institucional</b>: Accede a vehículos financieros que te permiten poseer trozos de centros comerciales, hoteles y complejos de oficinas con capital accesible.</p> </li> <li> <p><b>Protocolo de Ejecución Paso a Paso</b>: Una hoja de ruta clara y concisa para pasar de la intención a la acción en el mercado inmobiliario basado en acciones.</p> </li> <li> <p><b>Acceso al Círculo de Élite</b>: Al adquirir esta guía, te alineas con la visión de <b>Valmont &amp; Co.</b>, la escuela de inversión líder en formación de alto rendimiento.</p> </li> </ul> <p><b>Tu Legado Inmobiliario Comienza Aquí</b> Como experto financiero con un historial global de éxitos, <b>Ivan J. Valmont</b> te invita a dejar atrás las limitaciones de la inversión tradicional. Únete al club de inversores que entienden que el verdadero poder reside en la liquidez y el flujo de caja constante.</p> <p><b>No seas esclavo de una hipoteca. Adueñate del mercado. Asegura hoy mismo The Valmont Realty Blueprint.</b></p> <h3><b>Destacados de la Tienda Premium:</b></h3> <ul> <li> <p><b>Nombre del Producto</b>: The Valmont Realty Blueprint: El Protocolo Inmobiliario Líquido.</p> </li> <li> <p><b>Formato</b>: Guía Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Categoría</b>: Inversión Especializada – Colección Privada de <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad</b>: Curado y supervisado por el estratega financiero <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Filosofía</b>: Estrategias de inversión pasiva inspiradas en los gestores de fondos más grandes del mundo.</p> </li> </ul>",
-      "images": [
-        "assets/img/guide-to-real-estate-on-the-stock-market-0.png",
-        "assets/img/guide-to-real-estate-on-the-stock-market-1.png"
-      ],
-      "pay_url": "https://buy.stripe.com/cNicN6aficKUeyW5em1gZ1c",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
-    },
-    {
-      "id": "complete-trading-guide-english-version-digital",
-      "title": "\"THE VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Inglés)\"",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 5.99,
-      "compare_usd": 29.97,
-      "body": "<h3><b>El arte de la ejecución profesional en el mercado</b></h3> <p>En el arriesgado ámbito del <b>Trading</b> global, no hay lugar para aficionados. El éxito está reservado para aquellos que poseen una perspectiva superior, un punto de vista que otros simplemente no pueden ver. <b>\"The Valmont Vantage\"</b> es una <b>Edición Digital en Inglés</b> exclusiva, seleccionada por <b>Ivan J. Valmont</b>, diseñada para otorgarle la ventaja profesional en el <b>Trading</b> necesaria para dominar los mercados con precisión quirúrgica.</p> <p>Esto no es un manual para principiantes; es una revelación estratégica de las tácticas de <b>Trading</b> utilizadas por los operadores más exitosos del mundo para extraer ganancias consistentes de la volatilidad del mercado.</p> <p><b>La arquitectura de un trader profesional</b> Olvídese del ruido de la especulación minorista. <b>Valmont &amp; Co.</b>&nbsp;le proporciona las herramientas sofisticadas y los secretos mejor guardados de la industria del <b>Trading</b>. Esta guía es su inversión en un futuro donde cada ejecución está respaldada por una profunda comprensión del mercado y una disciplina clínica.</p> <p><b>Dentro del Protocolo de Trading de Valmont:</b></p> <ul> <li> <p><b>Ventaja en el Trading profesional</b>: Acceda a las estrategias que utilizan los profesionales institucionales para mantener un perfil de ganancias constante en cualquier condición del mercado.</p> </li> <li> <p><b>Análisis preciso del mercado</b>: Aprenda a analizar los mercados globales con precisión quirúrgica, interpretando gráficos a través de la lente de un experto en <b>Trading</b> experimentado.</p> </li> <li> <p><b>Tácticas de ejecución avanzadas</b>: Domine el arte de entrar y salir de posiciones con la sincronización y la compostura del 1%.</p> </li> <li> <p><b>Soberanía en la gestión de riesgos</b>: Desarrolle las habilidades disciplinadas necesarias para proteger su capital mientras maximiza el potencial de ganancias de cada <b>Operación</b>.</p> </li> </ul> <p><b>Un legado de maestría en el mercado</b> Como renombrado experto financiero, <b>Ivan J. Valmont</b> ha dedicado su carrera a ayudar a miles a alcanzar sus más altas aspiraciones financieras a través de una educación de élite. Al adquirir esta guía, no solo está aprendiendo <b>Trading</b>; está heredando un legado de excelencia y un compromiso con la maestría financiera inigualable en la industria.</p> <p><b>No se conforme con lo ordinario. Reclame su ventaja competitiva en el mundo del Trading. Obtenga The Valmont Vantage hoy.</b><b></b></p> <p>&nbsp;</p> <ul> <li> <p><b>Nombre del producto</b>: The Valmont Vantage: El protocolo de trading de élite.</p> </li> <li> <p><b>Formato</b>: Guía digital de alta resolución (Edición en inglés).</p> </li> <li> <p><b>Nivel académico</b>: Estrategia de <b>Trading</b> Institucional – Colección privada <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autor</b>: Ivan J. Valmont, Estratega Financiero.</p> </li> </ul>",
-      "images": [
-        "assets/img/complete-trading-guide-english-version-digital-0.png",
-        "assets/img/complete-trading-guide-english-version-digital-1.png",
-        "assets/img/complete-trading-guide-english-version-digital-2.png"
-      ],
-      "pay_url": "https://buy.stripe.com/5kQ4gAbjm5iseyWdKS1gZ15",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The New Yoke: When Power Abandoned the People (Spanish Edition, eBook)",
+      "body_en": "<p>The Spanish edition of Ivan J. Valmont's essay on how power and money really move in today's world, and what it means for your savings and your freedom.</p><p>Digital edition in Spanish. Instant download after secure payment with Stripe.</p>",
+      "title_es": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital)"
     },
     {
       "id": "get-to-know-the-stock-market-spanish-version",
-      "title": "\"VALMONT GATEWAY: Protocolo de Iniciación al Mercado Global (Edición digital en español)\"",
+      "title": "La Puerta Valmont: Guía para empezar en la bolsa (edición en español)",
       "kind": "book",
       "lang": "es",
       "price_usd": 5.99,
@@ -223,11 +177,14 @@
       "pay_url": "https://buy.stripe.com/8x27sM1IM7qAcqO22a1gZ1b",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Gateway: Stock Market Starter Guide (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our beginner's guide: how the market works, what you can invest in and the first steps to start, without jargon.</p><p>Digital guide in Spanish. Instant download.</p>",
+      "title_es": "La Puerta Valmont: Guía para empezar en la bolsa (edición en español)"
     },
     {
       "id": "complete-trading-guide-spanish-version",
-      "title": "\"VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Español)\"",
+      "title": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)",
       "kind": "book",
       "lang": "es",
       "price_usd": 5.99,
@@ -241,33 +198,60 @@
       "pay_url": "https://buy.stripe.com/cNi7sM87acKU62q0Y61gZ19",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Vantage: Elite Trading Protocol (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our complete trading guide: order types, trading styles, risk management and trader psychology.</p><p>Digital guide in Spanish. Instant download.</p>",
+      "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)"
     },
     {
-      "id": "el-abc-de-la-bolsa",
-      "title": "El ABC del mercado de valores (edición digital en español)",
+      "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+      "title": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español)",
       "kind": "book",
       "lang": "es",
       "price_usd": 9.99,
-      "compare_usd": 27.0,
-      "body": "<h3><b>La Arquitectura Definitiva para el Inversor Global: Paso a Paso (en español)</b></h3> <p>¿Quiere aprender a invertir en el mercado de valores pero se siente abrumado por dónde empezar? El camino hacia la riqueza no se construye con suerte, sino sobre una base de conocimiento profesional y una estrategia disciplinada.</p> <p><b>\"El ABC del Mercado de Valores\"</b> es la obra maestra fundamental escrita específicamente como un protocolo paso a paso para equiparlo con la inteligencia esencial necesaria para ingresar al mercado y multiplicar su capital. Escrito por <b>Ivan J. Valmont</b>, un experto en inversiones en el mercado de valores global, este libro unifica las estrategias atemporales de los más grandes maestros de la inversión —incluyendo a <b>Warren Buffett</b>, <b>Peter Lynch</b>, y <b>Benjamin Graham</b>— en un sistema cohesivo y poderoso.</p> <p><b>Construyendo Su Fundación Financiera</b> Bajo la filosofía <b>Valmont &amp; Co.</b>, creemos que las decisiones informadas son la única manera de construir un legado. Este libro está diseñado para eliminar la confusión y proporcionarle una hoja de ruta sólida y de nivel profesional para su futuro financiero.</p> <p><b>Lo Que Dominará en Esta Guía Fundamental:</b></p> <ul> <li> <p><b>Los Pilares del Capital</b>: Obtenga una comprensión profunda de los conceptos fundamentales del mercado de valores y cómo el dinero realmente fluye a través de los mercados globales.</p> </li> <li> <p><b>Análisis Estratégico de Mercado</b>: Aprenda los diferentes tipos de análisis —tanto Fundamental como Técnico— utilizados por los profesionales para identificar oportunidades ganadoras.</p> </li> <li> <p><b>Estrategias de Nivel Maestro</b>: Explore metodologías unificadas de los inversores más exitosos de la historia, adaptadas al entorno actual del mercado.</p> </li> <li> <p><b>Arquitectura de Cartera</b>: Aprenda a diseñar una cartera de inversión diversificada y resiliente desde cero.</p> </li> <li> <p><b>Protocolo de Ejecución</b>: Una visión clara y completa de cómo empezar a invertir de inmediato con las herramientas, los corredores y la mentalidad adecuadas.</p> </li> </ul> <p><b>El Primer Paso Hacia la Maestría Financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el punto de partida esencial para su viaje con <b>Valmont &amp; Co.</b>. Ya sea que busque asegurar su jubilación o construir un imperio global, todo comienza con la comprensión de los fundamentos a un nivel de élite.</p> <p><b>Deje de adivinar. Empiece a construir. Asegure su copia digital de El ABC del Mercado de Valores hoy.</b></p> <h3><b>Destacados de la Edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: El ABC del Mercado de Valores.</p> </li> <li> <p><b>Formato</b>: Edición Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Nivel Académico</b>: Nivel 1: Iniciación Fundamental – Colección Esencial <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del Autor</b>: Escrito y curado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Objetivo Principal</b>: Proporcionar el conocimiento necesario para tomar decisiones informadas y construir una cartera de inversión sólida y a largo plazo.</p> </li> </ul>",
+      "compare_usd": 37.0,
+      "body": "<h3><b>La Evolución Definitiva: De Inversor a Arquitecto de Riqueza</b></h3> <p>Has dominado lo básico. Entiendes el lenguaje de los mercados. Ahora, la pregunta es: ¿Estás listo para ir más allá de los principios fundamentales y entrar en el ámbito de la inversión de alto nivel?</p> <p><b>\"Más allá del ABC: Estrategias Avanzadas para Multiplicar tu Capital\"</b> es el manual indispensable para aquellos que se niegan a conformarse con rendimientos promedio. En esta obra, <b>Ivan J. Valmont</b> revela las sofisticadas estrategias y secretos psicológicos que han llevado a los inversores más exitosos del mundo a construir y preservar fortunas duraderas.</p> <p><b>La Búsqueda de la Maestría Financiera</b> Este libro está diseñado para el inversor disciplinado que busca la profundidad técnica necesaria para dominar verdaderamente los mercados globales. Bajo el estándar de excelencia <b>Valmont &amp; Co.</b>, proporcionamos los planos para un crecimiento exponencial del capital.</p> <p><b>Tus Objetivos con Esta Obra Maestra:</b></p> <ul> <li> <p><b>Aumenta tus Conocimientos</b>: Adquiere una comprensión profunda y profesional de los mercados financieros y las estrategias de inversión más sofisticadas disponibles hoy en día.</p> </li> <li> <p><b>Toma Mejores Decisiones</b>: Desarrolla las habilidades críticas necesarias para tomar decisiones de inversión informadas y reducir sistemáticamente el riesgo a través de un análisis avanzado.</p> </li> <li> <p><b>Alcanza tus Metas Financieras</b>: Aprende a diseñar una cartera de inversiones diversificada y a largo plazo, diseñada para prosperar en cualquier ciclo económico.</p> </li> <li> <p><b>Invierte como un Profesional</b>: Descubre los secretos del 1% y aplica sus probadas estrategias institucionales a tu propia cartera personal.</p> </li> </ul> <p><b>El Último Paso hacia la Soberanía Financiera</b> <b>Ivan J. Valmont</b> ha elaborado esta guía como el puente definitivo entre comprender el mercado y poseer tu lugar dentro de él. Si tu objetivo es alcanzar tus hitos financieros más ambiciosos, debes ir más allá. Es hora de ir <b>Más allá del ABC</b>.</p> <p><b>Deja de seguir al mercado. Empieza a liderar tu capital. Asegura tu copia digital de \"Más allá del ABC\" hoy mismo.</b></p> <h3><b>Aspectos Destacados de la Edición Premium:</b></h3> <ul> <li> <p><b>Título</b>: Más allá del ABC: Estrategias Avanzadas para Multiplicar tu Capital.</p> </li> <li> <p><b>Formato</b>: Edición Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Nivel Académico</b>: Maestría Avanzada – Colección Estratégica <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad del Autor</b>: Escrito y comisariado por <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Requisito Previo</b>: Recomendado para aquellos que han dominado el \"ABC de la Bolsa\" o poseen conocimientos fundamentales del mercado.</p> </li> </ul>",
       "images": [
-        "assets/img/el-abc-de-la-bolsa-0.png",
-        "assets/img/el-abc-de-la-bolsa-1.png"
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version-0.png"
       ],
-      "pay_url": "https://buy.stripe.com/6oU28sfzCcKU0I636e1gZ1g",
+      "pay_url": "https://buy.stripe.com/eVq6oIevy26g2Qe7mu1gZ1e",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "Beyond the ABCs: Advanced Strategies to Grow Your Capital (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our advanced investing book: strategies, psychology and risk management for investors who already know the basics.</p><p>Digital edition in Spanish. Instant download.</p>",
+      "title_es": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español)"
+    },
+    {
+      "id": "the-abcs-of-the-digital-stock-market-english-version",
+      "title": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition)",
+      "kind": "book",
+      "lang": "en",
+      "price_usd": 9.99,
+      "compare_usd": 27.0,
+      "body": "<p>Feeling lost about where to start investing? This book takes you step by step.</p><ul><li>How the stock market works, in plain English.</li><li>The timeless principles of the great investors.</li><li>How to build your first portfolio with discipline.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
+      "images": [
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-0.png",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-1.png",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-2.png",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-3.png"
+      ],
+      "pay_url": "https://buy.stripe.com/6oU4gAcnq26g76ucGO1gZ1f",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition)",
+      "body_en": "<p>Feeling lost about where to start investing? This book takes you step by step.</p><ul><li>How the stock market works, in plain English.</li><li>The timeless principles of the great investors.</li><li>How to build your first portfolio with discipline.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
+      "title_es": "El ABC del mercado de valores (edición en inglés)"
     },
     {
       "id": "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
-      "title": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (versión en inglés) (Edición digital Soberana)",
+      "title": "The New Yoke: When Power Abandoned the People (English Edition, eBook)",
       "kind": "book",
       "lang": "en",
       "price_usd": 9.95,
       "compare_usd": 14.97,
-      "body": "<h2><b>\"LA REVELACIÓN VALMONT: El Nuevo Yugo – Edición Digital Soberana\"</b></h2> <h3><b>La Distinción del Conocimiento</b></h3> <p>En los escalones más altos de los mercados globales, donde las fortunas se cincelan a partir de la volatilidad y los destinos se deciden en las sombras, el verdadero poder reside en la percepción. <b>\"La Revelación Valmont\"</b> no es meramente un activo digital; es un santuario intelectual para el inversor sofisticado que exige ver detrás del telón del escenario financiero mundial.</p> <p>Escrita por el incisivo <b>Ivan J. Valmont</b>, esta obra sirve como un grito ahogado que resuena desde las profundidades de una democracia en decadencia. Es un escalofriante viaje de alto riesgo a la anatomía del poder contemporáneo, donde la promesa de soberanía popular ha sido reemplazada por un sigiloso y singular vórtice de ambición.</p> <p><b>La Arquitectura del Control Invisible</b> Mientras las masas observan la superficie del mercado de valores, Valmont desentraña la oscura trama de un nuevo Leviatán. Esta es una exploración de un mundo donde los parlamentos y las urnas están eclipsados por los fondos buitre, los algoritmos fríos y la implacable maquinaria de las finanzas globales que desmantela economías y esculpe vidas sin consentimiento.</p> <p><b>Por qué este Manifiesto es Esencial para la Élite Global:</b></p> <ul> <li> <p><b>El Cetro de la Influencia:</b> Comprenda cómo el cetro del poder ha caído en manos de actores invisibles, moldeando nuestro destino colectivo a través de abstracciones financieras.</p> </li> <li> <p><b>Un Viaje a la Opacidad:</b> Obtenga una visión poco común de las oficinas opacas donde se forjan las decisiones que impactan directamente su patrimonio neto y su libertad.</p> </li> <li> <p><b>Las Semillas de la Duda Intelectual:</b> Vaya más allá de las respuestas fáciles; Valmont siembra las semillas de la indignación inteligente y proporciona la guía clara y concisa necesaria para navegar por conceptos globales complejos.</p> </li> <li> <p><b>Un Llamado a la Acción:</b> Esta obra actúa como un faro en la oscuridad, una lectura obligada para el visionario que se niega a ser un mero espectador en el drama de su propia existencia.</p> </li> </ul> <p><b>\"La Revelación Valmont\"</b> no solo educa, sino que inquieta, conmueve y empodera. Es la guía definitiva para romper las cadenas invisibles de la era moderna.</p> <p><b>Adueñarse de la visión. Reclamar el poder. Romper el Nuevo Yugo.</b></p> <p> </p> <p><strong>*Premium* Notas de Posicionamiento:</strong></p> <ul> <li> <strong>Autoridad Visual: </strong>Destaque el rigor profesional reflejado en el diseño de la portada para subrayar la amplia experiencia del autor como un renombrado experto financiero.</li> <li> <strong>Prestigio Académico:</strong> Posicione este libro como la piedra angular filosófica de su Academia, convirtiéndolo en \"lectura obligatoria\" para aquellos que buscan dominar los mercados desde una perspectiva integral.</li> </ul>",
+      "body": "<p>An essay by Ivan J. Valmont about how power and money really move in today's world — and what it means for your savings and your freedom.</p><ul><li>How power shifts away from ordinary citizens.</li><li>Why understanding this matters for anyone who invests.</li><li>A critical, thought-provoking read for curious investors.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
       "images": [
         "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-0.png",
         "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-1.png",
@@ -276,33 +260,100 @@
       "pay_url": "https://buy.stripe.com/3cI28s2MQ4eo0I64ai1gZ10",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The New Yoke: When Power Abandoned the People (English Edition, eBook)",
+      "body_en": "<p>An essay by Ivan J. Valmont about how power and money really move in today's world — and what it means for your savings and your freedom.</p><ul><li>How power shifts away from ordinary citizens.</li><li>Why understanding this matters for anyone who invests.</li><li>A critical, thought-provoking read for curious investors.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
+      "title_es": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en inglés, libro digital)"
     },
     {
-      "id": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
-      "title": "The New Yoke: When Power Abandoned the People (versión en español) Edición Digital Premier",
+      "id": "protect-yourself-from-inflation-english-version-digital-guide",
+      "title": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition)",
       "kind": "book",
-      "lang": "es",
-      "price_usd": 9.95,
-      "compare_usd": 14.97,
-      "body": "<h2><b>\"LA REVELACIÓN VALMONT: El Nuevo Yugo – Edición Digital Premier\"</b></h2> <p> </p> <h3><b>La Arquitectura de la Inteligencia Estratégica</b></h3> <p>En los niveles más altos del comercio financiero, la verdadera riqueza no se encuentra en los símbolos bursátiles, sino en la capacidad de decodificar la arquitectura misma del poder. <b>\"La Revelación Valmont\"</b> es más que un volumen digital; es un activo estratégico vital para el inversor que exige profundidad, rigor y una visión que trascienda el mercado común.</p> <p>Bajo la firma de <b>Ivan J. Valmont</b>, esta obra emerge como un grito ahogado desde las profundidades de una democracia agonizante. Sirve como una invitación exclusiva para comprender la migración sigilosa del poder de la soberanía popular a las manos de un actor político único y frío—un vórtice donde las decisiones se forjan sin nuestro consentimiento.</p> <p><b>Diseccionando al Nuevo Leviatán</b> Con prosa incisiva y elegante, Valmont desenmascara el oscuro complot que se cierne sobre el mercado global. Esto no se trata de conspiraciones en la sombra, sino de una arquitectura de poder implacable. Revela un nuevo Leviatán que extiende sus tentáculos a través de los mercados de valores, los fondos buitre y los algoritmos fríos que desmantelan economías y esculpen las vidas de cada ciudadano.</p> <p><b>Los Pilares de esta Obra Maestra Intelectual:</b></p> <ul> <li> <p><b>La Anatomía del Poder Contemporáneo</b>: Una inmersión profunda en las oficinas opacas donde las fuerzas económicas, disfrazadas de abstracciones financieras, ejercen una influencia determinante en nuestra existencia.</p> </li> <li> <p><b>Claridad Estratégica</b>: Con un estilo claro y conciso, Valmont guía al lector a través de conceptos complejos, revelando las cadenas invisibles que atan al participante moderno del mercado.</p> </li> <li> <p><b>Un Faro para el Visionario</b>: Esta obra siembra las semillas de la duda inteligente y la indignación necesaria, sirviendo como una lectura obligada para cualquiera que se niegue a ser un mero espectador en el drama de su propio destino.</p> </li> <li> <p><b>Un Llamado a la Acción Soberana</b>: Un urgente llamado de atención para entender cómo podemos recuperar el control que una vez se nos legó.</p> </li> </ul> <p><b>Invierta en su soberanía mental. Rompa las cadenas. Adéntrese en la luz de la era Valmont.</b></p> <ul> <li><strong>Cambio Conceptual: Emplear términos como \"Bienes Raíces Sintéticos\" o \"Activos de Capital\" para dotar al producto de la imagen de un instrumento financiero de alta gama, en lugar de presentarlo meramente como un libro.</strong></li> <li><strong>La Firma del Autor: Reforzar la noción de que esta guía es fruto de la vasta experiencia de Ivan J. Valmont en el mercado, tal como se destaca en su perfil profesional.</strong></li> <li><strong>Exclusividad: Enmarcar esta oferta como un \"Informe Digital Privado\", cultivando así la sensación de que el lector accede a información \"privilegiada\", del tipo típicamente reservado para los iniciados, utilizada por el 1%.</strong></li> </ul>",
+      "lang": "en",
+      "price_usd": 5.99,
+      "compare_usd": 22.97,
+      "body": "<p>Inflation slowly eats your savings. This guide shows the main tools investors use to protect their buying power.</p><ul><li>What inflation is and how it affects your money.</li><li>Assets that historically help against inflation, and their risks.</li><li>How to build a more resilient portfolio step by step.</li></ul><p>Digital guide in English. Instant download.</p>",
       "images": [
-        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-0.png",
-        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-1.jpg"
+        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-0.png",
+        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-1.png"
       ],
-      "pay_url": "https://buy.stripe.com/7sY8wQ0EI8uEbmKbCK1gZ11",
+      "pay_url": "https://buy.stripe.com/3cI28sbjmaCM4YmeOW1gZ14",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition)",
+      "body_en": "<p>Inflation slowly eats your savings. This guide shows the main tools investors use to protect their buying power.</p><ul><li>What inflation is and how it affects your money.</li><li>Assets that historically help against inflation, and their risks.</li><li>How to build a more resilient portfolio step by step.</li></ul><p>Digital guide in English. Instant download.</p>",
+      "title_es": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en inglés)"
+    },
+    {
+      "id": "learn-about-the-stock-market-english-version-digital-guide",
+      "title": "The Valmont Initiative: Global Stock Market Fundamentals (English Edition)",
+      "kind": "book",
+      "lang": "en",
+      "price_usd": 5.99,
+      "compare_usd": 22.97,
+      "body": "<p>The beginner's map to the stock market, without jargon.</p><ul><li>How the stock market works and who takes part.</li><li>Stocks, bonds, funds and ETFs explained simply.</li><li>The basic risks and how to manage them.</li><li>The steps to open your first account and start investing.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
+      "images": [
+        "assets/img/learn-about-the-stock-market-english-version-digital-guide-0.png",
+        "assets/img/learn-about-the-stock-market-english-version-digital-guide-1.png"
+      ],
+      "pay_url": "https://buy.stripe.com/eVqaEY7365iseyW6iq1gZ13",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "The Valmont Initiative: Global Stock Market Fundamentals (English Edition)",
+      "body_en": "<p>The beginner's map to the stock market, without jargon.</p><ul><li>How the stock market works and who takes part.</li><li>Stocks, bonds, funds and ETFs explained simply.</li><li>The basic risks and how to manage them.</li><li>The steps to open your first account and start investing.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
+      "title_es": "La Iniciativa Valmont: Fundamentos del mercado global (edición en inglés)"
+    },
+    {
+      "id": "guide-to-real-estate-on-the-stock-market",
+      "title": "The Valmont Realty Blueprint: Rentas inmobiliarias sin hipoteca (edición en español)",
+      "kind": "book",
+      "lang": "es",
+      "price_usd": 5.99,
+      "compare_usd": 22.97,
+      "body": "<h3><b>Construye Tu Imperio Inmobiliario: Sin Hipotecas, Sin Inquilinos, Sin Límites</b></h3> <p>La mayoría de la gente asocia la inversión inmobiliaria con deudas bancarias de por vida, gestión de inquilinos y falta de liquidez. <b>\"The Valmont Realty Blueprint\"</b> es la guía estratégica disruptiva diseñada por <b>Ivan J. Valmont</b> para romper ese paradigma. Esta es tu hoja de ruta para acceder a los beneficios del sector inmobiliario —ingresos pasivos y apreciación del capital— utilizando el poder y la transparencia del mercado de valores.</p> <p>A través de la metodología <b>Valmont &amp; Co.</b>, te enseñamos a construir tu riqueza utilizando \"ladrillos digitales\". Esta guía es tu acceso directo a recibir flujos de efectivo recurrentes mientras tu capital crece, eliminando la necesidad de préstamos que tardarían décadas en pagarse.</p> <p><b>La Ingeniería de las Rentas Modernas</b> Descubre cómo los líderes de capital global, siguiendo los pasos de leyendas como <b>Warren Buffett</b> o <b>Ray Dalio</b>, dominan el sector inmobiliario de forma líquida. Esta guía te enseña el proceso paso a paso para invertir en Bienes Raíces con la agilidad que solo el mercado de valores permite.</p> <p><b>Lo que Dominarás con Este Blueprint:</b></p> <ul> <li> <p><b>La Revolución de la Propiedad Líquida</b>: Descubre por qué no necesitas poseer físicamente un edificio para beneficiarte de sus rentas.</p> </li> <li> <p><b>Generación Estratégica de Flujo de Caja</b>: Aprende a configurar tu portafolio para recibir pagos mensuales, trimestrales o anuales de forma automática.</p> </li> <li> <p><b>Inversión en Activos de Grado Institucional</b>: Accede a vehículos financieros que te permiten poseer trozos de centros comerciales, hoteles y complejos de oficinas con capital accesible.</p> </li> <li> <p><b>Protocolo de Ejecución Paso a Paso</b>: Una hoja de ruta clara y concisa para pasar de la intención a la acción en el mercado inmobiliario basado en acciones.</p> </li> <li> <p><b>Acceso al Círculo de Élite</b>: Al adquirir esta guía, te alineas con la visión de <b>Valmont &amp; Co.</b>, la escuela de inversión líder en formación de alto rendimiento.</p> </li> </ul> <p><b>Tu Legado Inmobiliario Comienza Aquí</b> Como experto financiero con un historial global de éxitos, <b>Ivan J. Valmont</b> te invita a dejar atrás las limitaciones de la inversión tradicional. Únete al club de inversores que entienden que el verdadero poder reside en la liquidez y el flujo de caja constante.</p> <p><b>No seas esclavo de una hipoteca. Adueñate del mercado. Asegura hoy mismo The Valmont Realty Blueprint.</b></p> <h3><b>Destacados de la Tienda Premium:</b></h3> <ul> <li> <p><b>Nombre del Producto</b>: The Valmont Realty Blueprint: El Protocolo Inmobiliario Líquido.</p> </li> <li> <p><b>Formato</b>: Guía Digital de Alta Resolución (Acceso Instantáneo).</p> </li> <li> <p><b>Categoría</b>: Inversión Especializada – Colección Privada de <b>Valmont &amp; Co.</b></p> </li> <li> <p><b>Autoridad</b>: Curado y supervisado por el estratega financiero <b>Ivan J. Valmont</b>.</p> </li> <li> <p><b>Filosofía</b>: Estrategias de inversión pasiva inspiradas en los gestores de fondos más grandes del mundo.</p> </li> </ul>",
+      "images": [
+        "assets/img/guide-to-real-estate-on-the-stock-market-0.png",
+        "assets/img/guide-to-real-estate-on-the-stock-market-1.png"
+      ],
+      "pay_url": "https://buy.stripe.com/cNicN6aficKUeyW5em1gZ1c",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "The Valmont Realty Blueprint: Real Estate Income Without a Mortgage (Spanish Edition)",
+      "body_en": "<p>The Spanish edition of our real estate guide: earn property income through the stock market with REITs and ETFs — no mortgage, no tenants.</p><p>Digital guide in Spanish. Instant download.</p>",
+      "title_es": "The Valmont Realty Blueprint: Rentas inmobiliarias sin hipoteca (edición en español)"
+    },
+    {
+      "id": "complete-trading-guide-english-version-digital",
+      "title": "The Valmont Vantage: Elite Trading Protocol (English Edition)",
+      "kind": "book",
+      "lang": "en",
+      "price_usd": 5.99,
+      "compare_usd": 29.97,
+      "body": "<p>A complete trading guide to stop guessing and follow a plan.</p><ul><li>Order types and when to use each one.</li><li>Trading styles: scalping, day trading, swing and position trading.</li><li>Risk management and position sizing.</li><li>Trader psychology and discipline.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
+      "images": [
+        "assets/img/complete-trading-guide-english-version-digital-0.png",
+        "assets/img/complete-trading-guide-english-version-digital-1.png",
+        "assets/img/complete-trading-guide-english-version-digital-2.png"
+      ],
+      "pay_url": "https://buy.stripe.com/5kQ4gAbjm5iseyWdKS1gZ15",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "The Valmont Vantage: Elite Trading Protocol (English Edition)",
+      "body_en": "<p>A complete trading guide to stop guessing and follow a plan.</p><ul><li>Order types and when to use each one.</li><li>Trading styles: scalping, day trading, swing and position trading.</li><li>Risk management and position sizing.</li><li>Trader psychology and discipline.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
+      "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en inglés)"
     },
     {
       "id": "real-estate-courses-on-the-stock-market-in-spanish",
-      "title": "\"EL PROTOCOLO VALMONT REALTY: Inversión Inmobiliaria Estratégica en los Mercados Globales (Masterclass – Edición Digital en Español)\"",
+      "title": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español)",
       "kind": "course",
       "lang": "es",
       "price_usd": 59.9,
       "compare_usd": 1700.0,
-      "body": "<h3><b>La evolución de la riqueza: activos digitales, rentas globales</b></h3> <p>El inversor sofisticado entiende que la verdadera libertad no se encuentra en la gestión de propiedades, sino en poseer el flujo de caja de alto rendimiento que estas generan. <b>\"El Protocolo Inmobiliario Valmont\"</b> es una inmersión estratégica diseñada por <b>Ivan J. Valmont</b> para aquellos que buscan dominar el sector inmobiliario a través de la liquidez y el apalancamiento del mercado de valores.</p> <p>A través de la metodología de élite de <b>Valmont &amp; Co.</b>, transformamos la complejidad en una ventaja competitiva distintiva. Este masterclass intensivo es tu modelo para evolucionar de un observador casual a un arquitecto de rendimientos explosivos y sostenibles utilizando los instrumentos financieros más refinados del mundo.</p> <p><b>La ingeniería de ingresos pasivos y crecimiento de capital</b> Este currículo basado en videos se aparta de la teoría convencional para ofrecer capacitación táctica en la identificación y adquisición de activos inmobiliarios basados en el mercado. Aprende a construir un imperio sin hipotecas, sin inquilinos y con la capacidad de liquidar tu posición en segundos.</p> <p><b>Dentro del Protocolo de Maestría:</b></p> <ul> <li> <p><b>La arquitectura de los secretos del mercado</b>: Descubre los mercados globales para entender cómo se aplican las estrategias inmobiliarias de alto nivel en un entorno de corretaje.</p> </li> <li> <p><b>Inversión de grado institucional</b>: Domina el análisis técnico de <b>REITs (Fideicomisos de Inversión Inmobiliaria)</b>, acciones de corporaciones inmobiliarias e instrumentos financieros respaldados por hipotecas.</p> </li> <li> <p><b>Estrategias de ejecución <b>Valmont &amp; Co.</b></b>: Utiliza técnicas profesionales para analizar carteras de propiedades y empresas a través de sus estados financieros, identificando la infravaloración antes que el mercado general.</p> </li> <li> <p><b>Protección de activos y mitigación de riesgos</b>: Implementa protocolos avanzados para proteger tu capital y navegar los escollos de los ciclos inmobiliarios con precisión quirúrgica.</p> </li> <li> <p><b>Diseño de cartera explosiva</b>: Diseña una estrategia de inversión personalizada adaptada a tus objetivos, generando dividendos consistentes y crecientes.</p> </li> </ul> <p><b>La distinción Valmont</b> A diferencia de cualquier otro programa, aprenderás directamente de la visión de <b>Ivan J. Valmont</b>, cuya pasión por la inversión y su compromiso con la educación financiera han empoderado a miles para alcanzar sus metas más ambiciosas. Al inscribirte, te unes a la <b>Comunidad Dynamite</b>, una red exclusiva de inversores apasionados que comparten el lenguaje de la excelencia financiera.</p> <p><b>No te limites a comprar propiedades. Domina el mercado inmobiliario. Accede hoy mismo al Protocolo Inmobiliario Valmont.</b></p> <h3><b>Aspectos destacados de la tienda premium:</b></h3> <ul> <li> <p><b>Nombre del producto</b>: El Protocolo Inmobiliario Valmont: Estrategia Inmobiliaria en los Mercados Globales.</p> </li> <li> <p><b>Formato</b>: Masterclass completo (acceso a video premium).</p> </li> <li> <p><b>Idioma</b>: Español.</p> </li> <li> <p><b>Respaldo institucional</b>: <b>Valmont &amp; Co.</b>&nbsp;– Escuela de Inversión de Alto Rendimiento.</p> </li> <li> <p><b>Autoridad del autor</b>: Dirigido estratégicamente por <b>Ivan J. Valmont</b>, un reconocido experto financiero con amplia experiencia en el mercado.</p> </li> </ul>",
+      "body": "<h3><b>La evolución de la riqueza: activos digitales, rentas globales</b></h3> <p>El inversor sofisticado entiende que la verdadera libertad no se encuentra en la gestión de propiedades, sino en poseer el flujo de caja de alto rendimiento que estas generan. <b>\"El Protocolo Inmobiliario Valmont\"</b> es una inmersión estratégica diseñada por <b>Ivan J. Valmont</b> para aquellos que buscan dominar el sector inmobiliario a través de la liquidez y el apalancamiento del mercado de valores.</p> <p>A través de la metodología de élite de <b>Valmont &amp; Co.</b>, transformamos la complejidad en una ventaja competitiva distintiva. Este masterclass intensivo es tu modelo para evolucionar de un observador casual a un arquitecto de rendimientos explosivos y sostenibles utilizando los instrumentos financieros más refinados del mundo.</p> <p><b>La ingeniería de ingresos pasivos y crecimiento de capital</b> Este currículo basado en videos se aparta de la teoría convencional para ofrecer capacitación táctica en la identificación y adquisición de activos inmobiliarios basados en el mercado. Aprende a construir un imperio sin hipotecas, sin inquilinos y con la capacidad de liquidar tu posición en segundos.</p> <p><b>Dentro del Protocolo de Maestría:</b></p> <ul> <li> <p><b>La arquitectura de los secretos del mercado</b>: Descubre los mercados globales para entender cómo se aplican las estrategias inmobiliarias de alto nivel en un entorno de corretaje.</p> </li> <li> <p><b>Inversión de grado institucional</b>: Domina el análisis técnico de <b>REITs (Fideicomisos de Inversión Inmobiliaria)</b>, acciones de corporaciones inmobiliarias e instrumentos financieros respaldados por hipotecas.</p> </li> <li> <p><b>Estrategias de ejecución <b>Valmont &amp; Co.</b></b>: Utiliza técnicas profesionales para analizar carteras de propiedades y empresas a través de sus estados financieros, identificando la infravaloración antes que el mercado general.</p> </li> <li> <p><b>Protección de activos y mitigación de riesgos</b>: Implementa protocolos avanzados para proteger tu capital y navegar los escollos de los ciclos inmobiliarios con precisión quirúrgica.</p> </li> <li> <p><b>Diseño de cartera explosiva</b>: Diseña una estrategia de inversión personalizada adaptada a tus objetivos, generando dividendos consistentes y crecientes.</p> </li> </ul> <p><b>La distinción Valmont</b> A diferencia de cualquier otro programa, aprenderás directamente de la visión de <b>Ivan J. Valmont</b>, cuya pasión por la inversión y su compromiso con la educación financiera han empoderado a miles para alcanzar sus metas más ambiciosas. Al inscribirte, te unes a la <b>comunidad Valmont &amp; Co.</b>, una red exclusiva de inversores apasionados que comparten el lenguaje de la excelencia financiera.</p> <p><b>No te limites a comprar propiedades. Domina el mercado inmobiliario. Accede hoy mismo al Protocolo Inmobiliario Valmont.</b></p> <h3><b>Aspectos destacados de la tienda premium:</b></h3> <ul> <li> <p><b>Nombre del producto</b>: El Protocolo Inmobiliario Valmont: Estrategia Inmobiliaria en los Mercados Globales.</p> </li> <li> <p><b>Formato</b>: Masterclass completo (acceso a video premium).</p> </li> <li> <p><b>Idioma</b>: Español.</p> </li> <li> <p><b>Respaldo institucional</b>: <b>Valmont &amp; Co.</b>&nbsp;– Escuela de Inversión de Alto Rendimiento.</p> </li> <li> <p><b>Autoridad del autor</b>: Dirigido estratégicamente por <b>Ivan J. Valmont</b>, un reconocido experto financiero con amplia experiencia en el mercado.</p> </li> </ul>",
       "images": [
         "assets/img/real-estate-courses-on-the-stock-market-in-spanish-0.png",
         "assets/img/real-estate-courses-on-the-stock-market-in-spanish-1.png"
@@ -310,11 +361,14 @@
       "pay_url": "https://buy.stripe.com/9B614objm7qA62q5em1gZ17",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Realty Protocol: Real Estate Through the Stock Market — Video Course (taught in Spanish)",
+      "body_en": "<p>A video course, taught in Spanish, on investing in real estate without buying a property.</p><ul><li>REITs: what they are, types and how they pay dividends.</li><li>How to analyse a REIT before investing.</li><li>Advantages compared with buying a home to rent.</li><li>How to build a dividend real estate portfolio.</li></ul>",
+      "title_es": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español)"
     },
     {
       "id": "trading-course-in-spanish",
-      "title": "\"LA ASCENDENCIA VALMONT: Protocolo de Trading de Alto Rendimiento (Video Masterclass – Edición en Español)\"",
+      "title": "La Ascendencia Valmont: Curso de trading en vídeo (en español)",
       "kind": "course",
       "lang": "es",
       "price_usd": 49.9,
@@ -328,11 +382,14 @@
       "pay_url": "https://buy.stripe.com/dRmcN63QUbGQ0I69uC1gZ18",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Ascendancy: Trading Video Course (taught in Spanish)",
+      "body_en": "<p>A video course, taught in Spanish, to go from zero to your first trading plan.</p><ul><li>How an order works from start to finish, and the six order types.</li><li>Scalping, day, swing and position trading.</li><li>How to choose a style that fits your time and risk profile.</li><li>Risk management, position size and trader psychology.</li></ul>",
+      "title_es": "La Ascendencia Valmont: Curso de trading en vídeo (en español)"
     },
     {
       "id": "learn-about-the-stock-market-course-in-spanish",
-      "title": "\"THE VALMONT MASTERY: La Iniciación al Mercado Global (Video Masterclass – Versión en Español)\"",
+      "title": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español)",
       "kind": "course",
       "lang": "es",
       "price_usd": 59.9,
@@ -345,16 +402,19 @@
       "pay_url": "https://buy.stripe.com/3cI28s9befX63UieOW1gZ16",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Mastery: Stock Market Video Course (taught in Spanish)",
+      "body_en": "<p>A video course, taught in Spanish, to understand the stock market from zero.</p><ul><li>How the market works and who takes part.</li><li>Stocks, bonds, funds, ETFs and derivatives.</li><li>Cryptocurrencies and Bitcoin explained simply.</li><li>The steps to start investing safely.</li></ul><p>Ideal for Spanish speakers in the U.S. who want to learn in their own language.</p>",
+      "title_es": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español)"
     },
     {
       "id": "real-estate-guide-to-the-stock-market-english-version-digital",
-      "title": "\"VALMONT EQUITY ESTATE: Una clase magistral en bienes raíces sintéticos (Edición digital en inglés)\"",
+      "title": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
       "kind": "course",
       "lang": "en",
       "price_usd": 5.99,
       "compare_usd": 22.97,
-      "body": "<h3><b>La Arquitectura de los Dividendos Modernos</b></h3> <p>En el mundo tradicional, la riqueza se construye con ladrillo y cemento; en el mundo de <b>Ivan J. Valmont</b>, la riqueza se construye con <b>inteligencia y liquidez</b>. Esta exclusiva <b>Edición Digital en Inglés</b> está diseñada para el visionario moderno que exige el flujo de caja de un propietario sin las cargas de la deuda o la gestión de propiedades físicas.</p> <p>¿Por qué encadenar su capital a hipotecas a treinta años y activos estancados? La verdadera libertad financiera reside en la capacidad de generar \"renta sintética\" a través de los mercados más sofisticados del mundo.</p> <p><b>La Evolución de la Clase de Activos</b> <b>\"The Valmont Equity Estate\"</b> no es solo una guía, es una sesión informativa privada sobre cómo evitar las limitaciones de los bienes raíces físicos. Le enseñamos cómo construir una cartera que genere distribuciones mensuales, trimestrales o anuales mientras su capital se aprecia a la velocidad de los mercados globales.</p> <p><b>Lo que ofrece esta Masterclass Digital:</b></p> <ul> <li> <p><b>La Ventaja Sin Deudas</b>: Aprenda a cultivar ingresos pasivos sin la necesidad de financiación bancaria tradicional ni los riesgos del apalancamiento de alto interés.</p> </li> <li> <p><b>Posicionamiento Estratégico en el Mercado</b>: Una metodología paso a paso para acceder al sector inmobiliario a través del mercado de valores, asegurando que su dinero trabaje para usted mientras permanece 100% líquido.</p> </li> <li> <p><b>El Protocolo Valmont</b>: Obtenga acceso directo a las estrategias utilizadas por las leyendas de la industria, incluyendo a <b>Warren Buffett, Peter Lynch y Ray Dalio</b>.</p> </li> <li> <p><b>Excelencia Académica Global</b>: Producido por <b>Valmont &amp; Co.</b>, reconocida como la principal escuela de inversión para aquellos que buscan una educación financiera de élite.</p> </li> </ul> <p><b>Sofisticación a su Alcance</b> Como activo digital, esta guía le proporciona acceso instantáneo a una nueva frontera de riqueza. Ya sea que se encuentre en Nueva York, Londres o Tokio, la <b>Revelación Valmont</b> le permite gestionar su \"Imperio sin Muros\" desde cualquier parte del mundo.</p> <p>Como se ve en el perfil de experto de <b>Ivan J. Valmont</b>, este trabajo es el resultado de años de maestría en el mercado y un compromiso para ayudar a miles a alcanzar sus más altas metas financieras.</p> <p><b>No se limite a poseer propiedades. Posea el mercado. Comience su viaje al círculo de élite de inversores globales hoy mismo.</b></p> <h3><b></b><br></h3> <ul> <li> <p><b>Formato</b>: Descarga digital exclusiva en inglés (PDF/EPUB de alta resolución).</p> </li> <li> <p><b>Plan de estudios</b>: Parte de la <b>Colección Privada <b>Valmont &amp; Co.</b></b></p> </li> <li> <p><b>Firma</b>: Autorizado y curado por <b>Ivan J. Valmont</b>.</p> </li> </ul>",
+      "body": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
       "images": [
         "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.png",
         "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.png",
@@ -363,11 +423,14 @@
       "pay_url": "https://buy.stripe.com/cNi9AUcnq12c3Ui22a1gZ12",
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
+      "body_en": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
+      "title_es": "Valmont Equity Estate: Invertir en inmuebles desde la bolsa (edición en inglés)"
     },
     {
       "id": "trading-group-subscription-1-month",
-      "title": "\"EL PULSO DE VALMONT: Ejecución Táctica y Acción del Precio (Suscripción mensual por correo electrónico)\"",
+      "title": "El Pulso de Valmont: Acción del precio y táctica de trading (suscripción mensual por correo)",
       "kind": "subscription",
       "lang": "es",
       "price_usd": 9.99,
@@ -382,11 +445,14 @@
       "pay_url": null,
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Pulse: Price Action & Trading Tactics (monthly email, in Spanish)",
+      "body_en": "<p>A monthly email subscription, in Spanish, for traders who want to read the chart with discipline.</p><ul><li>Price action and key levels explained.</li><li>Trade planning with controlled risk.</li><li>Educational content, not personal financial advice.</li></ul>",
+      "title_es": "El Pulso de Valmont: Acción del precio y táctica de trading (suscripción mensual por correo)"
     },
     {
       "id": "subscription-of-a-group-of-shares-on-the-stock-exchange",
-      "title": "\"THE VALMONT INSIDER: Informe de Inteligencia de Mercado (Suscripción Mensual por Correo Electrónico)\"",
+      "title": "The Valmont Insider: Informe mensual de mercado (por correo)",
       "kind": "subscription",
       "lang": "es",
       "price_usd": 9.99,
@@ -401,7 +467,10 @@
       "pay_url": null,
       "amazon_url": null,
       "free_url": null,
-      "sales": null
+      "sales": null,
+      "title_en": "The Valmont Insider: Monthly Market Intelligence Report (by email, in Spanish)",
+      "body_en": "<p>A monthly email subscription, in Spanish, with our view of the market and of solid long-term companies.</p><ul><li>Market overview and key events.</li><li>Ideas to study, explained step by step.</li><li>Educational content, not personal financial advice.</li></ul>",
+      "title_es": "The Valmont Insider: Informe mensual de mercado (por correo)"
     }
   ],
   "links": {
