@@ -908,6 +908,20 @@ def current_slot(now_utc):
     return passed, madrid
 
 
+def _preferidas(cand):
+    """Si el motor de viralidad ya sabe que gancho funciona, prefiere esas lecciones;
+    sin datos suficientes (o si algo falla), igual que siempre."""
+    try:
+        from viralidad import preferencia, gancho
+        pref = preferencia()
+        if not pref or not pref.get("gancho"):
+            return cand
+        ok = [i for i in cand if gancho(lesson_caption(LESSONS[i])) == pref["gancho"]]
+        return ok or cand
+    except Exception:
+        return cand
+
+
 def create_item(slot, kind, state):
     """Crea la pieza, la REVISA y, si está bien, te la enseña en Telegram; sale sola a las 2 h si no la frenas."""
     rng = random.Random(slot)
@@ -915,7 +929,8 @@ def create_item(slot, kind, state):
     iid = slot.replace(":", "").replace(" ", "")
     if kind == "leccion":
         used = state.get("lessons", [])[-(len(LESSONS) - 1):]
-        idx = rng.choice([i for i in range(len(LESSONS)) if i not in used] or list(range(len(LESSONS))))
+        cand = _preferidas([i for i in range(len(LESSONS)) if i not in used] or list(range(len(LESSONS))))
+        idx = rng.choice(cand)
         lesson = LESSONS[idx]
         state["lessons"] = (state.get("lessons", []) + [idx])[-60:]
         cap = lesson_caption(lesson)
