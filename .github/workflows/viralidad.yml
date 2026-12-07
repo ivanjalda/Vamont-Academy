@@ -1,0 +1,35 @@
+name: Motor de viralidad (diario)
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viralidad
+  cancel-in-progress: false
+
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Medir qué publicaciones funcionan
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          NEGOCIO_CUIDADO: "0"
+        run: python scripts/viralidad.py
+      - name: Guardar
+        run: |
+          git config user.name "viralidad-bot"
+          git config user.email "viralidad-bot@users.noreply.github.com"
+          git add data/viralidad.json
+          git diff --cached --quiet || (git commit -m "Viralidad: medición diaria" && git pull --rebase -q && git push)
