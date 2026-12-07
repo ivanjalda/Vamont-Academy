@@ -587,9 +587,79 @@
       "status": "pendiente",
       "notes": "Enviar sitemap.xml (Bing también alimenta a otros buscadores).",
       "added": "2026-12-02"
+    },
+    {
+      "name": "Whop",
+      "url": "https://whop.com",
+      "type": "tienda digital",
+      "cost": "comisión 3 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": true,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Es una de las plataformas con mayor crecimiento para vender cursos, guías y comunidades, muy especializada en nichos de trading, bolsa y finanzas.",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "StreetLib",
+      "url": "https://www.streetlib.com",
+      "type": "ebooks",
+      "cost": "comisión 10 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": false,
+      "language": "es, en",
+      "markets": "Global (Europa y Latinoamérica)",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Plataforma de autodistribución gratuita de libros digitales que distribuye tu catálogo a decenas de tiendas internacionales no incluidas en KDP o D2D.",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "JVZoo",
+      "url": "https://www.jvzoo.com",
+      "type": "afiliados",
+      "cost": "comisión 5 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": true,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Red masiva de afiliados especializada en infoproductos y software donde puedes reclutar vendedores a comisión para tu curso o guía de inversión.",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "Nas.io",
+      "url": "https://nas.io",
+      "type": "marketplace de cursos",
+      "cost": "comisión 8 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": true,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Permite monetizar contenido, vender cursos y guías digitales integrándose directamente con comunidades en WhatsApp o Telegram.",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "Class Central",
+      "url": "https://www.classcentral.com",
+      "type": "directorio",
+      "cost": "gratis (verificar)",
+      "free_to_join": true,
+      "supports_affiliates": false,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. El agregador y directorio de cursos online más grande del mundo. Puedes dar de alta tus cursos en vídeo para ganar visibilidad y tráfico orgánico.",
+      "added": "2026-12-07"
     }
   ],
   "_nota": "Estados: pendiente · cuenta creada · publicado · sugerido (idea nueva, por revisar) · descartado. Nunca se crean cuentas solas: las das de alta tú cuando quieras.",
-  "last_week": "2026-W49",
-  "updated": "2026-12-02"
+  "last_week": "2026-W50",
+  "updated": "2026-12-07"
 }
