@@ -74,3 +74,42 @@ Created by Iván J. Valmont, founder of Valmont & Co., the investing academy of 
 Clear language, practical examples and the Valmont method: understand before you invest.
 Educational content; not personalised financial advice. Investing involves risk of loss.
 More free resources at https://valmontco.com/#/mercados
+
+---
+
+# Tiendas de libros digitales donde compra el cliente de EE. UU.
+
+Mismos libros, mismas portadas con el logo de Valmont. Altas pendientes de tu permiso (están en autorizaciones de YARVIS).
+Precio orientativo: el mismo de la web (5,99 $ guías · 9,95–9,99 $ libros). Tú decides el precio final en cada tienda.
+
+| Tienda | Qué se sube | Por qué |
+|---|---|---|
+| Amazon KDP | libro digital + tapa blanda | la tienda de libros n.º 1 de EE. UU. |
+| Google Play Books | libro digital | aparece en Google y en móviles Android |
+| Apple Books | libro digital | clientes de iPhone; alta gratuita en Apple Books for Authors |
+| Kobo Writing Life | libro digital | llega a los lectores de Kobo en muchos países |
+| Gumroad o Payhip | libros + cursos + suscripción | tiendas sencillas con muchos compradores de cursos en inglés |
+
+## Ficha en inglés (copiar y pegar)
+
+**The ABCs of the Stock Market: A Step-by-Step Guide for Beginners**
+Feeling lost about where to start investing? This book walks you step by step through how the stock market works, the timeless principles of the great investors and how to build your first portfolio with discipline. Plain English, no jargon. Educational content, not personal financial advice.
+Keywords: stock market for beginners · how to invest · investing book · ETFs · index funds · personal finance · beginner investor
+
+**The Valmont Bulwark: How to Protect Your Savings From Inflation**
+Inflation slowly eats your savings. Learn what it does to your money and the main tools investors use to protect their buying power, with their pros and risks. Educational content, not personal financial advice.
+Keywords: inflation · protect savings · TIPS · I bonds · real estate · dividend investing · personal finance
+
+**Valmont Equity Estate: Real Estate Investing Through the Stock Market**
+Earn property income without a mortgage or tenants. What REITs and real estate ETFs are, how they pay dividends, how to compare them and how to build a simple income portfolio.
+Keywords: REIT · real estate investing · dividend income · passive income · real estate ETF
+
+**The Valmont Vantage: Elite Trading Protocol**
+A complete trading guide to stop guessing and follow a plan: order types, trading styles, risk management, position sizing and trader psychology.
+Keywords: trading for beginners · day trading · swing trading · risk management · stop loss
+
+## Ficha en español (para el público hispano de EE. UU.)
+
+**El ABC del mercado de valores**
+¿No sabes por dónde empezar a invertir? Este libro te lleva paso a paso: cómo funciona la bolsa, los principios de los grandes inversores y cómo armar tu primera cartera con disciplina. Contenido educativo, no es asesoría financiera personal.
+Palabras clave: invertir en bolsa · bolsa para principiantes · cómo invertir en Estados Unidos · finanzas personales en español · ETF

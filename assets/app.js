@@ -275,7 +275,16 @@
     };
     return '<a class="back" href="#/">' + t("back") + '</a><article class="legal"><h1>' + t(k) + '</h1><p>' + txt[L][k] + '</p></article>';
   }
+  function localize() {
+    (CAT.products || []).forEach(function (p) {
+      if (p._t === undefined) { p._t = p.title; p._b = p.body; }
+      if (L === "en" && p.title_en) { p.title = p.title_en; p.body = p.body_en || p._b; }
+      else { p.title = (L === "es" && p.title_es) ? p.title_es : p._t; p.body = p._b; }
+    });
+  }
+
   function render() {
+    localize();
     var h = location.hash || "#/", m;
     var html;
     if ((m = h.match(/^#\/p\/(.+)$/))) html = product(decodeURIComponent(m[1]));

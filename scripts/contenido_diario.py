@@ -244,6 +244,7 @@ def lesson_caption(l):
     return (f"{l[0].capitalize()} · {l[1]}\n{l[2]}\n\n"
             f"EN · {l[4]}: {l[5]}\n\n"
             f"Lee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\n"
+            f"Guías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\n"
             f"Valmont & Co. · Academia de inversión\n\n{TAGS}")
 
 

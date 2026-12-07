@@ -360,14 +360,38 @@ def write_feed(visible):
     print(f"[academia] Catálogo para Pinterest/Bing: {len(items)} productos ({SITE}/feeds/catalogo.xml)")
 
 
+BRAND_FIX = [("Colección Privada <b>Dynamite DAZ</b>", "colección <b>Valmont &amp; Co.</b>"), ("<b>Dynamite DAZ</b>", "<b>Valmont &amp; Co.</b>"),
+             ("Comunidad Dynamite", "comunidad Valmont &amp; Co."), ("Dynamite DAZ", "Valmont & Co.")]
+
+
+def localized(p, tx):
+    """Copia del producto con su texto en el idioma de su edición (inglés para las ediciones en inglés) y sin marcas ajenas."""
+    q = dict(p)
+    body = q.get("body", "")
+    for a, b in BRAND_FIX:
+        body = body.replace(a, b)
+    q["body"] = body
+    t = tx.get(p["id"], {})
+    if p.get("lang") == "en" and t.get("title_en"):
+        q["title"], q["body"] = t["title_en"], t.get("body_en") or body
+    elif t.get("title_es"):
+        q["title"] = t["title_es"]
+    return q
+
+
 def build_site(db):
-    visible = [p for p in db.values() if not p.get("hidden")]
+    tx = load_json("textos.json", {})
+    visible = [localized(p, tx) for p in db.values() if not p.get("hidden")]
     order = {"free": 0, "book": 1, "guide": 2, "course": 3, "subscription": 4}
     visible.sort(key=lambda p: (order.get(p["kind"], 9), -p.get("sales", 0), p["title"]))
     pub = []
     for p in visible:
         pub.append({k: p.get(k) for k in ("id", "title", "kind", "lang", "price_usd", "compare_usd", "body", "images",
                                           "pay_url", "amazon_url", "free_url", "sales")})
+        t = tx.get(p["id"], {})
+        for k in ("title_en", "body_en", "title_es"):
+            if t.get(k):
+                pub[-1][k] = t[k]
     save_json("catalog.json", {"updated": TODAY, "products": pub,
                                "links": CFG.get("links", {}), "amazon": CFG.get("amazon_author_url", "")})
     urls = [f"{SITE}/"]
@@ -378,6 +402,11 @@ def build_site(db):
             f.write(page_html(p))
         urls.append(f"{SITE}/p/{p['id']}/")
     write_feed(visible)
+    try:  # páginas de búsqueda EN/ES para EE. UU. (si fallan, la web sigue igual)
+        import guias_seo
+        urls += guias_seo.build({p["id"]: p for p in visible}, SITE)
+    except Exception as ex:  # noqa: BLE001
+        log(f"Páginas de búsqueda: no se generaron ({ex})")
     arts = load_json("articulos.json", {"articulos": []}).get("articulos", [])  # artículos del día (web_diaria.py)
     art_urls = [(f"{SITE}/articulos/", TODAY)] if arts else []
     for a in arts:
