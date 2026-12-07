@@ -10,18 +10,45 @@
         "h1": "How to start investing with little money",
         "intro": "You don't need thousands of dollars to start. What you need is a clear order of steps and the discipline to repeat them every month.",
         "sections": [
-          {"h": "1. Build a small safety cushion first", "p": "Before investing, keep some money aside for emergencies in a savings account. That way you won't be forced to sell your investments at a bad moment if something unexpected happens."},
-          {"h": "2. Open a brokerage account", "p": "A brokerage account is where you buy and sell stocks and funds. Many U.S. brokers have no minimum deposit and no commission on stock and ETF trades. Compare fees, ease of use and customer service before you choose."},
-          {"h": "3. Start with broad, low-cost funds", "p": "An index fund or ETF lets you own a small piece of hundreds of companies at once. It is one of the simplest ways for beginners to diversify and avoid betting everything on one company."},
-          {"h": "4. Use fractional shares and automatic deposits", "p": "Many brokers let you buy fractions of a share, so a small amount is enough to start. Setting up a fixed monthly deposit turns investing into a habit and smooths out the ups and downs of the market."},
-          {"h": "5. Avoid the classic beginner mistakes", "p": "Don't invest money you'll need soon, don't follow hot tips on social media, don't check prices every hour, and never invest in something you don't understand."}
+          {
+            "h": "1. Build a small safety cushion first",
+            "p": "Before investing, keep some money aside for emergencies in a savings account. That way you won't be forced to sell your investments at a bad moment if something unexpected happens."
+          },
+          {
+            "h": "2. Open a brokerage account",
+            "p": "A brokerage account is where you buy and sell stocks and funds. Many U.S. brokers have no minimum deposit and no commission on stock and ETF trades. Compare fees, ease of use and customer service before you choose."
+          },
+          {
+            "h": "3. Start with broad, low-cost funds",
+            "p": "An index fund or ETF lets you own a small piece of hundreds of companies at once. It is one of the simplest ways for beginners to diversify and avoid betting everything on one company."
+          },
+          {
+            "h": "4. Use fractional shares and automatic deposits",
+            "p": "Many brokers let you buy fractions of a share, so a small amount is enough to start. Setting up a fixed monthly deposit turns investing into a habit and smooths out the ups and downs of the market."
+          },
+          {
+            "h": "5. Avoid the classic beginner mistakes",
+            "p": "Don't invest money you'll need soon, don't follow hot tips on social media, don't check prices every hour, and never invest in something you don't understand."
+          }
         ],
         "faq": [
-          {"q": "How much money do I need to start investing?", "a": "With fractional shares, many brokers let you start with a very small amount. What matters most is investing regularly."},
-          {"q": "Is investing in the stock market safe?", "a": "Every investment carries risk, and you can lose money. Diversifying, thinking long term and only investing money you won't need soon reduce that risk."},
-          {"q": "Should I start with stocks or ETFs?", "a": "Many beginners start with broad ETFs because they spread the risk across many companies. Individual stocks require more study."}
+          {
+            "q": "How much money do I need to start investing?",
+            "a": "With fractional shares, many brokers let you start with a very small amount. What matters most is investing regularly."
+          },
+          {
+            "q": "Is investing in the stock market safe?",
+            "a": "Every investment carries risk, and you can lose money. Diversifying, thinking long term and only investing money you won't need soon reduce that risk."
+          },
+          {
+            "q": "Should I start with stocks or ETFs?",
+            "a": "Many beginners start with broad ETFs because they spread the risk across many companies. Individual stocks require more study."
+          }
         ],
-        "products": ["learn-about-the-stock-market-english-version-digital-guide", "the-abcs-of-the-digital-stock-market-english-version"],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "the-abcs-of-the-digital-stock-market-english-version"
+        ],
         "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
       },
       "es": {
@@ -31,18 +58,45 @@
         "h1": "Cómo empezar a invertir con poco dinero",
         "intro": "No hacen falta miles de dólares para empezar. Hace falta un orden claro de pasos y la constancia de repetirlos cada mes.",
         "sections": [
-          {"h": "1. Primero, un pequeño colchón", "p": "Antes de invertir, guarda algo de dinero para emergencias en una cuenta de ahorro. Así no tendrás que vender tus inversiones en mal momento si surge un imprevisto."},
-          {"h": "2. Abre una cuenta en un bróker", "p": "La cuenta de bolsa es donde compras y vendes acciones y fondos. Muchos brókers de EE. UU. no piden depósito mínimo ni cobran comisión por comprar acciones o ETF. Compara costes, facilidad de uso y atención en español antes de elegir. Si no tienes número de Seguro Social, pregunta al bróker si acepta ITIN."},
-          {"h": "3. Empieza con fondos amplios y baratos", "p": "Un fondo indexado o un ETF te da un trocito de cientos de empresas a la vez. Es una de las formas más sencillas de repartir el riesgo y no apostarlo todo a una sola empresa."},
-          {"h": "4. Usa fracciones de acciones y aportes automáticos", "p": "Muchos brókers permiten comprar fracciones de una acción, así que con poco dinero ya puedes empezar. Programar un aporte fijo cada mes convierte la inversión en un hábito y suaviza las subidas y bajadas."},
-          {"h": "5. Evita los errores típicos", "p": "No inviertas dinero que vayas a necesitar pronto, no sigas «chivatazos» de redes sociales, no mires el precio cada hora y nunca inviertas en algo que no entiendas."}
+          {
+            "h": "1. Primero, un pequeño colchón",
+            "p": "Antes de invertir, guarda algo de dinero para emergencias en una cuenta de ahorro. Así no tendrás que vender tus inversiones en mal momento si surge un imprevisto."
+          },
+          {
+            "h": "2. Abre una cuenta en un bróker",
+            "p": "La cuenta de bolsa es donde compras y vendes acciones y fondos. Muchos brókers de EE. UU. no piden depósito mínimo ni cobran comisión por comprar acciones o ETF. Compara costes, facilidad de uso y atención en español antes de elegir. Si no tienes número de Seguro Social, pregunta al bróker si acepta ITIN."
+          },
+          {
+            "h": "3. Empieza con fondos amplios y baratos",
+            "p": "Un fondo indexado o un ETF te da un trocito de cientos de empresas a la vez. Es una de las formas más sencillas de repartir el riesgo y no apostarlo todo a una sola empresa."
+          },
+          {
+            "h": "4. Usa fracciones de acciones y aportes automáticos",
+            "p": "Muchos brókers permiten comprar fracciones de una acción, así que con poco dinero ya puedes empezar. Programar un aporte fijo cada mes convierte la inversión en un hábito y suaviza las subidas y bajadas."
+          },
+          {
+            "h": "5. Evita los errores típicos",
+            "p": "No inviertas dinero que vayas a necesitar pronto, no sigas «chivatazos» de redes sociales, no mires el precio cada hora y nunca inviertas en algo que no entiendas."
+          }
         ],
         "faq": [
-          {"q": "¿Cuánto dinero necesito para empezar a invertir?", "a": "Con las fracciones de acciones, muchos brókers permiten empezar con muy poco. Lo importante es invertir con regularidad."},
-          {"q": "¿Puedo invertir en EE. UU. sin Seguro Social?", "a": "Algunos brókers aceptan el número ITIN. Cada bróker tiene sus requisitos, así que confírmalo directamente con ellos."},
-          {"q": "¿Es seguro invertir en bolsa?", "a": "Toda inversión tiene riesgo y se puede perder dinero. Diversificar, pensar a largo plazo e invertir solo lo que no vas a necesitar reduce ese riesgo."}
+          {
+            "q": "¿Cuánto dinero necesito para empezar a invertir?",
+            "a": "Con las fracciones de acciones, muchos brókers permiten empezar con muy poco. Lo importante es invertir con regularidad."
+          },
+          {
+            "q": "¿Puedo invertir en EE. UU. sin Seguro Social?",
+            "a": "Algunos brókers aceptan el número ITIN. Cada bróker tiene sus requisitos, así que confírmalo directamente con ellos."
+          },
+          {
+            "q": "¿Es seguro invertir en bolsa?",
+            "a": "Toda inversión tiene riesgo y se puede perder dinero. Diversificar, pensar a largo plazo e invertir solo lo que no vas a necesitar reduce ese riesgo."
+          }
         ],
-        "products": ["get-to-know-the-stock-market-spanish-version", "el-abc-de-la-bolsa"],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "el-abc-de-la-bolsa"
+        ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
     },
@@ -55,17 +109,40 @@
         "h1": "What is a REIT and how to invest in real estate without buying a house",
         "intro": "A REIT lets you earn income from apartments, warehouses, offices or shopping centers without buying a property, taking a mortgage or dealing with tenants.",
         "sections": [
-          {"h": "What a REIT is", "p": "A REIT (Real Estate Investment Trust) is a company that owns or finances income-producing real estate. Many REITs trade on the stock exchange, so you can buy and sell their shares like any stock."},
-          {"h": "How REITs pay you", "p": "In the U.S., REITs must distribute at least 90% of their taxable income to shareholders, which is why many of them pay regular dividends."},
-          {"h": "Main types", "p": "Equity REITs own buildings (homes, offices, warehouses, data centers). Mortgage REITs finance real estate and earn interest. There are also real estate ETFs that hold many REITs at once."},
-          {"h": "Advantages and risks", "p": "Advantages: small starting amount, diversification and the ability to sell any market day. Risks: prices move with the market and with interest rates, and dividends are not guaranteed."}
+          {
+            "h": "What a REIT is",
+            "p": "A REIT (Real Estate Investment Trust) is a company that owns or finances income-producing real estate. Many REITs trade on the stock exchange, so you can buy and sell their shares like any stock."
+          },
+          {
+            "h": "How REITs pay you",
+            "p": "In the U.S., REITs must distribute at least 90% of their taxable income to shareholders, which is why many of them pay regular dividends."
+          },
+          {
+            "h": "Main types",
+            "p": "Equity REITs own buildings (homes, offices, warehouses, data centers). Mortgage REITs finance real estate and earn interest. There are also real estate ETFs that hold many REITs at once."
+          },
+          {
+            "h": "Advantages and risks",
+            "p": "Advantages: small starting amount, diversification and the ability to sell any market day. Risks: prices move with the market and with interest rates, and dividends are not guaranteed."
+          }
         ],
         "faq": [
-          {"q": "Are REIT dividends guaranteed?", "a": "No. They depend on the income of the properties and can be reduced."},
-          {"q": "Is a REIT better than buying a rental property?", "a": "It's different: a REIT needs far less money and no management, but you don't control the property. Many investors use both."},
-          {"q": "How do I buy a REIT?", "a": "Through any brokerage account, the same way you buy a stock or an ETF."}
+          {
+            "q": "Are REIT dividends guaranteed?",
+            "a": "No. They depend on the income of the properties and can be reduced."
+          },
+          {
+            "q": "Is a REIT better than buying a rental property?",
+            "a": "It's different: a REIT needs far less money and no management, but you don't control the property. Many investors use both."
+          },
+          {
+            "q": "How do I buy a REIT?",
+            "a": "Through any brokerage account, the same way you buy a stock or an ETF."
+          }
         ],
-        "products": ["real-estate-guide-to-the-stock-market-english-version-digital"],
+        "products": [
+          "real-estate-guide-to-the-stock-market-english-version-digital"
+        ],
         "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
       },
       "es": {
@@ -75,17 +152,41 @@
         "h1": "Qué es un REIT y cómo invertir en bienes raíces sin comprar una casa",
         "intro": "Un REIT te permite cobrar rentas de apartamentos, almacenes, oficinas o centros comerciales sin comprar un inmueble, sin hipoteca y sin inquilinos.",
         "sections": [
-          {"h": "Qué es un REIT", "p": "Un REIT (fideicomiso de inversión inmobiliaria) es una empresa que posee o financia inmuebles que generan ingresos. Muchos cotizan en bolsa, así que sus acciones se compran y se venden como cualquier otra."},
-          {"h": "Cómo te pagan", "p": "En EE. UU., los REIT deben repartir al menos el 90 % de sus ingresos imponibles entre sus accionistas; por eso muchos pagan dividendos con regularidad."},
-          {"h": "Tipos principales", "p": "Los REIT de capital poseen edificios (viviendas, oficinas, almacenes, centros de datos). Los REIT hipotecarios financian inmuebles y cobran intereses. También hay ETF inmobiliarios que reúnen muchos REIT a la vez."},
-          {"h": "Ventajas y riesgos", "p": "Ventajas: se empieza con poco dinero, se reparte el riesgo y se puede vender cualquier día de mercado. Riesgos: el precio sube y baja con la bolsa y con los tipos de interés, y los dividendos no están garantizados."}
+          {
+            "h": "Qué es un REIT",
+            "p": "Un REIT (fideicomiso de inversión inmobiliaria) es una empresa que posee o financia inmuebles que generan ingresos. Muchos cotizan en bolsa, así que sus acciones se compran y se venden como cualquier otra."
+          },
+          {
+            "h": "Cómo te pagan",
+            "p": "En EE. UU., los REIT deben repartir al menos el 90 % de sus ingresos imponibles entre sus accionistas; por eso muchos pagan dividendos con regularidad."
+          },
+          {
+            "h": "Tipos principales",
+            "p": "Los REIT de capital poseen edificios (viviendas, oficinas, almacenes, centros de datos). Los REIT hipotecarios financian inmuebles y cobran intereses. También hay ETF inmobiliarios que reúnen muchos REIT a la vez."
+          },
+          {
+            "h": "Ventajas y riesgos",
+            "p": "Ventajas: se empieza con poco dinero, se reparte el riesgo y se puede vender cualquier día de mercado. Riesgos: el precio sube y baja con la bolsa y con los tipos de interés, y los dividendos no están garantizados."
+          }
         ],
         "faq": [
-          {"q": "¿Los dividendos de un REIT están garantizados?", "a": "No. Dependen de las rentas de los inmuebles y pueden bajar."},
-          {"q": "¿Es mejor un REIT que comprar una casa para alquilar?", "a": "Es distinto: el REIT pide mucho menos dinero y nada de gestión, pero no controlas el inmueble. Muchos inversores combinan ambos."},
-          {"q": "¿Cómo compro un REIT?", "a": "Desde cualquier cuenta de bróker, igual que compras una acción o un ETF."}
+          {
+            "q": "¿Los dividendos de un REIT están garantizados?",
+            "a": "No. Dependen de las rentas de los inmuebles y pueden bajar."
+          },
+          {
+            "q": "¿Es mejor un REIT que comprar una casa para alquilar?",
+            "a": "Es distinto: el REIT pide mucho menos dinero y nada de gestión, pero no controlas el inmueble. Muchos inversores combinan ambos."
+          },
+          {
+            "q": "¿Cómo compro un REIT?",
+            "a": "Desde cualquier cuenta de bróker, igual que compras una acción o un ETF."
+          }
         ],
-        "products": ["guide-to-real-estate-on-the-stock-market", "real-estate-courses-on-the-stock-market-in-spanish"],
+        "products": [
+          "guide-to-real-estate-on-the-stock-market",
+          "real-estate-courses-on-the-stock-market-in-spanish"
+        ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
     },
@@ -98,17 +199,40 @@
         "h1": "How to protect your savings from inflation",
         "intro": "When prices rise, money sitting still loses buying power every year. The goal is not to get rich fast, but to keep what you've earned working for you.",
         "sections": [
-          {"h": "What inflation does to your money", "p": "If prices rise faster than the interest you earn, your savings buy less each year, even if the number in your account stays the same."},
-          {"h": "Inflation-protected bonds", "p": "The U.S. Treasury issues bonds whose value or interest adjusts with inflation, such as TIPS and I Bonds. They are designed to protect buying power, but each has its own rules and limits."},
-          {"h": "Stocks and real estate over the long term", "p": "Shares of solid companies and real estate (directly or through REITs) have historically helped investors keep up with inflation over long periods, although they can fall sharply in the short term."},
-          {"h": "Diversify and keep costs low", "p": "No single asset protects you in every situation. Combining several and keeping fees low is one of the most reliable ways to protect your money over time."}
+          {
+            "h": "What inflation does to your money",
+            "p": "If prices rise faster than the interest you earn, your savings buy less each year, even if the number in your account stays the same."
+          },
+          {
+            "h": "Inflation-protected bonds",
+            "p": "The U.S. Treasury issues bonds whose value or interest adjusts with inflation, such as TIPS and I Bonds. They are designed to protect buying power, but each has its own rules and limits."
+          },
+          {
+            "h": "Stocks and real estate over the long term",
+            "p": "Shares of solid companies and real estate (directly or through REITs) have historically helped investors keep up with inflation over long periods, although they can fall sharply in the short term."
+          },
+          {
+            "h": "Diversify and keep costs low",
+            "p": "No single asset protects you in every situation. Combining several and keeping fees low is one of the most reliable ways to protect your money over time."
+          }
         ],
         "faq": [
-          {"q": "Is keeping cash in the bank a bad idea?", "a": "Cash is useful for emergencies, but over long periods inflation reduces its buying power."},
-          {"q": "Does gold protect against inflation?", "a": "Some investors use it, but its price can swing a lot and it pays no income. It works best as a small part of a diversified portfolio."},
-          {"q": "What is the safest option?", "a": "It depends on your goals and timeline. Inflation-protected Treasury bonds are designed to keep buying power, with lower risk than stocks."}
+          {
+            "q": "Is keeping cash in the bank a bad idea?",
+            "a": "Cash is useful for emergencies, but over long periods inflation reduces its buying power."
+          },
+          {
+            "q": "Does gold protect against inflation?",
+            "a": "Some investors use it, but its price can swing a lot and it pays no income. It works best as a small part of a diversified portfolio."
+          },
+          {
+            "q": "What is the safest option?",
+            "a": "It depends on your goals and timeline. Inflation-protected Treasury bonds are designed to keep buying power, with lower risk than stocks."
+          }
         ],
-        "products": ["protect-yourself-from-inflation-english-version-digital-guide"],
+        "products": [
+          "protect-yourself-from-inflation-english-version-digital-guide"
+        ],
         "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
       },
       "es": {
@@ -118,17 +242,40 @@
         "h1": "Cómo proteger tus ahorros de la inflación",
         "intro": "Cuando los precios suben, el dinero quieto pierde poder de compra cada año. La meta no es hacerse rico rápido, sino que lo que has ganado siga trabajando para ti.",
         "sections": [
-          {"h": "Qué le hace la inflación a tu dinero", "p": "Si los precios suben más que los intereses que recibes, tus ahorros compran menos cada año, aunque la cifra de tu cuenta siga igual."},
-          {"h": "Bonos protegidos contra la inflación", "p": "El Tesoro de EE. UU. emite bonos cuyo valor o interés se ajusta con la inflación, como los TIPS y los I Bonds. Están pensados para proteger el poder de compra, y cada uno tiene sus propias reglas y límites."},
-          {"h": "Acciones e inmuebles a largo plazo", "p": "Las acciones de empresas sólidas y los inmuebles (directamente o con REIT) han ayudado históricamente a seguir el ritmo de la inflación en plazos largos, aunque pueden caer mucho a corto plazo."},
-          {"h": "Diversifica y paga pocas comisiones", "p": "Ningún activo te protege en todas las situaciones. Combinar varios y pagar pocas comisiones es una de las formas más fiables de cuidar tu dinero con el tiempo."}
+          {
+            "h": "Qué le hace la inflación a tu dinero",
+            "p": "Si los precios suben más que los intereses que recibes, tus ahorros compran menos cada año, aunque la cifra de tu cuenta siga igual."
+          },
+          {
+            "h": "Bonos protegidos contra la inflación",
+            "p": "El Tesoro de EE. UU. emite bonos cuyo valor o interés se ajusta con la inflación, como los TIPS y los I Bonds. Están pensados para proteger el poder de compra, y cada uno tiene sus propias reglas y límites."
+          },
+          {
+            "h": "Acciones e inmuebles a largo plazo",
+            "p": "Las acciones de empresas sólidas y los inmuebles (directamente o con REIT) han ayudado históricamente a seguir el ritmo de la inflación en plazos largos, aunque pueden caer mucho a corto plazo."
+          },
+          {
+            "h": "Diversifica y paga pocas comisiones",
+            "p": "Ningún activo te protege en todas las situaciones. Combinar varios y pagar pocas comisiones es una de las formas más fiables de cuidar tu dinero con el tiempo."
+          }
         ],
         "faq": [
-          {"q": "¿Es mala idea tener el dinero en el banco?", "a": "El efectivo es útil para emergencias, pero en plazos largos la inflación le resta poder de compra."},
-          {"q": "¿El oro protege de la inflación?", "a": "Algunos inversores lo usan, pero su precio puede variar mucho y no paga rentas. Funciona mejor como una parte pequeña de una cartera diversificada."},
-          {"q": "¿Cuál es la opción más segura?", "a": "Depende de tus metas y plazos. Los bonos del Tesoro protegidos contra la inflación están pensados para conservar el poder de compra, con menos riesgo que las acciones."}
+          {
+            "q": "¿Es mala idea tener el dinero en el banco?",
+            "a": "El efectivo es útil para emergencias, pero en plazos largos la inflación le resta poder de compra."
+          },
+          {
+            "q": "¿El oro protege de la inflación?",
+            "a": "Algunos inversores lo usan, pero su precio puede variar mucho y no paga rentas. Funciona mejor como una parte pequeña de una cartera diversificada."
+          },
+          {
+            "q": "¿Cuál es la opción más segura?",
+            "a": "Depende de tus metas y plazos. Los bonos del Tesoro protegidos contra la inflación están pensados para conservar el poder de compra, con menos riesgo que las acciones."
+          }
         ],
-        "products": ["protect-yourself-against-inflation-spanish-version"],
+        "products": [
+          "protect-yourself-against-inflation-spanish-version"
+        ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
     },
@@ -141,17 +288,40 @@
         "h1": "Trading for beginners: orders, styles and risk",
         "intro": "Trading is not guessing. It's a plan with clear rules: where you enter, where you exit and how much you're willing to lose on each trade.",
         "sections": [
-          {"h": "The basic order types", "p": "A market order buys or sells right away at the current price. A limit order only executes at your price or better. A stop order triggers when the price reaches a level, and is often used to limit losses."},
-          {"h": "Trading styles", "p": "Scalping and day trading open and close positions within the same day. Swing trading holds for days or weeks. Position trading holds for months. Choose the style that fits your time and temperament."},
-          {"h": "Risk management first", "p": "Many traders risk only a small percentage of their account on each trade and always define their exit before entering. Protecting your capital comes before seeking profit."},
-          {"h": "Psychology and discipline", "p": "Fear and greed are a trader's biggest enemies. Writing your plan down, keeping a trading journal and respecting your stops builds the discipline that keeps you in the game."}
+          {
+            "h": "The basic order types",
+            "p": "A market order buys or sells right away at the current price. A limit order only executes at your price or better. A stop order triggers when the price reaches a level, and is often used to limit losses."
+          },
+          {
+            "h": "Trading styles",
+            "p": "Scalping and day trading open and close positions within the same day. Swing trading holds for days or weeks. Position trading holds for months. Choose the style that fits your time and temperament."
+          },
+          {
+            "h": "Risk management first",
+            "p": "Many traders risk only a small percentage of their account on each trade and always define their exit before entering. Protecting your capital comes before seeking profit."
+          },
+          {
+            "h": "Psychology and discipline",
+            "p": "Fear and greed are a trader's biggest enemies. Writing your plan down, keeping a trading journal and respecting your stops builds the discipline that keeps you in the game."
+          }
         ],
         "faq": [
-          {"q": "Is trading the same as investing?", "a": "No. Investing usually means holding assets for years; trading looks for shorter-term price moves and requires more time and risk control."},
-          {"q": "Can beginners make money trading?", "a": "It's possible but difficult, and many beginners lose money. Learning the rules and practicing with small amounts is essential."},
-          {"q": "What is a stop-loss?", "a": "An order that closes your position automatically at a set price to limit your loss."}
+          {
+            "q": "Is trading the same as investing?",
+            "a": "No. Investing usually means holding assets for years; trading looks for shorter-term price moves and requires more time and risk control."
+          },
+          {
+            "q": "Can beginners make money trading?",
+            "a": "It's possible but difficult, and many beginners lose money. Learning the rules and practicing with small amounts is essential."
+          },
+          {
+            "q": "What is a stop-loss?",
+            "a": "An order that closes your position automatically at a set price to limit your loss."
+          }
         ],
-        "products": ["complete-trading-guide-english-version-digital"],
+        "products": [
+          "complete-trading-guide-english-version-digital"
+        ],
         "free": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version"
       },
       "es": {
@@ -161,17 +331,41 @@
         "h1": "Trading para principiantes: órdenes, estilos y riesgo",
         "intro": "El trading no es adivinar. Es un plan con reglas claras: dónde entras, dónde sales y cuánto estás dispuesto a perder en cada operación.",
         "sections": [
-          {"h": "Los tipos de órdenes básicos", "p": "La orden de mercado compra o vende al momento, al precio actual. La orden límite solo se ejecuta a tu precio o mejor. La orden stop se activa cuando el precio llega a un nivel y se usa a menudo para limitar pérdidas."},
-          {"h": "Estilos de trading", "p": "El scalping y el day trading abren y cierran posiciones en el mismo día. El swing trading mantiene días o semanas. El position trading, meses. Elige el estilo que encaje con tu tiempo y tu carácter."},
-          {"h": "Primero, el riesgo", "p": "Muchos traders arriesgan solo un pequeño porcentaje de su cuenta en cada operación y definen siempre la salida antes de entrar. Proteger el capital va antes que buscar ganancias."},
-          {"h": "Psicología y disciplina", "p": "El miedo y la avaricia son los grandes enemigos del trader. Escribir tu plan, llevar un diario de operaciones y respetar tus stops crea la disciplina que te mantiene en el juego."}
+          {
+            "h": "Los tipos de órdenes básicos",
+            "p": "La orden de mercado compra o vende al momento, al precio actual. La orden límite solo se ejecuta a tu precio o mejor. La orden stop se activa cuando el precio llega a un nivel y se usa a menudo para limitar pérdidas."
+          },
+          {
+            "h": "Estilos de trading",
+            "p": "El scalping y el day trading abren y cierran posiciones en el mismo día. El swing trading mantiene días o semanas. El position trading, meses. Elige el estilo que encaje con tu tiempo y tu carácter."
+          },
+          {
+            "h": "Primero, el riesgo",
+            "p": "Muchos traders arriesgan solo un pequeño porcentaje de su cuenta en cada operación y definen siempre la salida antes de entrar. Proteger el capital va antes que buscar ganancias."
+          },
+          {
+            "h": "Psicología y disciplina",
+            "p": "El miedo y la avaricia son los grandes enemigos del trader. Escribir tu plan, llevar un diario de operaciones y respetar tus stops crea la disciplina que te mantiene en el juego."
+          }
         ],
         "faq": [
-          {"q": "¿Trading e inversión son lo mismo?", "a": "No. Invertir suele ser mantener activos durante años; el trading busca movimientos de precio a más corto plazo y exige más tiempo y control del riesgo."},
-          {"q": "¿Un principiante puede ganar dinero con trading?", "a": "Es posible pero difícil, y muchos principiantes pierden dinero. Aprender las reglas y practicar con poco dinero es fundamental."},
-          {"q": "¿Qué es un stop-loss?", "a": "Una orden que cierra tu posición sola a un precio fijado para limitar la pérdida."}
+          {
+            "q": "¿Trading e inversión son lo mismo?",
+            "a": "No. Invertir suele ser mantener activos durante años; el trading busca movimientos de precio a más corto plazo y exige más tiempo y control del riesgo."
+          },
+          {
+            "q": "¿Un principiante puede ganar dinero con trading?",
+            "a": "Es posible pero difícil, y muchos principiantes pierden dinero. Aprender las reglas y practicar con poco dinero es fundamental."
+          },
+          {
+            "q": "¿Qué es un stop-loss?",
+            "a": "Una orden que cierra tu posición sola a un precio fijado para limitar la pérdida."
+          }
         ],
-        "products": ["complete-trading-guide-spanish-version", "trading-course-in-spanish"],
+        "products": [
+          "complete-trading-guide-spanish-version",
+          "trading-course-in-spanish"
+        ],
         "free": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version"
       }
     },
@@ -184,17 +378,41 @@
         "h1": "The stock market for beginners: how it works",
         "intro": "The stock market is simply a place where buyers and sellers trade pieces of companies. Once you understand who takes part and why prices move, investing becomes much less scary.",
         "sections": [
-          {"h": "Stocks, bonds, funds and ETFs", "p": "A stock is a small piece of ownership in a company. A bond is a loan you make to a company or government in exchange for interest. Funds and ETFs bundle many stocks or bonds together."},
-          {"h": "Why prices move", "p": "Prices change with supply and demand: company results, interest rates, the economy and investor emotions all play a role."},
-          {"h": "How you can earn money", "p": "You can earn when the price of what you own rises, and through dividends that some companies pay to shareholders. You can also lose money if prices fall."},
-          {"h": "Your first steps", "p": "Learn the basics, define your goal and timeline, open a brokerage account, start small and diversified, and keep learning."}
+          {
+            "h": "Stocks, bonds, funds and ETFs",
+            "p": "A stock is a small piece of ownership in a company. A bond is a loan you make to a company or government in exchange for interest. Funds and ETFs bundle many stocks or bonds together."
+          },
+          {
+            "h": "Why prices move",
+            "p": "Prices change with supply and demand: company results, interest rates, the economy and investor emotions all play a role."
+          },
+          {
+            "h": "How you can earn money",
+            "p": "You can earn when the price of what you own rises, and through dividends that some companies pay to shareholders. You can also lose money if prices fall."
+          },
+          {
+            "h": "Your first steps",
+            "p": "Learn the basics, define your goal and timeline, open a brokerage account, start small and diversified, and keep learning."
+          }
         ],
         "faq": [
-          {"q": "What is the difference between a stock and an ETF?", "a": "A stock is one company; an ETF holds many companies or bonds in a single product."},
-          {"q": "When is the U.S. stock market open?", "a": "The main U.S. exchanges generally trade on weekdays during regular hours in New York time, except market holidays."},
-          {"q": "Do I need a lot of money?", "a": "No. Many brokers allow fractional shares, so you can start with a small amount."}
+          {
+            "q": "What is the difference between a stock and an ETF?",
+            "a": "A stock is one company; an ETF holds many companies or bonds in a single product."
+          },
+          {
+            "q": "When is the U.S. stock market open?",
+            "a": "The main U.S. exchanges generally trade on weekdays during regular hours in New York time, except market holidays."
+          },
+          {
+            "q": "Do I need a lot of money?",
+            "a": "No. Many brokers allow fractional shares, so you can start with a small amount."
+          }
         ],
-        "products": ["the-abcs-of-the-digital-stock-market-english-version", "learn-about-the-stock-market-english-version-digital-guide"],
+        "products": [
+          "the-abcs-of-the-digital-stock-market-english-version",
+          "learn-about-the-stock-market-english-version-digital-guide"
+        ],
         "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
       },
       "es": {
@@ -204,17 +422,616 @@
         "h1": "Cómo invertir en la bolsa de Estados Unidos desde cero",
         "intro": "La bolsa es simplemente el lugar donde compradores y vendedores intercambian trocitos de empresas. Cuando entiendes quién participa y por qué se mueven los precios, invertir da mucho menos miedo.",
         "sections": [
-          {"h": "Acciones, bonos, fondos y ETF", "p": "Una acción es una pequeña parte de una empresa. Un bono es un préstamo que haces a una empresa o a un gobierno a cambio de intereses. Los fondos y los ETF reúnen muchas acciones o bonos en un solo producto."},
-          {"h": "Por qué se mueven los precios", "p": "Los precios cambian según la oferta y la demanda: los resultados de las empresas, los tipos de interés, la economía y las emociones de los inversores influyen."},
-          {"h": "Cómo se gana dinero", "p": "Puedes ganar cuando sube el precio de lo que tienes y con los dividendos que algunas empresas reparten. También puedes perder si los precios bajan."},
-          {"h": "Tus primeros pasos", "p": "Aprende lo básico, define tu meta y tu plazo, abre una cuenta en un bróker (pregunta si atiende en español), empieza con poco y diversificado, y sigue aprendiendo."}
+          {
+            "h": "Acciones, bonos, fondos y ETF",
+            "p": "Una acción es una pequeña parte de una empresa. Un bono es un préstamo que haces a una empresa o a un gobierno a cambio de intereses. Los fondos y los ETF reúnen muchas acciones o bonos en un solo producto."
+          },
+          {
+            "h": "Por qué se mueven los precios",
+            "p": "Los precios cambian según la oferta y la demanda: los resultados de las empresas, los tipos de interés, la economía y las emociones de los inversores influyen."
+          },
+          {
+            "h": "Cómo se gana dinero",
+            "p": "Puedes ganar cuando sube el precio de lo que tienes y con los dividendos que algunas empresas reparten. También puedes perder si los precios bajan."
+          },
+          {
+            "h": "Tus primeros pasos",
+            "p": "Aprende lo básico, define tu meta y tu plazo, abre una cuenta en un bróker (pregunta si atiende en español), empieza con poco y diversificado, y sigue aprendiendo."
+          }
         ],
         "faq": [
-          {"q": "¿Qué diferencia hay entre una acción y un ETF?", "a": "Una acción es una sola empresa; un ETF reúne muchas empresas o bonos en un solo producto."},
-          {"q": "¿Puedo invertir en la bolsa de EE. UU. si hablo solo español?", "a": "Sí. Hay brókers con atención en español y formación como la nuestra, pensada para hispanohablantes."},
-          {"q": "¿Necesito mucho dinero?", "a": "No. Muchos brókers permiten comprar fracciones de acciones, así que se puede empezar con poco."}
+          {
+            "q": "¿Qué diferencia hay entre una acción y un ETF?",
+            "a": "Una acción es una sola empresa; un ETF reúne muchas empresas o bonos en un solo producto."
+          },
+          {
+            "q": "¿Puedo invertir en la bolsa de EE. UU. si hablo solo español?",
+            "a": "Sí. Hay brókers con atención en español y formación como la nuestra, pensada para hispanohablantes."
+          },
+          {
+            "q": "¿Necesito mucho dinero?",
+            "a": "No. Muchos brókers permiten comprar fracciones de acciones, así que se puede empezar con poco."
+          }
         ],
-        "products": ["el-abc-de-la-bolsa", "learn-about-the-stock-market-course-in-spanish"],
+        "products": [
+          "el-abc-de-la-bolsa",
+          "learn-about-the-stock-market-course-in-spanish"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "retirement-accounts",
+      "en": {
+        "slug": "roth-ira-vs-401k-retirement-accounts-explained",
+        "title": "Roth IRA, Traditional IRA and 401(k): U.S. Retirement Accounts Explained",
+        "desc": "A plain-English guide to U.S. retirement accounts: how a Roth IRA, a Traditional IRA and a 401(k) differ, who can use each one, and where to check the current contribution limits.",
+        "h1": "Roth IRA, Traditional IRA and 401(k), explained simply",
+        "intro": "A retirement account is not an investment by itself: it is a container with tax rules. Inside it you still choose what to buy. Understanding the container first saves you money later.",
+        "sections": [
+          {
+            "h": "What a retirement account actually is",
+            "p": "A 401(k), a Traditional IRA and a Roth IRA are accounts with special tax treatment. The investments you hold inside them, such as funds or stocks, work the same way as in a normal brokerage account. What changes is when and how the money is taxed."
+          },
+          {
+            "h": "Roth versus Traditional: when you pay the tax",
+            "p": "In a Traditional IRA or a traditional 401(k), contributions can reduce your taxable income now and you pay tax when you withdraw in retirement. In a Roth account you contribute money that has already been taxed, and qualified withdrawals in retirement are tax free. The choice depends largely on whether you expect your tax rate to be higher now or later."
+          },
+          {
+            "h": "The 401(k) and the employer match",
+            "p": "A 401(k) is offered through an employer and the contributions come out of your paycheck. Many employers match part of what you put in. That match is money added to your account, so the usual first step people take is to contribute at least enough to receive the full match available in their plan."
+          },
+          {
+            "h": "Limits, deadlines and eligibility change every year",
+            "p": "Contribution limits, income limits for the Roth IRA and catch-up rules are set by the IRS and are updated regularly. Do not rely on a number you read in an article: check the current figures on irs.gov or ask your plan administrator before you contribute."
+          },
+          {
+            "h": "What to hold inside the account",
+            "p": "Once the account is open, the money is not invested until you choose something. Many long-term savers use broad, low-cost index funds so that one company or one sector does not decide their retirement. Withdrawing before retirement age usually means taxes and a penalty, so this money should be money you can leave alone."
+          },
+          {
+            "h": "If you are not a U.S. citizen",
+            "p": "Eligibility depends on having earned income reported in the U.S. and on your tax status, not on your passport. Each provider has its own identification requirements, so confirm directly with the broker or plan administrator what they accept."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a Roth IRA better than a Traditional IRA?",
+            "a": "Neither is better for everyone. A Roth is often preferred by people who expect to pay a higher tax rate later; a Traditional account gives the deduction now. Your own tax situation decides, so it is worth asking a tax professional."
+          },
+          {
+            "q": "Can I have a 401(k) and an IRA at the same time?",
+            "a": "Many people contribute to both, but the IRS sets limits and, in some cases, income rules that affect the deduction. Check the current rules on irs.gov before you contribute."
+          },
+          {
+            "q": "What should I invest in inside a Roth IRA?",
+            "a": "The account does not choose for you. Broad diversified funds are a common starting point for long-term money. This is educational information, not a personal recommendation."
+          },
+          {
+            "q": "What happens if I take the money out early?",
+            "a": "Early withdrawals usually trigger income tax and an additional penalty, with some exceptions set by the IRS. Treat retirement money as money you will not touch."
+          }
+        ],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "the-abcs-of-the-digital-stock-market-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "roth-ira-y-cuentas-de-jubilacion-en-estados-unidos",
+        "title": "Roth IRA, IRA tradicional y 401(k): las cuentas de jubilación de EE. UU. explicadas",
+        "desc": "Guía en español sobre las cuentas de jubilación de Estados Unidos: en qué se diferencian la Roth IRA, la IRA tradicional y el 401(k), quién puede usarlas y dónde ver los límites vigentes.",
+        "h1": "Roth IRA, IRA tradicional y 401(k), explicadas en sencillo",
+        "intro": "Una cuenta de jubilación no es una inversión: es un envase con ventajas fiscales. Dentro sigues eligiendo tú qué comprar. Entender el envase primero te ahorra dinero después.",
+        "sections": [
+          {
+            "h": "Qué es de verdad una cuenta de jubilación",
+            "p": "El 401(k), la IRA tradicional y la Roth IRA son cuentas con un trato fiscal especial. Lo que guardas dentro (fondos, acciones) funciona igual que en una cuenta de bolsa normal. Lo que cambia es cuándo y cómo se pagan los impuestos."
+          },
+          {
+            "h": "Roth o tradicional: cuándo pagas los impuestos",
+            "p": "En la IRA tradicional o el 401(k) tradicional, lo que aportas puede reducir tus impuestos de este año y pagas al retirar el dinero en la jubilación. En la Roth aportas dinero por el que ya pagaste impuestos y, cumpliendo los requisitos, los retiros en la jubilación no tributan. La elección depende en gran parte de si crees que pagarás más impuestos ahora o más adelante."
+          },
+          {
+            "h": "El 401(k) y la aportación de la empresa",
+            "p": "El 401(k) lo ofrece la empresa y se aporta desde la nómina. Muchas empresas igualan una parte de lo que tú pones. Esa parte es dinero que entra en tu cuenta, así que lo habitual es aportar al menos lo necesario para recibir toda la aportación que ofrezca tu plan."
+          },
+          {
+            "h": "Los límites y los requisitos cambian cada año",
+            "p": "Los límites de aportación, los límites de ingresos de la Roth IRA y las reglas para mayores de cierta edad los fija el IRS y se actualizan. No te fíes de una cifra leída en un artículo: consulta los datos vigentes en irs.gov o pregunta a quien administra tu plan antes de aportar."
+          },
+          {
+            "h": "Qué se guarda dentro de la cuenta",
+            "p": "Una vez abierta, el dinero no está invertido hasta que eliges algo. Muchos ahorradores a largo plazo usan fondos indexados amplios y baratos para que ni una empresa ni un sector decidan su jubilación. Sacar el dinero antes de la edad de jubilación suele costar impuestos y una penalización, así que debe ser dinero que puedas dejar quieto."
+          },
+          {
+            "h": "Si no eres ciudadano estadounidense",
+            "p": "Lo que importa es tener ingresos del trabajo declarados en EE. UU. y tu situación fiscal, no el pasaporte. Cada entidad pide una identificación distinta, así que confirma con el bróker o con quien administra el plan qué documentos aceptan."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Es mejor la Roth IRA o la IRA tradicional?",
+            "a": "Ninguna es mejor para todo el mundo. La Roth suele interesar a quien espera pagar más impuestos en el futuro; la tradicional da la ventaja fiscal hoy. Lo decide tu situación, así que conviene preguntar a un profesional de impuestos."
+          },
+          {
+            "q": "¿Puedo tener 401(k) y IRA a la vez?",
+            "a": "Mucha gente aporta a los dos, pero el IRS fija límites y, en algunos casos, reglas de ingresos que afectan a la deducción. Consulta las reglas vigentes en irs.gov antes de aportar."
+          },
+          {
+            "q": "¿En qué invierto dentro de una Roth IRA?",
+            "a": "La cuenta no elige por ti. Los fondos diversificados amplios son un punto de partida habitual para el dinero a largo plazo. Esto es información educativa, no una recomendación personal."
+          },
+          {
+            "q": "¿Qué pasa si saco el dinero antes?",
+            "a": "Los retiros anticipados suelen suponer impuestos y una penalización adicional, con algunas excepciones que fija el IRS. Trata ese dinero como dinero que no vas a tocar."
+          }
+        ],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "el-abc-de-la-bolsa"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "dividends",
+      "en": {
+        "slug": "dividend-investing-for-beginners-how-dividends-work",
+        "title": "Dividend Investing for Beginners: How Dividends Really Work",
+        "desc": "What a dividend is, how dividend yield and payout ratio are calculated, why a very high yield can be a warning sign, and how dividends are taxed in a regular U.S. brokerage account.",
+        "h1": "Dividend investing for beginners",
+        "intro": "A dividend is a part of a company's profit paid out to its owners. It feels like a salary from your investments, but it is not free money and it is not guaranteed.",
+        "sections": [
+          {
+            "h": "What a dividend is",
+            "p": "When a company makes a profit it can reinvest it in the business, buy back its own shares or pay part of it to shareholders as a dividend. Mature, stable companies tend to pay dividends; fast-growing companies often pay none because they reinvest everything."
+          },
+          {
+            "h": "Yield: the number everyone quotes",
+            "p": "The dividend yield is the annual dividend per share divided by the share price. If a company pays two dollars a year and the share costs fifty, the yield is four percent. Because the price is in the denominator, the yield rises automatically when the price falls, which is why a falling company can look generous."
+          },
+          {
+            "h": "Payout ratio: can the company keep paying it?",
+            "p": "The payout ratio compares the dividend with the company's earnings or its free cash flow. A dividend that takes almost all of the profit leaves no room for a bad year and is more likely to be cut. A sustainable dividend usually comes from a business that still has cash left after paying it."
+          },
+          {
+            "h": "Why a very high yield is often a warning",
+            "p": "An unusually high yield compared with the rest of its industry rarely means a bargain. More often the market is expecting the dividend to be reduced. Before buying for the income, look at why the price dropped and whether the cash flow still covers the payment."
+          },
+          {
+            "h": "Reinvesting versus spending the income",
+            "p": "Many long-term investors reinvest the dividends automatically, so each payment buys more shares and those shares pay dividends too. Others use the income to live on. Both are valid; what matters is deciding on purpose rather than by accident."
+          },
+          {
+            "h": "Taxes and the key dates",
+            "p": "In a regular U.S. brokerage account, dividends are generally taxable in the year you receive them, and the rate depends on whether they are qualified or ordinary dividends. To receive a payment you must own the share before the ex-dividend date. Check the current tax treatment on irs.gov or with a tax professional, because it depends on your own situation."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Are dividends guaranteed?",
+            "a": "No. A company's board can reduce or cancel the dividend at any time, and many did so during past downturns."
+          },
+          {
+            "q": "Is a high dividend yield good?",
+            "a": "Not by itself. A yield far above the industry average often reflects a falling share price or a payment the company can no longer afford."
+          },
+          {
+            "q": "Do I pay tax on dividends if I reinvest them?",
+            "a": "In a regular taxable brokerage account, reinvested dividends are generally still taxable in the year they are paid. Inside a retirement account the treatment is different. Confirm your case with a tax professional."
+          },
+          {
+            "q": "How often are dividends paid?",
+            "a": "Most U.S. companies that pay dividends do so every three months, but monthly, semi-annual and annual payments all exist."
+          }
+        ],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "invertir-en-dividendos-para-principiantes",
+        "title": "Invertir en dividendos para principiantes: cómo funcionan de verdad",
+        "desc": "Qué es un dividendo, cómo se calculan la rentabilidad por dividendo y el reparto sobre beneficios, por qué una rentabilidad muy alta puede ser una señal de alarma y cómo tributan en EE. UU.",
+        "h1": "Invertir en dividendos para principiantes",
+        "intro": "Un dividendo es una parte del beneficio de la empresa que se reparte entre sus dueños. Parece un sueldo que pagan tus inversiones, pero no es dinero gratis ni está garantizado.",
+        "sections": [
+          {
+            "h": "Qué es un dividendo",
+            "p": "Cuando una empresa gana dinero puede reinvertirlo en el negocio, recomprar sus propias acciones o repartir una parte entre los accionistas como dividendo. Las empresas maduras y estables suelen pagar dividendo; las que crecen rápido muchas veces no pagan nada porque lo reinvierten todo."
+          },
+          {
+            "h": "La rentabilidad por dividendo, el número que todos citan",
+            "p": "Se calcula dividiendo el dividendo anual por acción entre el precio de la acción. Si paga dos dólares al año y la acción cuesta cincuenta, la rentabilidad es del cuatro por ciento. Como el precio está abajo en la división, la rentabilidad sube sola cuando el precio baja: por eso una empresa en caída puede parecer generosa."
+          },
+          {
+            "h": "¿Puede la empresa seguir pagándolo?",
+            "p": "El reparto sobre beneficios compara el dividendo con lo que gana la empresa o con el dinero que le sobra de verdad. Un dividendo que se come casi todo el beneficio no deja margen para un año malo y es más fácil que se recorte. Un dividendo sostenible sale de un negocio al que todavía le queda caja después de pagarlo."
+          },
+          {
+            "h": "Por qué una rentabilidad muy alta suele ser un aviso",
+            "p": "Una rentabilidad muy por encima de la de su sector pocas veces es un chollo. Lo más normal es que el mercado espere un recorte del dividendo. Antes de comprar por la renta, mira por qué cayó el precio y si el dinero que entra sigue cubriendo el pago."
+          },
+          {
+            "h": "Reinvertir o cobrar",
+            "p": "Muchos inversores a largo plazo reinvierten los dividendos: cada pago compra más acciones y esas acciones también pagan dividendo. Otros usan ese dinero para vivir. Las dos opciones valen; lo importante es decidirlo a propósito y no por descuido."
+          },
+          {
+            "h": "Impuestos y fechas clave",
+            "p": "En una cuenta de bolsa normal de EE. UU., los dividendos suelen tributar en el año en que los cobras, y el tipo depende de si son dividendos cualificados u ordinarios. Para cobrar un pago hay que tener la acción antes de la fecha ex-dividendo. Consulta el trato fiscal vigente en irs.gov o con un profesional, porque depende de tu caso."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Están garantizados los dividendos?",
+            "a": "No. El consejo de la empresa puede recortarlo o suprimirlo en cualquier momento, y muchas lo han hecho en las crisis anteriores."
+          },
+          {
+            "q": "¿Es buena una rentabilidad por dividendo alta?",
+            "a": "No por sí sola. Una rentabilidad muy por encima de la media de su sector suele reflejar una caída del precio o un pago que la empresa ya no puede permitirse."
+          },
+          {
+            "q": "¿Pago impuestos si reinvierto los dividendos?",
+            "a": "En una cuenta de bolsa normal, los dividendos reinvertidos suelen tributar igual en el año en que se pagan. Dentro de una cuenta de jubilación el trato es distinto. Confirma tu caso con un profesional de impuestos."
+          },
+          {
+            "q": "¿Cada cuánto se pagan?",
+            "a": "La mayoría de las empresas estadounidenses que pagan dividendo lo hacen cada tres meses, aunque existen pagos mensuales, semestrales y anuales."
+          }
+        ],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "etf-vs-index-funds",
+      "en": {
+        "slug": "etf-vs-index-funds-what-is-the-difference",
+        "title": "ETF vs Index Fund: What Is the Difference and Which One Fits You",
+        "desc": "ETFs and index mutual funds can track the same index. The real differences are how you buy them, minimum amounts, trading during the day and the tax treatment of a taxable account.",
+        "h1": "ETF or index fund: the real differences",
+        "intro": "Both can follow the same index and own the same companies. The difference is not in what they hold but in how you buy and sell them.",
+        "sections": [
+          {
+            "h": "Same idea, different wrapper",
+            "p": "An index fund tries to copy an index instead of beating it. That index fund can be packaged as a mutual fund or as an ETF. Two products tracking the same index will hold almost the same companies, so the choice is usually about mechanics and cost, not strategy."
+          },
+          {
+            "h": "How you buy each one",
+            "p": "An ETF trades on an exchange like a share: you see a price that moves all day and you buy whole shares, or fractions if your broker allows it. A mutual fund is bought from the fund company and all orders that day are filled at one price calculated after the market closes."
+          },
+          {
+            "h": "Minimums and automatic investing",
+            "p": "Many index mutual funds let you set up an automatic monthly contribution in dollars, which is convenient for a fixed saving habit, but some require a minimum initial investment. With an ETF, any broker where you can buy one share, or a fraction, is enough to start."
+          },
+          {
+            "h": "Cost: expense ratio, spread and commissions",
+            "p": "The expense ratio is charged by the fund itself in both cases, and in broad index products it is usually very low. With an ETF you may also pay the difference between the buying and selling price, called the spread, and in some brokers a commission. Compare the total, not just one line."
+          },
+          {
+            "h": "Taxes in a taxable account",
+            "p": "In a regular U.S. taxable account, the way each structure handles internal sales can produce different distributions to investors, and ETFs often pass through fewer of them. Inside a retirement account this matters much less. Tax results depend on your situation, so check with a tax professional."
+          },
+          {
+            "h": "Which one fits you",
+            "p": "If you want to invest a fixed amount every month without thinking about prices, a mutual fund with automatic contributions is simple. If you want to start with a very small amount, buy at a known price or hold it in any broker, an ETF is usually easier. Neither choice turns a bad plan into a good one."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is an ETF riskier than an index fund?",
+            "a": "Not because of its structure. If both track the same index, the market risk is the same. What differs is how and when your order is executed."
+          },
+          {
+            "q": "Can I lose money in an index fund?",
+            "a": "Yes. It follows its index down as well as up. Diversification reduces the risk of one company, not the risk of the market."
+          },
+          {
+            "q": "Which is cheaper?",
+            "a": "It depends on the specific product. Compare the expense ratio, any commission and, for ETFs, the spread. Broad index products from large providers are often similar."
+          },
+          {
+            "q": "Can I hold both?",
+            "a": "Yes, but holding several products that track the same index adds paperwork without adding diversification."
+          }
+        ],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "the-abcs-of-the-digital-stock-market-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "etf-o-fondo-indexado-diferencias",
+        "title": "ETF o fondo indexado: cuál es la diferencia y cuál te conviene",
+        "desc": "Un ETF y un fondo indexado pueden seguir el mismo índice. Las diferencias reales son cómo se compran, los mínimos, la compraventa durante el día y los impuestos en una cuenta normal.",
+        "h1": "ETF o fondo indexado: las diferencias reales",
+        "intro": "Los dos pueden seguir el mismo índice y tener las mismas empresas. La diferencia no está en lo que llevan dentro, sino en cómo se compran y se venden.",
+        "sections": [
+          {
+            "h": "La misma idea en dos envases",
+            "p": "Un fondo indexado intenta copiar un índice en vez de superarlo. Ese fondo indexado puede venir empaquetado como fondo de inversión o como ETF. Dos productos que siguen el mismo índice tendrán casi las mismas empresas, así que la elección suele ser de mecánica y coste, no de estrategia."
+          },
+          {
+            "h": "Cómo se compra cada uno",
+            "p": "El ETF cotiza en bolsa como una acción: ves un precio que se mueve todo el día y compras acciones enteras, o fracciones si tu bróker lo permite. El fondo de inversión se compra a la gestora y todas las órdenes del día se ejecutan a un único precio que se calcula al cerrar el mercado."
+          },
+          {
+            "h": "Mínimos y aportaciones automáticas",
+            "p": "Muchos fondos indexados permiten programar una aportación mensual en dólares, cómodo para ahorrar siempre lo mismo, aunque algunos piden una inversión inicial mínima. Con un ETF basta cualquier bróker donde puedas comprar una acción, o una fracción, para empezar."
+          },
+          {
+            "h": "Coste: comisión, horquilla y corretaje",
+            "p": "La comisión de gestión la cobra el propio fondo en los dos casos y en los productos indexados amplios suele ser muy baja. Con el ETF puedes pagar además la diferencia entre el precio de compra y el de venta, la horquilla, y en algunos brókers una comisión por operar. Compara el total, no una sola línea."
+          },
+          {
+            "h": "Impuestos en una cuenta normal",
+            "p": "En una cuenta de bolsa normal de EE. UU., la forma en que cada estructura gestiona sus ventas internas puede generar reparticiones distintas al inversor, y los ETF suelen trasladar menos. Dentro de una cuenta de jubilación esto importa mucho menos. El resultado fiscal depende de tu caso: consúltalo con un profesional."
+          },
+          {
+            "h": "Cuál te conviene",
+            "p": "Si quieres invertir una cantidad fija cada mes sin pensar en precios, un fondo con aportación automática es sencillo. Si quieres empezar con muy poco, comprar a un precio conocido o tenerlo en cualquier bróker, el ETF suele ser más fácil. Ninguna de las dos opciones convierte un mal plan en uno bueno."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Un ETF es más arriesgado que un fondo indexado?",
+            "a": "No por su estructura. Si los dos siguen el mismo índice, el riesgo de mercado es el mismo. Lo que cambia es cómo y cuándo se ejecuta tu orden."
+          },
+          {
+            "q": "¿Puedo perder dinero en un fondo indexado?",
+            "a": "Sí. Sigue a su índice tanto cuando sube como cuando baja. Diversificar reduce el riesgo de una empresa, no el del mercado."
+          },
+          {
+            "q": "¿Cuál es más barato?",
+            "a": "Depende del producto concreto. Compara la comisión de gestión, el corretaje y, en los ETF, la horquilla. En los indexados amplios de las grandes gestoras suelen parecerse mucho."
+          },
+          {
+            "q": "¿Puedo tener los dos?",
+            "a": "Sí, pero tener varios productos que siguen el mismo índice añade papeleo sin añadir diversificación."
+          }
+        ],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "el-abc-de-la-bolsa"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "read-a-balance-sheet",
+      "en": {
+        "slug": "how-to-read-a-balance-sheet-for-beginners",
+        "title": "How to Read a Balance Sheet (Beginner's Guide With the SEC Filings)",
+        "desc": "Learn to read a company's balance sheet step by step: assets, liabilities, equity, debt, cash and the ratios that show whether a company can survive a bad year.",
+        "h1": "How to read a balance sheet",
+        "intro": "The income statement tells you what a company earned. The balance sheet tells you whether it can survive. It is one photo, taken on one day, of what the company owns and what it owes.",
+        "sections": [
+          {
+            "h": "The one rule that holds it together",
+            "p": "Assets equal liabilities plus equity. Everything the company owns was financed either by money it owes or by money its owners put in and the profits it kept. If you remember only one line, remember this one."
+          },
+          {
+            "h": "Assets: what it owns, and how soon it becomes cash",
+            "p": "Current assets are expected to turn into cash within a year: cash itself, short-term investments, money customers owe and inventory. Non-current assets take longer: factories, equipment, and intangibles such as goodwill from past acquisitions, which is not money you can spend."
+          },
+          {
+            "h": "Liabilities: what it owes, and when",
+            "p": "Current liabilities fall due within a year, including suppliers, accrued expenses and the part of the debt that matures soon. Non-current liabilities are longer term debt and obligations such as leases. The date the debt matures often matters more than its total size."
+          },
+          {
+            "h": "Equity: the owners' share",
+            "p": "Equity is what would be left for shareholders if the company sold its assets at book value and paid everything it owes. Retained earnings show the profits it kept over the years. Repeated losses, or heavy buybacks, can leave equity very small or even negative."
+          },
+          {
+            "h": "Four checks that take two minutes",
+            "p": "Compare current assets with current liabilities to see if the next year is covered. Compare total debt with cash to see the net debt. Look at whether debt is growing faster than the business. And check what share of the assets is goodwill and intangibles rather than real operating assets."
+          },
+          {
+            "h": "Where to read the real numbers",
+            "p": "Published summaries can be wrong or out of date. The company's own annual and quarterly reports, filed with the U.S. Securities and Exchange Commission and available free on the SEC's EDGAR website, are the source. The notes after the tables usually explain the lines that matter most."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a lot of debt always bad?",
+            "a": "No. What matters is whether the business generates enough stable cash to pay the interest and repay the debt when it falls due. A stable utility supports more debt than a volatile business."
+          },
+          {
+            "q": "What is goodwill?",
+            "a": "It is the part of an acquisition price that exceeded the value of the assets bought. It sits on the balance sheet as an asset, but it is not cash and it can be written down later."
+          },
+          {
+            "q": "Which is more important, the balance sheet or the income statement?",
+            "a": "They answer different questions. The income statement shows profit, the balance sheet shows solidity, and the cash flow statement shows the real money moving. Reading only one is how people get surprised."
+          },
+          {
+            "q": "Where do I find a company's balance sheet for free?",
+            "a": "In its annual and quarterly filings on the SEC's EDGAR website, and in the investor relations section of the company's own site."
+          }
+        ],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "como-leer-un-balance-de-una-empresa",
+        "title": "Cómo leer el balance de una empresa (guía para principiantes)",
+        "desc": "Aprende a leer el balance paso a paso: activo, pasivo, patrimonio, deuda, caja y las comprobaciones que dicen si una empresa puede aguantar un año malo.",
+        "h1": "Cómo leer el balance de una empresa",
+        "intro": "La cuenta de resultados dice cuánto ganó una empresa. El balance dice si puede sobrevivir. Es una foto, tomada en un solo día, de lo que tiene y de lo que debe.",
+        "sections": [
+          {
+            "h": "La regla que lo sostiene todo",
+            "p": "Activo igual a pasivo más patrimonio. Todo lo que tiene la empresa se pagó o con dinero que debe o con dinero que pusieron sus dueños más los beneficios que fue guardando. Si solo recuerdas una línea, que sea esta."
+          },
+          {
+            "h": "Activo: lo que tiene y cuándo se convierte en dinero",
+            "p": "El activo corriente se espera convertir en dinero en menos de un año: la caja, las inversiones a corto plazo, lo que le deben los clientes y las existencias. El activo no corriente tarda más: fábricas, maquinaria y cosas intangibles como el fondo de comercio de compras pasadas, que no es dinero que se pueda gastar."
+          },
+          {
+            "h": "Pasivo: lo que debe y cuándo lo debe",
+            "p": "El pasivo corriente vence en menos de un año: proveedores, gastos pendientes y la parte de la deuda que toca pronto. El pasivo no corriente es la deuda a más plazo y obligaciones como los alquileres. Muchas veces importa más la fecha en que vence la deuda que su tamaño total."
+          },
+          {
+            "h": "Patrimonio: la parte de los dueños",
+            "p": "El patrimonio es lo que quedaría para los accionistas si la empresa vendiera sus activos a valor contable y pagara todo lo que debe. Las reservas muestran los beneficios que fue guardando. Las pérdidas repetidas, o unas recompras muy grandes, pueden dejarlo muy pequeño o incluso negativo."
+          },
+          {
+            "h": "Cuatro comprobaciones de dos minutos",
+            "p": "Compara el activo corriente con el pasivo corriente para ver si el próximo año está cubierto. Compara la deuda total con la caja para ver la deuda neta. Mira si la deuda crece más rápido que el negocio. Y mira qué parte del activo es fondo de comercio e intangibles en vez de activos que de verdad producen."
+          },
+          {
+            "h": "Dónde están los números de verdad",
+            "p": "Los resúmenes publicados pueden estar mal o anticuados. La fuente son los informes anuales y trimestrales que la propia empresa presenta a la SEC, el supervisor de la bolsa de EE. UU., y que se leen gratis en su web EDGAR. Las notas que van después de las tablas suelen explicar las líneas que más importan."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Tener mucha deuda es siempre malo?",
+            "a": "No. Lo que importa es si el negocio genera dinero estable suficiente para pagar los intereses y devolver la deuda cuando vence. Una eléctrica estable soporta más deuda que un negocio irregular."
+          },
+          {
+            "q": "¿Qué es el fondo de comercio?",
+            "a": "Es la parte del precio de una compra que superó el valor de los activos comprados. Figura en el balance como activo, pero no es dinero y puede tener que rebajarse más adelante."
+          },
+          {
+            "q": "¿Qué importa más, el balance o la cuenta de resultados?",
+            "a": "Responden a preguntas distintas. La cuenta de resultados enseña el beneficio, el balance la solidez y el estado de flujos de caja el dinero que de verdad se mueve. Leer solo uno es la forma habitual de llevarse una sorpresa."
+          },
+          {
+            "q": "¿Dónde veo gratis el balance de una empresa?",
+            "a": "En sus informes anuales y trimestrales dentro de la web EDGAR de la SEC y en la sección de inversores de la propia empresa."
+          }
+        ],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "hispanic-investor-us",
+      "en": {
+        "slug": "investing-in-the-us-as-an-immigrant-itin-and-first-steps",
+        "title": "Investing in the U.S. as an Immigrant: ITIN, Brokers and First Steps",
+        "desc": "What you need to open a brokerage account in the United States as a newcomer: tax identification, the forms brokers ask for, currency, and the first steps in plain language.",
+        "h1": "Investing in the U.S. when you have just arrived",
+        "intro": "You do not need to be a citizen to invest in the U.S. market. What you need is a tax identification the broker accepts, an address they can verify and a clear first step.",
+        "sections": [
+          {
+            "h": "Tax identification: SSN or ITIN",
+            "p": "Brokers must identify their clients for tax purposes. Many accept a Social Security Number, and some also accept an ITIN, the individual taxpayer identification number issued by the IRS for people who are not eligible for an SSN. Requirements differ from broker to broker, so ask before you open anything."
+          },
+          {
+            "h": "Resident or non-resident: the forms are different",
+            "p": "If you are a U.S. tax resident the broker usually asks you for form W-9. If you are not, the form is normally W-8BEN, and the treatment of dividends may include withholding, sometimes reduced if your country has a tax treaty with the U.S. The broker tells you which form applies to you."
+          },
+          {
+            "h": "Choosing a broker that works for your situation",
+            "p": "Compare more than the headline fees: whether they accept your identification, whether they support customer service in Spanish, how you can deposit money, whether they allow fractional shares, and what happens to the account if you move country."
+          },
+          {
+            "h": "Currency and sending money",
+            "p": "U.S. shares and ETFs are priced in dollars. If your income is in another currency, the exchange rate becomes part of your result, and the transfer fee can quietly eat a small monthly contribution. Compare the total cost of getting the money in, not only the broker's commission."
+          },
+          {
+            "h": "A realistic first step",
+            "p": "Keep a small emergency cushion, open the account, start with a broad diversified fund and set a fixed amount you can repeat every month. Starting small and repeating beats waiting for the perfect moment."
+          },
+          {
+            "h": "What to be careful with",
+            "p": "Be wary of anyone promising guaranteed returns, of groups that charge to copy their trades and of advice that depends on your immigration situation given by someone who is not a professional. For taxes, an accountant; for immigration, an accredited attorney or representative."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I invest in the U.S. without a Social Security Number?",
+            "a": "Some brokers accept an ITIN instead. Each broker sets its own requirements, so confirm it with them directly before opening an account."
+          },
+          {
+            "q": "Do I pay U.S. tax on my investments if I am not a resident?",
+            "a": "Non-residents are often subject to withholding on dividends, and a tax treaty may reduce it. Your own case depends on your country and status, so ask a tax professional."
+          },
+          {
+            "q": "Is it better to invest from my country or from the U.S.?",
+            "a": "It depends on which accounts you can access, the fees and your tax residence. There is no single answer that fits everyone."
+          },
+          {
+            "q": "What happens to my account if I leave the United States?",
+            "a": "Some brokers keep the account with a different form, others restrict it. Ask the broker before you move so it is not a surprise."
+          }
+        ],
+        "products": [
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "the-abcs-of-the-digital-stock-market-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "como-invertir-en-estados-unidos-siendo-hispano-itin",
+        "title": "Cómo invertir en Estados Unidos siendo hispano: ITIN, brókers y primeros pasos",
+        "desc": "Lo que necesitas para abrir una cuenta de bolsa en Estados Unidos recién llegado: identificación fiscal, los formularios que piden los brókers, la moneda y los primeros pasos en sencillo.",
+        "h1": "Cómo invertir en Estados Unidos siendo hispano",
+        "intro": "No hace falta ser ciudadano para invertir en el mercado de EE. UU. Hace falta una identificación fiscal que el bróker acepte, una dirección que pueda comprobar y un primer paso claro.",
+        "sections": [
+          {
+            "h": "Identificación fiscal: SSN o ITIN",
+            "p": "Los brókers están obligados a identificar a sus clientes a efectos de impuestos. Muchos aceptan el número de Seguro Social y algunos aceptan también el ITIN, el número de identificación fiscal que da el IRS a quien no puede tener SSN. Los requisitos cambian de un bróker a otro: pregunta antes de abrir nada."
+          },
+          {
+            "h": "Residente o no residente: los formularios cambian",
+            "p": "Si eres residente fiscal en EE. UU., el bróker suele pedirte el formulario W-9. Si no lo eres, lo normal es el W-8BEN, y los dividendos pueden llevar una retención, a veces menor si tu país tiene convenio fiscal con EE. UU. El propio bróker te dice qué formulario te toca."
+          },
+          {
+            "h": "Elegir un bróker que sirva para tu caso",
+            "p": "Compara más que las comisiones de portada: si aceptan tu identificación, si atienden en español, cómo puedes ingresar el dinero, si permiten fracciones de acciones y qué pasa con la cuenta si cambias de país."
+          },
+          {
+            "h": "La moneda y el envío de dinero",
+            "p": "Las acciones y los ETF de EE. UU. cotizan en dólares. Si tus ingresos están en otra moneda, el cambio pasa a formar parte de tu resultado, y la comisión por enviar el dinero puede comerse sin ruido una aportación mensual pequeña. Compara el coste total de meter el dinero, no solo la comisión del bróker."
+          },
+          {
+            "h": "Un primer paso realista",
+            "p": "Guarda un pequeño colchón de emergencia, abre la cuenta, empieza con un fondo amplio y diversificado y fija una cantidad que puedas repetir cada mes. Empezar pequeño y repetir funciona mejor que esperar el momento perfecto."
+          },
+          {
+            "h": "Con qué tener cuidado",
+            "p": "Desconfía de quien promete ganancias garantizadas, de los grupos que cobran por copiar sus operaciones y de los consejos sobre tu situación migratoria dados por alguien que no es profesional. Para impuestos, un contable; para inmigración, un abogado o representante acreditado."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Puedo invertir en EE. UU. sin número de Seguro Social?",
+            "a": "Algunos brókers aceptan el ITIN. Cada bróker pone sus requisitos, así que confírmalo con ellos antes de abrir la cuenta."
+          },
+          {
+            "q": "¿Pago impuestos en EE. UU. por mis inversiones si no soy residente?",
+            "a": "A los no residentes se les suele aplicar una retención sobre los dividendos, y un convenio fiscal puede reducirla. Tu caso depende de tu país y tu situación: pregunta a un profesional de impuestos."
+          },
+          {
+            "q": "¿Es mejor invertir desde mi país o desde EE. UU.?",
+            "a": "Depende de a qué cuentas puedes acceder, de las comisiones y de tu residencia fiscal. No hay una única respuesta que valga para todos."
+          },
+          {
+            "q": "¿Qué pasa con mi cuenta si me voy de Estados Unidos?",
+            "a": "Algunos brókers mantienen la cuenta con otro formulario y otros la limitan. Pregúntalo antes de mudarte para que no sea una sorpresa."
+          }
+        ],
+        "products": [
+          "get-to-know-the-stock-market-spanish-version",
+          "el-abc-de-la-bolsa"
+        ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
     }
