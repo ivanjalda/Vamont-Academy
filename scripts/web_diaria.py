@@ -303,7 +303,7 @@ def shell(lang, title, desc, canonical, alternates, ld, inner):
 <header class="top"><a class="brand" href="{SITE}/"><img src="/assets/brand/vc-seal-96.png" alt="Valmont &amp; Co."><span>Valmont <em>&amp;</em> Co.</span></a>
 <nav><a href="{SITE}/">{t['home']}</a><a href="{SITE}/#/articulos">{t['arts']}</a><a href="{SITE}/#/s/free">{t['free']}</a></nav></header>
 {inner}
-<footer><p>{t['disc']}</p><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com</p></footer>
+<footer><p>{t['disc']}</p><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@valmontco.com">info@valmontco.com</a></p></footer>
 </body></html>
 """
 

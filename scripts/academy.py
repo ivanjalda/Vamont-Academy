@@ -252,7 +252,7 @@ h1{font:600 clamp(28px,3.4vw,52px)/1.15 Georgia,serif;margin:12px 0 14px}
 .muted{color:var(--mut);font-size:14px}
 .body{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);color:#cfd6e4;font-size:17px}.body h2,.body h3{font-family:Georgia,serif;color:var(--gold2)}
 footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;padding:28px 20px;font-size:13px}
-@media(max-width:860px){main{grid-template-columns:1fr}}"""
+@media(max-width:860px){main{grid-template-columns:1fr}.gal{min-width:0;grid-auto-flow:column;grid-auto-columns:58%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.gal img{scroll-snap-align:start}}"""
 
 PAGE_TXT = {
     "es": {"buy": "Comprar", "free": "Descargar gratis", "soon": "Muy pronto", "see": "Ver en la academia",
@@ -324,7 +324,7 @@ def page_html(p):
 <main><div class="gal">{gal or '<img src="/assets/og.jpg" alt="Valmont &amp; Co.">'}</div>
 <div class="info"><span class="tag">{e(kind)} · {"ES" if p["kind"] == "course" else lang.upper()}</span><h1>{title}</h1>{price}{act}
 <div class="body">{p.get("body", "")}</div><p class="muted">{tx["disc"]}</p></div></main>
-<footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675</p></footer>
+<footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@valmontco.com">info@valmontco.com</a> · +1 505 437 5675</p></footer>
 </body></html>
 """
 
