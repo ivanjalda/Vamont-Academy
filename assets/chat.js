@@ -52,7 +52,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function css() {
     var st = document.createElement("style");
-    st.textContent = "#vm-chat-b{position:fixed;right:18px;bottom:18px;z-index:9999;background:#c9a45c;color:#0b1220;border:0;border-radius:999px;padding:14px 20px;font:600 15px/1 system-ui,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.35);cursor:pointer}" +
+    st.textContent = "@media(max-width:700px){#vm-chat-b{padding:13px 15px!important;font-size:20px!important}#vm-chat-b .vmt{display:none}}#vm-chat-b{position:fixed;right:18px;bottom:18px;z-index:9999;background:#c9a45c;color:#0b1220;border:0;border-radius:999px;padding:14px 20px;font:600 15px/1 system-ui,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.35);cursor:pointer}" +
       "#vm-chat{position:fixed;right:18px;bottom:78px;z-index:9999;width:min(380px,calc(100vw - 36px));max-height:min(600px,calc(100vh - 110px));display:none;flex-direction:column;background:#0b1220;color:#f3efe6;border:1px solid #c9a45c;border-radius:16px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);font:14px/1.45 system-ui,sans-serif}" +
       "#vm-chat.on{display:flex}#vm-chat header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#111b30;border-bottom:1px solid rgba(201,164,92,.35)}#vm-chat header img{width:30px;height:30px;border-radius:50%}#vm-chat header b{flex:1;font-family:Georgia,serif;color:#c9a45c}#vm-chat header button{background:none;border:0;color:#f3efe6;font-size:20px;cursor:pointer}" +
       "#vm-log{flex:1;overflow:auto;padding:12px}.vm-m{margin:0 0 10px;padding:10px 12px;border-radius:12px;max-width:88%}.vm-bot{background:#16223b}.vm-me{background:#c9a45c;color:#0b1220;margin-left:auto}.vm-m a{color:#c9a45c}.vm-me a{color:#0b1220}" +
@@ -67,7 +67,7 @@
     var w = text.toLowerCase().split(/[^a-záéíóúñü0-9]+/).filter(function (x) { return x.length > 2 && !stop.test(x); });
     if (!w.length) return [];
     return CAT.filter(function (p) {
-      var hay = (p.title + " " + p.id).toLowerCase();
+      var hay = (p.title + " " + (p.title_en || "") + " " + (p.title_es || "") + " " + p.id).toLowerCase();
       return w.some(function (x) { return hay.indexOf(x) >= 0; });
     }).slice(0, 3);
   }
@@ -77,7 +77,7 @@
     var ps = products(text), out = "";
     if (hit !== null) out += esc(x.q[hit][1]);
     if (ps.length) out += (out ? "<br><br>" : "") + esc(x.found) + "<br>" + ps.map(function (p) {
-      return '• <a href="#/p/' + encodeURIComponent(p.id) + '">' + esc(String(p.title).replace(/^"|"$/g, "")) + "</a>" + (p.price_usd > 0 ? " — $" + p.price_usd : "");
+      return '• <a href="/#/p/' + encodeURIComponent(p.id) + '">' + esc(String((lang() === "en" && p.title_en) || (lang() === "es" && p.title_es) || p.title).replace(/^"|"$/g, "")) + "</a>" + (p.price_usd > 0 ? " — $" + p.price_usd : "");
     }).join("<br>");
     if (!out) out = esc(x.none) + "<br>" + humanHtml(x);
     else out += '<div class="vm-act"><a href="#" data-vm-human="1">' + esc(x.human) + "</a></div>";
@@ -98,9 +98,9 @@
   }
   function init() {
     css();
-    var b = document.createElement("button"); b.id = "vm-chat-b"; b.type = "button"; b.textContent = "💬 " + TX[lang()].open;
+    var b = document.createElement("button"); b.id = "vm-chat-b"; b.type = "button"; b.innerHTML = "💬<span class=\"vmt\"> " + TX[lang()].open + "</span>"; b.setAttribute("aria-label", TX[lang()].open);
     $box = document.createElement("div"); $box.id = "vm-chat"; $box.setAttribute("role", "dialog");
-    $box.innerHTML = '<header><img src="assets/brand/vc-seal-96.png" alt="V&amp;C"><b></b><button type="button" aria-label="Cerrar" data-vm-close="1">×</button></header><div id="vm-log"></div>' +
+    $box.innerHTML = '<header><img src="/assets/brand/vc-seal-96.png" alt="V&amp;C"><b></b><button type="button" aria-label="Cerrar" data-vm-close="1">×</button></header><div id="vm-log"></div>' +
       '<form id="vm-f"><input id="vm-in" autocomplete="off" maxlength="300"><button id="vm-send" type="submit"></button></form>';
     document.body.appendChild(b); document.body.appendChild($box);
     $log = document.getElementById("vm-log");
@@ -117,9 +117,9 @@
       e.preventDefault(); var i = document.getElementById("vm-in"), v = i.value.trim(); if (!v) return;
       add(esc(v), true); i.value = ""; answer(v);
     });
-    new MutationObserver(function () { b.textContent = "💬 " + TX[lang()].open; if (started && $box.getAttribute("data-l") !== lang()) { $box.setAttribute("data-l", lang()); start(); } })
+    new MutationObserver(function () { b.innerHTML = "💬<span class=\"vmt\"> " + TX[lang()].open + "</span>"; b.setAttribute("aria-label", TX[lang()].open); if (started && $box.getAttribute("data-l") !== lang()) { $box.setAttribute("data-l", lang()); start(); } })
       .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
-    fetch("data/catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { CAT = (c && c.products) || []; }).catch(function () {});
+    fetch("/data/catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { CAT = (c && c.products) || []; }).catch(function () {});
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
