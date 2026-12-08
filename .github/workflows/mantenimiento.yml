@@ -50,6 +50,9 @@ jobs:
       - name: Avisar a Bing de las páginas nuevas (IndexNow, gratis y sin cuenta)
         continue-on-error: true
         run: python scripts/indexnow.py
+      - name: Estudio diario de la competencia (motor 5, lee 3 competidores reales)
+        continue-on-error: true
+        run: python scripts/competencia.py
       - name: Mantenimiento y revisión (aviso por Telegram)
         continue-on-error: true
         run: python scripts/mantenimiento.py
