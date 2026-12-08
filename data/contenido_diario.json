@@ -140,25 +140,21 @@
       "slot": "2026-12-07-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-07-13",
       "slot": "2026-12-07-13",
       "kind": "video",
-      "caption": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español) · The Valmont Realty Blueprint: Rentas inmobiliarias sin hipoteca (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1796651026.306008,
-      "key": "video:guide-to-real-estate-on-the-stock-market+real-estate-courses-on-the-stock-market-in-spanish",
       "summary": "Vídeo del día",
-      "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-07-13-video.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 8,
-      "publish_at": 1796701707.425938
+      "decision": "sin veto en 2 h",
+      "facebook": "4424612034455755",
+      "instagram_error": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}",
+      "facebook_link": "https://www.facebook.com/4424612034455755",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
