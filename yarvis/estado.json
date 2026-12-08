@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:07:53+00:00",
+ "actualizado": "2026-12-08T04:17:34+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -47,6 +47,9 @@
    "47 14 * * *",
    "29 8 * * 1"
   ],
+  "prediccion-semanal.yml": [
+   "11 8 * * 1"
+  ],
   "publicar-web.yml": [],
   "redes.yml": [
    "7 12 * * *",
@@ -60,50 +63,56 @@
   "reunion-semanal.yml": [
    "34 7 * * *"
   ],
-  "subtitulos.yml": []
+  "subtitulos.yml": [],
+  "suscriptores.yml": [
+   "41 7 * * *"
+  ],
+  "viralidad.yml": [
+   "23 5 * * *"
+  ]
  },
  "ejecuciones": {
-  "asistente-telegram.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-07T11:36:53Z",
-   "fallos_recientes": 10
-  },
-  "publicar-web.yml": {
+  "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T07:30:10Z",
-   "fallos_recientes": 0
-  },
-  "redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T03:47:02Z",
+   "fecha": "2026-12-08T03:51:23Z",
    "fallos_recientes": 0
   },
   "academia.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T03:00:30Z",
+   "fecha": "2026-12-08T03:37:25Z",
+   "fallos_recientes": 0
+  },
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T03:14:19Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T02:04:26Z",
+   "fallos_recientes": 8
+  },
+  "reunion-semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T20:58:39Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T18:58:03Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T02:28:57Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T22:07:13Z",
-   "fallos_recientes": 0
-  },
-  "reunion-semanal.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T16:32:30Z",
+   "fecha": "2026-12-07T13:08:02Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [
   {
-   "gravedad": "alto",
-   "codigo": "fallo_asistente-telegram.yml",
-   "texto": "La última ejecución de asistente-telegram.yml falló"
+   "gravedad": "medio",
+   "codigo": "inestable_asistente-telegram.yml",
+   "texto": "asistente-telegram.yml falló 8 de sus 10 últimas ejecuciones"
   }
  ],
  "pendientes": [
