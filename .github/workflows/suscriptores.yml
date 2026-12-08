@@ -12,6 +12,9 @@ concurrency:
   group: suscriptores
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"  # no reescribir scripts/__pycache__ (bloqueaba el guardado)
+
 jobs:
   contar:
     runs-on: ubuntu-latest

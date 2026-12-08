@@ -12,6 +12,9 @@ concurrency:
   group: academia
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"  # no reescribir scripts/__pycache__ (bloqueaba el guardado)
+
 jobs:
   reunion:
     runs-on: ubuntu-latest

@@ -17,6 +17,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"  # no reescribir scripts/__pycache__ (bloqueaba el guardado)
+
 jobs:
   subtitulos:
     runs-on: ubuntu-latest

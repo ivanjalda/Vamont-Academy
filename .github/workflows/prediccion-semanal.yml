@@ -16,6 +16,9 @@ concurrency:
   group: prediccion-semanal
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"  # no reescribir scripts/__pycache__ (bloqueaba el guardado)
+
 jobs:
   resumen:
     runs-on: ubuntu-latest
