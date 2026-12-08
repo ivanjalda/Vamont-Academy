@@ -12,14 +12,16 @@
     "2026-12-06-13",
     "2026-12-06-20",
     "2026-12-07-13",
-    "2026-12-08-13"
+    "2026-12-08-13",
+    "2026-12-08-20"
   ],
   "lessons": [
     13,
     8,
     7,
     4,
-    9
+    9,
+    3
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -160,23 +162,41 @@
       "slot": "2026-12-08-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-08-13",
       "slot": "2026-12-08-13",
       "kind": "video",
-      "caption": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition) · The Valmont Initiative: Global Stock Market Fundamentals (English Edition)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1796744308.695357,
-      "key": "video:learn-about-the-stock-market-english-version-digital-guide+real-estate-guide-to-the-stock-market-english-version-digital",
       "summary": "Vídeo del día",
+      "decision": "sin veto en 2 h",
+      "facebook": "1492804382831165",
+      "instagram_error": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}",
+      "facebook_link": "https://www.facebook.com/1492804382831165",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-08-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
+    }
+  ],
+  "pending": [
+    {
+      "id": "2026-12-08-20",
+      "slot": "2026-12-08-20",
+      "kind": "leccion",
+      "caption": "Diversificación · No pongas todos los huevos en una cesta\nReparte entre sectores, países y tipos de activo. Ninguna sorpresa debería poder hundir tu cartera.\n\nEN · Don't put all your eggs in one basket: Spread across sectors, countries and asset types. No single surprise should be able to sink your portfolio.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796756673.1523354,
+      "key": "leccion:3",
+      "summary": "Lección del día: Diversificación",
       "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-13-video.mp4"
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-20-leccion.mp4"
       },
       "preview_sent": true,
-      "preview_msg": 12,
-      "publish_at": 1796751513.9118388
+      "preview_msg": 17,
+      "publish_at": 1796763879.756434
     }
   ],
   "recent": [
@@ -191,6 +211,12 @@
       "ts": 1796744312.5034354,
       "key": "video:learn-about-the-stock-market-english-version-digital-guide+real-estate-guide-to-the-stock-market-english-version-digital",
       "hash": "9e295117120a113d"
+    },
+    {
+      "id": "2026-12-08-20",
+      "ts": 1796756677.6321912,
+      "key": "leccion:3",
+      "hash": "e1fb75173884f9c5"
     }
   ]
 }
