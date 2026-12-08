@@ -179,26 +179,22 @@
       "slot": "2026-12-08-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-08-20",
       "slot": "2026-12-08-20",
       "kind": "leccion",
-      "caption": "Diversificación · No pongas todos los huevos en una cesta\nReparte entre sectores, países y tipos de activo. Ninguna sorpresa debería poder hundir tu cartera.\n\nEN · Don't put all your eggs in one basket: Spread across sectors, countries and asset types. No single surprise should be able to sink your portfolio.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1796756673.1523354,
-      "key": "leccion:3",
       "summary": "Lección del día: Diversificación",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 17,
-      "publish_at": 1796763879.756434
+      "decision": "sin veto en 2 h",
+      "facebook": "1409240272281768_122100911619574214",
+      "instagram": "17997614871063533",
+      "facebook_link": "https://www.facebook.com/1409240272281768_122100911619574214",
+      "instagram_link": "https://www.instagram.com/p/DgtLwDpkUc9/",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
