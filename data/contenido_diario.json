@@ -11,7 +11,8 @@
     "2026-12-05-20",
     "2026-12-06-13",
     "2026-12-06-20",
-    "2026-12-07-13"
+    "2026-12-07-13",
+    "2026-12-08-13"
   ],
   "lessons": [
     13,
@@ -34,7 +35,9 @@
     "complete-trading-guide-spanish-version",
     "protect-yourself-from-inflation-english-version-digital-guide",
     "real-estate-courses-on-the-stock-market-in-spanish",
-    "guide-to-real-estate-on-the-stock-market"
+    "guide-to-real-estate-on-the-stock-market",
+    "real-estate-guide-to-the-stock-market-english-version-digital",
+    "learn-about-the-stock-market-english-version-digital-guide"
   ],
   "log": [
     {
@@ -152,15 +155,42 @@
       "facebook_link": "https://www.facebook.com/4424612034455755",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-08-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-08-13",
+      "slot": "2026-12-08-13",
+      "kind": "video",
+      "caption": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition) · The Valmont Initiative: Global Stock Market Fundamentals (English Edition)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796744308.695357,
+      "key": "video:learn-about-the-stock-market-english-version-digital-guide+real-estate-guide-to-the-stock-market-english-version-digital",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-08-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 12,
+      "publish_at": 1796751513.9118388
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
       "ts": 1796651029.2430413,
       "key": "video:guide-to-real-estate-on-the-stock-market+real-estate-courses-on-the-stock-market-in-spanish",
       "hash": "0199c5287bdc49a6"
+    },
+    {
+      "id": "2026-12-08-13",
+      "ts": 1796744312.5034354,
+      "key": "video:learn-about-the-stock-market-english-version-digital-guide+real-estate-guide-to-the-stock-market-english-version-digital",
+      "hash": "9e295117120a113d"
     }
   ]
 }
