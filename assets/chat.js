@@ -84,12 +84,49 @@
     add(out, false);
   }
   var $log, $box, started = false;
+  var GUIDE = {
+    es: { btn: "🧭 ¿Qué me conviene?", q1: "Para recomendarte bien: ¿cuál es tu punto de partida?",
+      a1: [["zero", "Empiezo de cero"], ["more", "Ya invierto y quiero más"], ["trading", "Quiero hacer trading"], ["realty", "Inmuebles sin hipoteca"], ["inflation", "Proteger mis ahorros"]],
+      q2: "¿Cómo prefieres aprender?", a2: [["read", "Leyendo (libro o guía)"], ["video", "Viendo vídeos (curso)"], ["free", "Empezar gratis"]],
+      rec: "Mi recomendación para ti:", buy: "Comprar", see: "Ver ficha", get: "Descargar gratis",
+      vid: "(curso en español)", subs: "¿Quieres seguir aprendiendo cada mes? Mira las suscripciones →", again: "Empezar de nuevo" },
+    en: { btn: "🧭 What's right for me?", q1: "To recommend the right thing: where are you starting from?",
+      a1: [["zero", "Starting from zero"], ["more", "I already invest and want more"], ["trading", "I want to trade"], ["realty", "Real estate without a mortgage"], ["inflation", "Protect my savings"]],
+      q2: "How do you prefer to learn?", a2: [["read", "Reading (book or guide)"], ["video", "Watching videos (course)"], ["free", "Start free"]],
+      rec: "My recommendation for you:", buy: "Buy", see: "See details", get: "Free download",
+      vid: "(course taught in Spanish)", subs: "Want to keep learning every month? See the subscriptions →", again: "Start again" }
+  };
+  var PICK = {
+    zero: { read: ["the-abcs-of-the-digital-stock-market-english-version", "el-abc-de-la-bolsa"], video: ["learn-about-the-stock-market-course-in-spanish"], free: ["the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction", "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"] },
+    more: { read: ["beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version", "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"], video: ["learn-about-the-stock-market-course-in-spanish"], free: ["the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction", "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"] },
+    trading: { read: ["complete-trading-guide-english-version-digital", "complete-trading-guide-spanish-version"], video: ["trading-course-in-spanish"], free: ["the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version", "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version"] },
+    realty: { read: ["real-estate-guide-to-the-stock-market-english-version-digital", "guide-to-real-estate-on-the-stock-market"], video: ["real-estate-courses-on-the-stock-market-in-spanish"], free: ["the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction", "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"] },
+    inflation: { read: ["protect-yourself-from-inflation-english-version-digital-guide", "protect-yourself-against-inflation-spanish-version"], video: ["learn-about-the-stock-market-course-in-spanish"], free: ["the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction", "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"] }
+  };
+  var goal = null;
+  function opts(list, attr) { return '<div class="vm-q">' + list.map(function (o) { return '<button ' + attr + '="' + o[0] + '">' + esc(o[1]) + "</button>"; }).join("") + "</div>"; }
+  function titleOf(p) { return String((lang() === "en" && p.title_en) || (lang() === "es" && p.title_es) || p.title).replace(/^"|"$/g, ""); }
+  function recommend(fmt) {
+    var g = GUIDE[lang()], ids = (PICK[goal] || PICK.zero)[fmt] || [];
+    var byId = {}; CAT.forEach(function (p) { byId[p.id] = p; });
+    var cands = ids.map(function (i) { return byId[i]; }).filter(Boolean);
+    var p = cands.filter(function (c) { return (c.lang || "es") === lang() || fmt === "video"; })[0] || cands[0];
+    if (!p) { add(esc(TX[lang()].none) + humanHtml(TX[lang()]), false); return; }
+    var h = esc(g.rec) + "<br><b>" + esc(titleOf(p)) + "</b>" + (fmt === "video" && lang() === "en" && !/spanish/i.test(titleOf(p)) ? " " + esc(g.vid) : "") +
+      (p.price_usd > 0 ? " — $" + (+p.price_usd).toFixed(2) : "") + '<div class="vm-act">';
+    if (p.price_usd > 0 && p.pay_url) h += '<a target="_blank" rel="noopener" href="' + esc(p.pay_url) + '">' + esc(g.buy) + " · $" + (+p.price_usd).toFixed(2) + "</a>";
+    if (!(p.price_usd > 0) && p.free_url) h += '<a target="_blank" rel="noopener" href="' + esc(p.free_url) + '">' + esc(g.get) + "</a>";
+    h += '<a href="/#/p/' + encodeURIComponent(p.id) + '">' + esc(g.see) + "</a></div>" +
+      '<div class="vm-act"><a href="/#/s/subs">' + esc(g.subs) + '</a><a href="#" data-vm-guide="1">' + esc(g.again) + "</a></div>";
+    add(h, false);
+  }
+  function guideStart() { var g = GUIDE[lang()]; goal = null; add(esc(g.btn), true); add(esc(g.q1) + opts(g.a1, "data-vm-g1"), false); }
   function start() {
     var x = TX[lang()];
     $log.innerHTML = "";
     add(esc(x.hello), false);
     var q = document.createElement("div"); q.className = "vm-q";
-    q.innerHTML = x.q.map(function (it, i) { return '<button data-vm-q="' + i + '">' + esc(it[0]) + "</button>"; }).join("") + '<button data-vm-human="1">' + esc(x.human) + "</button>";
+    q.innerHTML = '<button data-vm-guide="1">' + esc(GUIDE[lang()].btn) + "</button>" + x.q.map(function (it, i) { return '<button data-vm-q="' + i + '">' + esc(it[0]) + "</button>"; }).join("") + '<button data-vm-human="1">' + esc(x.human) + "</button>";
     $log.appendChild(q);
     document.getElementById("vm-in").placeholder = x.ph;
     document.getElementById("vm-send").textContent = x.send;
@@ -109,6 +146,10 @@
       var t = e.target, x = TX[lang()];
       if (t.getAttribute("data-vm-close")) { $box.classList.remove("on"); return; }
       if (t.getAttribute("data-vm-human")) { e.preventDefault(); add(esc(x.human), true); add(humanHtml(x), false); return; }
+      if (t.getAttribute("data-vm-guide")) { e.preventDefault(); guideStart(); return; }
+      var g1 = t.getAttribute("data-vm-g1"), g2 = t.getAttribute("data-vm-g2"), G = GUIDE[lang()];
+      if (g1) { goal = g1; add(esc(t.textContent), true); add(esc(G.q2) + opts(G.a2, "data-vm-g2"), false); return; }
+      if (g2) { add(esc(t.textContent), true); recommend(g2); return; }
       var qi = t.getAttribute("data-vm-q");
       if (qi !== null) { add(esc(x.q[+qi][0]), true); add(esc(x.q[+qi][1]) + '<div class="vm-act"><a href="#" data-vm-human="1">' + esc(x.human) + "</a></div>", false); }
       if (t.tagName === "A" && /^#\//.test(t.getAttribute("href") || "")) $box.classList.remove("on");
