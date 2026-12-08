@@ -13,6 +13,9 @@ concurrency:
   group: director-yarvis
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"  # no reescribir scripts/__pycache__ (bloqueaba el guardado)
+
 jobs:
   director:
     runs-on: ubuntu-latest
