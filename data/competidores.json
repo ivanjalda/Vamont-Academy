@@ -1,0 +1,10 @@
+{
+  "_nota": "Competidores reales de Valmont para el estudio diario (scripts/competencia.py). Se comparan los 3 primeros que se puedan leer.",
+  "competidores": [
+    {"id": "morningstar", "nombre": "Morningstar Investor (EE. UU.)", "url": "https://www.morningstar.com/premium"},
+    {"id": "mr-market", "nombre": "Club Mr. Market · Economipedia (España)", "url": "https://economipedia.com/club-mr-market"},
+    {"id": "udemy", "nombre": "Udemy · Stock Market for Beginners (EE. UU.)", "url": "https://www.udemy.com/course/stock-market-for-beginners-g/"},
+    {"id": "motley-fool", "nombre": "The Motley Fool Stock Advisor (EE. UU.)", "url": "https://www.fool.com/premium/stock-advisor/"},
+    {"id": "rankia", "nombre": "Rankia Cursos (España)", "url": "https://www.rankia.com/cursos/portada"}
+  ]
+}
