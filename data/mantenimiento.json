@@ -1,8 +1,7 @@
 {
   "date": "2026-12-08",
-  "time": "2026-12-08 03:50 UTC",
+  "time": "2026-12-08 15:54 UTC",
   "problems": [
-    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 14 h)",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
@@ -16,7 +15,6 @@
   ],
   "notified": "2026-12-08",
   "notified_problems": [
-    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 14 h)",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }

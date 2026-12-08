@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-12-08",
+  "competidores": [
+    {
+      "id": "morningstar",
+      "nombre": "Morningstar Investor (EE. UU.)",
+      "url": "https://www.morningstar.com/premium",
+      "ok": true,
+      "senales": {
+        "garantia": false,
+        "prueba_gratis": true,
+        "plan_anual": false,
+        "opiniones": true,
+        "faq": false,
+        "cancela": false,
+        "comunidad": false,
+        "directos": false,
+        "boletin_gratis": false
+      }
+    },
+    {
+      "id": "mr-market",
+      "nombre": "Club Mr. Market · Economipedia (España)",
+      "url": "https://economipedia.com/club-mr-market",
+      "ok": true,
+      "senales": {
+        "garantia": false,
+        "prueba_gratis": false,
+        "plan_anual": true,
+        "opiniones": false,
+        "faq": false,
+        "cancela": true,
+        "comunidad": true,
+        "directos": true,
+        "boletin_gratis": true
+      }
+    },
+    {
+      "id": "udemy",
+      "nombre": "Udemy · Stock Market for Beginners (EE. UU.)",
+      "url": "https://www.udemy.com/course/stock-market-for-beginners-g/",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "motley-fool",
+      "nombre": "The Motley Fool Stock Advisor (EE. UU.)",
+      "url": "https://www.fool.com/premium/stock-advisor/",
+      "ok": true,
+      "senales": {
+        "garantia": true,
+        "prueba_gratis": false,
+        "plan_anual": true,
+        "opiniones": true,
+        "faq": false,
+        "cancela": false,
+        "comunidad": true,
+        "directos": false,
+        "boletin_gratis": false
+      }
+    }
+  ],
+  "valmont": {
+    "garantia": true,
+    "prueba_gratis": false,
+    "plan_anual": false,
+    "opiniones": false,
+    "faq": true,
+    "cancela": false,
+    "comunidad": false,
+    "directos": false,
+    "boletin_gratis": false
+  },
+  "huecos": [
+    {
+      "senal": "opiniones",
+      "competidores": 2,
+      "mejora": "Pedir opinión real por correo a cada comprador y mostrarla (nunca inventarla)",
+      "tipo": "web"
+    },
+    {
+      "senal": "plan_anual",
+      "competidores": 2,
+      "mejora": "Añadir plan anual con descuento a las suscripciones",
+      "tipo": "permiso"
+    },
+    {
+      "senal": "comunidad",
+      "competidores": 2,
+      "mejora": "Abrir un canal de Telegram para alumnos",
+      "tipo": "permiso"
+    }
+  ],
+  "mejora_del_dia": {
+    "senal": "opiniones",
+    "competidores": 2,
+    "mejora": "Pedir opinión real por correo a cada comprador y mostrarla (nunca inventarla)",
+    "tipo": "web"
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-08",
+      "comparados": [
+        "morningstar",
+        "mr-market",
+        "motley-fool"
+      ],
+      "huecos": [
+        "opiniones",
+        "plan_anual",
+        "comunidad"
+      ]
+    }
+  ]
+}
