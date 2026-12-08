@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "articulos": [
+    {
+      "slug": "adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos",
+      "date": "2026-12-08",
+      "topic": 38,
+      "es": {
+        "title": "Adaptar tu cartera al ciclo: sectores defensivos vs. cíclicos",
+        "summary": "Aprende a diferenciar los sectores que dependen del ciclo económico de los que mantienen la demanda en cualquier momento.",
+        "takeaway": "Combinar sectores cíclicos y defensivos permite construir una cartera diversificada y preparada para cualquier fase económica.",
+        "sections": [
+          {
+            "heading": "¿Qué es el ciclo económico y cómo afecta a la bolsa?",
+            "paragraphs": [
+              "La economía no avanza en línea recta; se mueve a través de fases de expansión y desaceleración. Las empresas no reaccionan de la misma manera ante estas fluctuaciones. Comprender cómo se comportan los distintos sectores según el contexto es fundamental para estructurar una estrategia de inversión equilibrada y atemporal."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Sectores cíclicos: navegando las fases de bonanza",
+            "paragraphs": [
+              "Los sectores cíclicos están vinculados al poder adquisitivo de los consumidores y a la confianza empresarial. Cuando la economía crece, aumenta la demanda de productos y servicios no esenciales.",
+              "Imagina la Empresa A, un fabricante de vehículos. En un año próspero, vende 100.000 coches a un precio medio de 20.000 euros. Sin embargo, si la economía se frena, muchas familias prefieren posponer la compra de un vehículo nuevo y sus ventas caen a 50.000 unidades. Sus ingresos y beneficios varían de forma notable según el ciclo."
+            ],
+            "bullets": [
+              "Consumo discrecional (automoción, viajes y ocio)",
+              "Sector industrial y maquinaria",
+              "Materiales básicos y construcción",
+              "Sector financiero"
+            ]
+          },
+          {
+            "heading": "Sectores defensivos: estabilidad en tiempos de incertidumbre",
+            "paragraphs": [
+              "Por el contrario, los sectores defensivos comercializan bienes y servicios de primera necesidad. La población necesita electricidad, alimentos básicos o atención médica independientemente de la marcha de la economía.",
+              "Considera la Empresa B, una cadena de supermercados. Tanto en periodos de crecimiento como de recesión, un hogar promedio destina cerca de 300 euros al mes a la compra de alimentos. Si sus ingresos pasan de 10 millones de euros en bonanza a 9,5 millones en época de incertidumbre, el negocio muestra una resistencia relevante."
+            ],
+            "bullets": [
+              "Consumo de primera necesidad (alimentación e higiene)",
+              "Servicios públicos (electricidad, agua y gas)",
+              "Sector sanitario y farmacéutico",
+              "Telecomunicaciones"
+            ]
+          },
+          {
+            "heading": "El equilibrio en la construcción de la cartera",
+            "paragraphs": [
+              "Ninguno de los dos tipos de sector es intrínsecamente mejor que el otro. Las empresas cíclicas suelen ofrecer mayor potencial de revalorización en fases de expansión, mientras que las defensivas aportan amortiguación y continuidad a los ingresos en momentos difíciles. Combinar ambos enfoques ayuda a moderar la volatilidad general de las inversiones a largo plazo."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 328,
+        "html": "<h3>¿Qué es el ciclo económico y cómo afecta a la bolsa?</h3><p>La economía no avanza en línea recta; se mueve a través de fases de expansión y desaceleración. Las empresas no reaccionan de la misma manera ante estas fluctuaciones. Comprender cómo se comportan los distintos sectores según el contexto es fundamental para estructurar una estrategia de inversión equilibrada y atemporal.</p><h3>Sectores cíclicos: navegando las fases de bonanza</h3><p>Los sectores cíclicos están vinculados al poder adquisitivo de los consumidores y a la confianza empresarial. Cuando la economía crece, aumenta la demanda de productos y servicios no esenciales.</p><p>Imagina la Empresa A, un fabricante de vehículos. En un año próspero, vende 100.000 coches a un precio medio de 20.000 euros. Sin embargo, si la economía se frena, muchas familias prefieren posponer la compra de un vehículo nuevo y sus ventas caen a 50.000 unidades. Sus ingresos y beneficios varían de forma notable según el ciclo.</p><ul><li>Consumo discrecional (automoción, viajes y ocio)</li><li>Sector industrial y maquinaria</li><li>Materiales básicos y construcción</li><li>Sector financiero</li></ul><h3>Sectores defensivos: estabilidad en tiempos de incertidumbre</h3><p>Por el contrario, los sectores defensivos comercializan bienes y servicios de primera necesidad. La población necesita electricidad, alimentos básicos o atención médica independientemente de la marcha de la economía.</p><p>Considera la Empresa B, una cadena de supermercados. Tanto en periodos de crecimiento como de recesión, un hogar promedio destina cerca de 300 euros al mes a la compra de alimentos. Si sus ingresos pasan de 10 millones de euros en bonanza a 9,5 millones en época de incertidumbre, el negocio muestra una resistencia relevante.</p><ul><li>Consumo de primera necesidad (alimentación e higiene)</li><li>Servicios públicos (electricidad, agua y gas)</li><li>Sector sanitario y farmacéutico</li><li>Telecomunicaciones</li></ul><h3>El equilibrio en la construcción de la cartera</h3><p>Ninguno de los dos tipos de sector es intrínsecamente mejor que el otro. Las empresas cíclicas suelen ofrecer mayor potencial de revalorización en fases de expansión, mientras que las defensivas aportan amortiguación y continuidad a los ingresos en momentos difíciles. Combinar ambos enfoques ayuda a moderar la volatilidad general de las inversiones a largo plazo.</p><p><strong>Idea clave:</strong> Combinar sectores cíclicos y defensivos permite construir una cartera diversificada y preparada para cualquier fase económica.</p>"
+      },
+      "en": {
+        "title": "Balancing Your Portfolio: Defensive vs. Cyclical Sectors",
+        "summary": "Understand how different stock market sectors respond to economic cycles and learn how to balance your investment strategy.",
+        "takeaway": "Blending defensive and cyclical sectors helps create a well-diversified portfolio prepared for any phase of the economic cycle.",
+        "sections": [
+          {
+            "heading": "Understanding the Economic Cycle",
+            "paragraphs": [
+              "Economies naturally fluctuate between periods of expansion and slowdown. Companies across different industries do not react equally to these broad economic shifts. Recognizing how various business models behave throughout these cycles is essential for building a resilient investment strategy."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Cyclical Sectors: Riding the Waves of Expansion",
+            "paragraphs": [
+              "Cyclical sectors are tied directly to consumer confidence and business spending. When the economy is booming, demand for non-essential goods and services rises significantly.",
+              "Consider Company A, an automobile manufacturer. During strong economic times, it sells 100,000 cars at an average price of 20,000 dollars. During a slowdown, households often delay purchasing new vehicles, causing sales to drop to 50,000 units. Its corporate earnings fluctuate noticeably alongside the broader environment."
+            ],
+            "bullets": [
+              "Consumer discretionary (automotive, travel, and leisure)",
+              "Industrials and machinery",
+              "Basic materials and construction",
+              "Financial services"
+            ]
+          },
+          {
+            "heading": "Defensive Sectors: Anchors of Stability",
+            "paragraphs": [
+              "Defensive sectors provide essential products and services that consumers require regardless of economic conditions. Electricity, basic household items, and healthcare remain in demand even during uncertain financial periods.",
+              "Take Company B, a grocery store operator. Whether the economy grows or contracts, a average household allocates around 300 dollars per month for essential groceries. If company revenue shifts slightly from 10 million dollars to 9.5 million dollars during a slowdown, it demonstrates substantial operational stability."
+            ],
+            "bullets": [
+              "Consumer staples (food and personal care)",
+              "Utilities (electricity, water, and gas)",
+              "Healthcare and pharmaceuticals",
+              "Telecommunications"
+            ]
+          },
+          {
+            "heading": "Finding Balance for Long-Term Resilience",
+            "paragraphs": [
+              "Neither category is strictly superior to the other. Cyclical businesses often present stronger growth prospects during economic expansions, whereas defensive companies help cushion a portfolio against broader downturns. Thoughtful diversification across both categories helps smooth out portfolio volatility over time."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 277,
+        "html": "<h3>Understanding the Economic Cycle</h3><p>Economies naturally fluctuate between periods of expansion and slowdown. Companies across different industries do not react equally to these broad economic shifts. Recognizing how various business models behave throughout these cycles is essential for building a resilient investment strategy.</p><h3>Cyclical Sectors: Riding the Waves of Expansion</h3><p>Cyclical sectors are tied directly to consumer confidence and business spending. When the economy is booming, demand for non-essential goods and services rises significantly.</p><p>Consider Company A, an automobile manufacturer. During strong economic times, it sells 100,000 cars at an average price of 20,000 dollars. During a slowdown, households often delay purchasing new vehicles, causing sales to drop to 50,000 units. Its corporate earnings fluctuate noticeably alongside the broader environment.</p><ul><li>Consumer discretionary (automotive, travel, and leisure)</li><li>Industrials and machinery</li><li>Basic materials and construction</li><li>Financial services</li></ul><h3>Defensive Sectors: Anchors of Stability</h3><p>Defensive sectors provide essential products and services that consumers require regardless of economic conditions. Electricity, basic household items, and healthcare remain in demand even during uncertain financial periods.</p><p>Take Company B, a grocery store operator. Whether the economy grows or contracts, a average household allocates around 300 dollars per month for essential groceries. If company revenue shifts slightly from 10 million dollars to 9.5 million dollars during a slowdown, it demonstrates substantial operational stability.</p><ul><li>Consumer staples (food and personal care)</li><li>Utilities (electricity, water, and gas)</li><li>Healthcare and pharmaceuticals</li><li>Telecommunications</li></ul><h3>Finding Balance for Long-Term Resilience</h3><p>Neither category is strictly superior to the other. Cyclical businesses often present stronger growth prospects during economic expansions, whereas defensive companies help cushion a portfolio against broader downturns. Thoughtful diversification across both categories helps smooth out portfolio volatility over time.</p><p><strong>Key takeaway:</strong> Blending defensive and cyclical sectors helps create a well-diversified portfolio prepared for any phase of the economic cycle.</p>"
+      }
+    },
     {
       "slug": "la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch",
       "date": "2026-12-07",
