@@ -67,7 +67,7 @@ CSS = """*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#f3efe6;
 a{color:#e2c27d}header{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,4vw,60px);border-bottom:1px solid rgba(201,164,92,.3);flex-wrap:wrap}
 header .brand{display:flex;align-items:center;gap:10px;color:#f3efe6;text-decoration:none;font:700 20px Georgia,serif}header .brand img{width:38px;height:38px;border-radius:50%}
 header nav{margin-left:auto;display:flex;gap:18px;font-size:14px;flex-wrap:wrap}header nav a{color:#c8c1b3;text-decoration:none}
-main{max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,70px) clamp(16px,6vw,60px)}
+main{box-sizing:border-box;width:100%;max-width:none;margin:0 auto;padding:clamp(28px,5vw,70px) clamp(16px,6vw,60px)}p,li{max-width:110ch}
 h1{font:700 clamp(28px,4vw,46px)/1.15 Georgia,serif;margin:0 0 10px;color:#fff}.lead{color:#ddd5c4;margin:0 0 20px}
 .toc{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 10px}.toc a{border:1px solid #c9a45c;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:15px}
 section{border-top:1px solid rgba(201,164,92,.25);padding:22px 0}h2{font:700 clamp(22px,2vw,28px) Georgia,serif;color:#c9a45c;margin:0 0 8px}

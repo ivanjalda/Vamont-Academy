@@ -6,7 +6,7 @@ a{color:var(--gold2);text-decoration:none}img{max-width:100%;display:block}
 .mark{width:34px;height:34px;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:700 18px var(--serif)}
 #nav{display:flex;gap:16px;flex-wrap:wrap;flex:1}#nav a{color:var(--mut);font-size:14px;text-transform:uppercase;letter-spacing:1px}#nav a:hover{color:var(--gold2)}
 .lang button{background:none;border:1px solid var(--line);color:var(--mut);padding:4px 9px;cursor:pointer}.lang button.on{border-color:var(--gold);color:var(--gold)}
-main{max-width:1180px;margin:0 auto;padding:20px}
+main{box-sizing:border-box;width:100%;max-width:none;margin:0 auto;padding:20px;padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px)}
 .hero{text-align:center;padding:60px 10px 40px}.hero h1{font:600 clamp(30px,5vw,50px)/1.15 var(--serif);margin:0 0 14px}.hero p{color:var(--mut);max-width:640px;margin:0 auto 26px}
 .btn{display:inline-block;background:var(--gold);color:#111;padding:12px 24px;font-weight:600;letter-spacing:.5px;border:1px solid var(--gold);margin:4px 0}.btn:hover{background:var(--gold2)}
 .btn.ghost{background:none;color:var(--gold2)}.btn.off{background:#26324d;border-color:#26324d;color:var(--mut)}
