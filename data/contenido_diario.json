@@ -14,7 +14,8 @@
     "2026-12-07-13",
     "2026-12-08-13",
     "2026-12-08-20",
-    "2026-12-09-13"
+    "2026-12-09-13",
+    "2026-12-09-20"
   ],
   "lessons": [
     13,
@@ -22,7 +23,8 @@
     7,
     4,
     9,
-    3
+    3,
+    22
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -210,9 +212,31 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-09-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-09-20",
+      "slot": "2026-12-09-20",
+      "kind": "leccion",
+      "caption": "Diversificación real · Activos que se mueven distinto\nRay Dalio combina activos que reaccionan de forma diferente a cada entorno económico. Equilibrio antes que apuestas.\n\nEN · Assets that move differently: Ray Dalio combines assets that react differently to each economic environment. Balance before bets.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796852483.5709026,
+      "key": "leccion:22",
+      "summary": "Lección del día: Diversificación real",
+      "urls": {
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-09-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-09-20-leccion.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 27,
+      "publish_at": 1796859691.8599243
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -237,6 +261,12 @@
       "ts": 1796828417.8028336,
       "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version+the-abcs-of-the-digital-stock-market-english-version",
       "hash": "3d4200ef44820240"
+    },
+    {
+      "id": "2026-12-09-20",
+      "ts": 1796852489.034269,
+      "key": "leccion:22",
+      "hash": "085c9e04b8c448f8"
     }
   ]
 }
