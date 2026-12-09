@@ -11,7 +11,8 @@ Revisa cada día que todo esté bien y te avisa por Telegram SOLO de lo que fall
   • que el catálogo para Google/Pinterest/Bing (feeds/catalogo.xml) esté bien hecho;
   • que el mapa del sitio (sitemap.xml) y la portada (index.html) estén bien;
   • que los motores de GitHub (Actions) no hayan fallado y que el de redes haya funcionado en las últimas 26 h;
-  • que ninguna publicación revisada lleve más de 6 h esperando (deberían salir solas a las 2 h).
+  • que ninguna publicación revisada lleve más de 6 h esperando (deberían salir solas a las 2 h);
+  • auditoría de redes: turnos de los últimos 3 días sin publicar y redes que fallan una y otra vez.
 No cambia nada de la web: solo revisa e informa. El último informe queda en data/mantenimiento.json.
 Uso: python scripts/mantenimiento.py            (todo)
      python scripts/mantenimiento.py --sin-red   (solo lo que no necesita Internet)
@@ -25,7 +26,8 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import NOW, ROOT, TODAY, env, load_json, notify, request, save_json  # noqa: E402
@@ -195,6 +197,38 @@ def check_pending(problems, ok):
     ok.append("publicaciones pendientes revisadas")
 
 
+def check_social(problems, ok):
+    """Auditoría de lo publicado fuera: turnos de redes sin publicar y redes que fallan una y otra vez."""
+    st = load_json("contenido_diario.json", {})
+    done = set(st.get("done", []) or [])
+    waiting = {it.get("slot") for it in st.get("pending", []) or []}
+    madrid = NOW.astimezone(ZoneInfo("Europe/Madrid"))
+    first = min((s[:10] for s in done if re.match(r"^\d{4}-\d{2}-\d{2}-\d{2}$", s)), default=None)
+    missing = []
+    for back in range(3, 0, -1):                      # los 3 días completos anteriores
+        day = (madrid - timedelta(days=back)).strftime("%Y-%m-%d")
+        if first and day < first:
+            continue
+        for hour in (13, 20):
+            slot = f"{day}-{hour}"
+            if slot not in done and slot not in waiting:
+                missing.append(f"{day} a las {hour}:00")
+    if missing:
+        problems.append(f"Redes: {len(missing)} turnos sin publicar en los últimos 3 días: " + ", ".join(missing))
+    log_items = [x for x in (st.get("log", []) or []) if x.get("decision") not in (None, "", "cancelada")][-6:]
+    fails = {}
+    for x in log_items:
+        for net in ("instagram", "facebook", "threads", "tiktok"):
+            err = x.get(f"{net}_error")
+            if err:
+                fails.setdefault(net, []).append(f"{x.get('slot')}: {str(err)[:90]}")
+    for net, errs in fails.items():
+        if len(errs) >= 2:
+            problems.append(f"Redes: {net.capitalize()} falló en {len(errs)} de las últimas {len(log_items)} publicaciones:\n   - "
+                            + "\n   - ".join(errs[:3]))
+    ok.append(f"redes: turnos de 3 días y últimas {len(log_items)} publicaciones revisadas")
+
+
 # ------------------------------------------------------------------ comprobaciones con Internet
 def check_live(cat, problems, ok):
     urls = [f"{SITE}/", f"{SITE}/data/catalog.json", f"{SITE}/data/muestras.json", f"{SITE}/feeds/catalogo.xml", f"{SITE}/sitemap.xml"]
@@ -268,7 +302,8 @@ def main():
     problems, ok = [], []
     cat = load_json("catalog.json", {"products": []})
     for fn in (lambda: check_catalog(cat, problems, ok), lambda: check_feed(problems, ok), lambda: check_sitemap(problems, ok),
-               lambda: check_index(problems, ok), lambda: check_pending(problems, ok)):
+               lambda: check_index(problems, ok), lambda: check_pending(problems, ok),
+               lambda: check_social(problems, ok)):
         try:
             fn()
         except Exception as e:

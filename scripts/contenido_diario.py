@@ -261,7 +261,7 @@ def tiktok_title(text):
 
 
 # ------------------------------------------------------------------ Meta (Instagram + Facebook)
-def meta_publish(kind, media_path, cap):
+def meta_publish(kind, media_path, cap, public_url=None):
     token = env("META_PAGE_TOKEN")
     if not token:
         return {"meta": "sin llave META_PAGE_TOKEN"}
@@ -318,6 +318,19 @@ def meta_publish(kind, media_path, cap):
             res["instagram_error"] = e.read().decode()[:250]
         except Exception as e:
             res["instagram_error"] = str(e)[:250]
+        if res.get("instagram_error") and public_url:
+            # segundo intento: que Instagram descargue el vídeo de su dirección pública
+            try:
+                c = mp.api(f"{ig}/media", {"media_type": "REELS", "video_url": public_url, "caption": cap,
+                                           "share_to_feed": "true", "access_token": token})
+                _wait_ig(mp, c["id"], token, tries=60, pause=10)
+                res["instagram"] = mp.api(f"{ig}/media_publish", {"creation_id": c["id"], "access_token": token}).get("id")
+                res["instagram_nota"] = "salió al segundo intento (desde la dirección pública)"
+                res.pop("instagram_error", None)
+            except urllib.error.HTTPError as e:
+                res["instagram_error"] += " · 2º intento: " + e.read().decode()[:150]
+            except Exception as e:
+                res["instagram_error"] += " · 2º intento: " + str(e)[:150]
     return _meta_links(mp, res, token)
 
 
@@ -822,7 +835,7 @@ def publish_item(item, state):
             res.update(tiktok_publish(video, tiktok_title(cap), state))
         else:
             video = fetch(item["urls"]["video"], os.path.join(tmp, "valmont.mp4"), item.get("local", {}).get("video"))
-            res.update(meta_publish("video", video, cap))
+            res.update(meta_publish("video", video, cap, item["urls"].get("video")))
             res.update(threads_publish("video", item["urls"]["video"], threads_text(cap)))
             res.update(tiktok_publish(video, tiktok_title(cap), state))
     except Exception as e:
@@ -905,6 +918,9 @@ def current_slot(now_utc):
     if 3 < madrid.month < 10 or (madrid.month == 3 and madrid.day >= 29) or (madrid.month == 10 and madrid.day < 25):
         madrid = now_utc + timedelta(hours=2)  # horario de verano aproximado
     passed = [(f"{madrid:%Y-%m-%d}-{h}", SLOTS_MADRID[h]) for h in sorted(SLOTS_MADRID) if h <= madrid.hour]
+    if madrid.hour < 6:   # si no hubo vuelta antes de medianoche, recupera los turnos de la noche de ayer
+        ayer = madrid - timedelta(days=1)
+        passed = [(f"{ayer:%Y-%m-%d}-{h}", SLOTS_MADRID[h]) for h in sorted(SLOTS_MADRID) if h >= 20] + passed
     return passed, madrid
 
 
