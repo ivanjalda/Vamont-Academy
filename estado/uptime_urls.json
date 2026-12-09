@@ -1,13 +1,8 @@
 {
- "estado": "aviso",
- "resumen": "6/7 direcciones responden 200 · fallan: https://valmontco.com/esparta/",
- "detalle": [
-  [
-   "https://valmontco.com/esparta/",
-   "HTTP Error 404: Not Found"
-  ]
- ],
- "segundos": 1.0,
+ "estado": "ok",
+ "resumen": "7/7 direcciones responden 200",
+ "detalle": [],
+ "segundos": 1.1,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "uptime_urls",

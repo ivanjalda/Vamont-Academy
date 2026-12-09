@@ -4,7 +4,7 @@
   "Aprobar flujo de carrito abandonado en Brevo"
  ],
  "estado": "ok",
- "segundos": 40.1,
+ "segundos": 0.3,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "email_recuperacion",

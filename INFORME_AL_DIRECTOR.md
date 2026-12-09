@@ -3,9 +3,9 @@
 Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Producto y Contenido). Firmado: — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 60 de 60 (ok 53 · avisos 7 · errores 0) en 40 s.
+- Motores nuevos ejecutados hoy: 60 de 60 (ok 54 · avisos 6 · errores 0) en 1 s.
 - Total del equipo: 86 motores reales (26 existentes + 60 nuevos).
-- Cambios aplicados hoy en la web: 0 · propuestas listas: 26.
+- Cambios aplicados hoy en la web: 1 · propuestas listas: 26.
 
 ## Ventas y captación de clientes
 - **afiliados_socios**: 7 tipos de socio objetivo con plantilla de contacto
@@ -52,7 +52,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - email_bienvenida: Revisar y cargar la secuencia en Brevo (automatización «alta de suscriptor»)
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
-- Nada nuevo hoy.
+- `MOTORES.md`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_socios.md`
@@ -88,7 +88,6 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - contenido_delgado (aviso): 20 páginas con menos de 180 palabras (la más corta: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html)
 - claims_cumplimiento (aviso): 101 archivos revisados · 2 con frases que parecen promesa de ganancias
 - peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)
-- uptime_urls (aviso): 6/7 direcciones responden 200 · fallan: https://valmontco.com/esparta/
 - actions_salud (aviso): 60 ejecuciones recientes · 2 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web), Motor de suscriptores (diario, en seco hasta tener almacén)
 
 ## Necesita al dueño
@@ -100,7 +99,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)
 - Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
-- Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
 - Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)
+- Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
 
 — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda

@@ -1,12 +1,13 @@
 {
  "fecha": "2026-12-09",
  "motores_hoy": 60,
- "ok": 53,
- "avisos": 7,
+ "ok": 54,
+ "avisos": 6,
  "errores": 0,
- "segundos": 40.4,
+ "segundos": 1.5,
  "aplicados": [
-  "INFORME_AL_DIRECTOR.md"
+  "INFORME_AL_DIRECTOR.md",
+  "MOTORES.md"
  ],
  "propuestas": [
   "propuestas/afiliados_socios.md",
@@ -36,5 +37,8 @@
   "propuestas/tiktok_ganchos.md",
   "propuestas/youtube_guiones.md"
  ],
- "ia": {}
+ "ia": {
+  "claves_disponibles": 1,
+  "gemini_http_429": 24
+ }
 }

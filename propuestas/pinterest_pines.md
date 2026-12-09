@@ -15,7 +15,7 @@ _(redacción: plantilla con datos reales)_
 ## El ABC del mercado de valores (edición en español)
 _(redacción: plantilla con datos reales)_
 
-**Pin:** Qué es un ETF, en 30 segundos
+**Pin:** Por qué el interés compuesto necesita tiempo, no suerte
 **Descripción:** La Arquitectura Definitiva para el Inversor Global: Paso a Paso (en español) ¿Quiere aprender a invertir en el mercado de valores pero se siente abrumado por Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
 **Enlace:** https://valmontco.com/p/el-abc-de-la-bolsa/
@@ -24,7 +24,7 @@ _(redacción: plantilla con datos reales)_
 ## El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en españ
 _(redacción: plantilla con datos reales)_
 
-**Pin:** Qué es un ETF, en 30 segundos
+**Pin:** 3 errores que cometí al leer un balance (y cómo evitarlos)
 **Descripción:** El Estándar de Oro en la Protección del Legado La inflación no es simplemente una estadística económica; es la erosión silenciosa de su arduo trabajo y de su Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
 **Enlace:** https://valmontco.com/p/protect-yourself-against-inflation-spanish-version/

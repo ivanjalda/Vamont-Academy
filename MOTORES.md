@@ -58,7 +58,7 @@ Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a cliente
 | 48 | pares_idioma | Responsable de Producto | Comprueba que cada obra tenga su edición en español y en inglés enlazada y con el mismo contenido | catálogo + data/textos.json | diaria |  | ok |
 | 49 | precios_coherencia | Responsable de Producto | Compara precios entre ediciones ES/EN y por tipo; SOLO propone, nunca cambia ningún precio | catálogo | diaria | sí | ok |
 | 50 | redes_calidad | Responsable de Redes | Aplica el filtro de calidad de redes (fotos reales con logo, sin renders planos ni recortes feos) a las piezas listas para publicar | data/redes_calidad.json + piezas | diaria | sí | ok |
-| 51 | uptime_urls | Ingeniería Web | Comprueba que la portada, las fichas, los hubs y la Zona Esparta respondan 200 desde internet | valmontco.com | diaria |  | aviso |
+| 51 | uptime_urls | Ingeniería Web | Comprueba que la portada, las fichas, los hubs y la Zona Esparta respondan 200 desde internet | valmontco.com | diaria |  | ok |
 | 52 | actions_salud | Ingeniería Web | Lee las últimas ejecuciones de GitHub Actions de este repo y avisa de las que fallaron en las últimas 24 h | GitHub API | diaria |  | aviso |
 | 53 | cambios_catalogo | Responsable de Producto | Guarda una huella del catálogo cada día y avisa si cambian precios, títulos o enlaces de pago (detecta cambios inesperados) | data/catalog.json | diaria |  | ok |
 | 54 | articulos_frescura | Editor jefe | Mide cuántos días hace del último artículo y qué artículos llevan más de 90 días sin actualizar (candidatos a refrescar) | data/articulos.json | diaria |  | ok |
