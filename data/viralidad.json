@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-08T16:55:53Z",
- "modo": "real",
- "motivo": "",
+ "actualizado": "2026-12-09T19:09:53Z",
+ "modo": "seco",
+ "motivo": "No se pudo leer Instagram (HTTPError); revisar el token. No se inventa nada.",
  "publicaciones_medidas": 0,
  "clics": null,
  "nota_clics": "Los clics se medirán con la analítica propia con consentimiento cuando esté activa.",
