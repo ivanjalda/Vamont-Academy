@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "time": "2026-12-09 04:51 UTC",
+  "time": "2026-12-09 10:51 UTC",
   "problems": [
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-07 a las 20:00",
     "Redes: Instagram falló en 4 de las últimas 6 publicaciones:\n   - 2026-12-05-20: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error\n   - 2026-12-06-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
@@ -14,7 +14,8 @@
     "publicaciones pendientes revisadas",
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
-    "motores de GitHub: 11 revisados"
+    "motores de GitHub: 11 revisados",
+    "enlaces: 63 páginas y 137 direcciones internas comprobadas"
   ],
   "notified": "2026-12-09",
   "notified_problems": [
