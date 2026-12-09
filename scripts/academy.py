@@ -23,6 +23,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, ROOT, TODAY, env, load_json, notify, request, save_json, slug, stripe  # noqa: E402
+import legal_pages  # noqa: E402
 
 CFG = load_json("config.json", {})
 SITE = CFG.get("site_url", "https://valmontco.com").rstrip("/")
@@ -324,7 +325,7 @@ def page_html(p):
 <main><div class="gal">{gal or '<img src="/assets/og.jpg" alt="Valmont &amp; Co.">'}</div>
 <div class="info"><span class="tag">{e(kind)} · {"ES" if p["kind"] == "course" else lang.upper()}</span><h1>{title}</h1>{price}{act}
 <div class="body">{p.get("body", "")}</div><p class="muted">{tx["disc"]}</p></div></main>
-<footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@valmontco.com">info@valmontco.com</a> · +1 505 437 5675</p></footer>
+<footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@valmontco.com">info@valmontco.com</a> · +1 505 437 5675</p>{legal_pages.footer_links(lang)}</footer>
 </body></html>
 """
 
@@ -419,6 +420,10 @@ def build_site(db):
         urls += guias_seo.build({p["id"]: p for p in visible}, SITE)
     except Exception as ex:  # noqa: BLE001
         log(f"Páginas de búsqueda: no se generaron ({ex})")
+    try:  # páginas legales visibles /legal/ y /legal/en/
+        urls += legal_pages.build()
+    except Exception as ex:  # noqa: BLE001
+        log(f"Páginas legales: no se generaron ({ex})")
     arts = load_json("articulos.json", {"articulos": []}).get("articulos", [])  # artículos del día (web_diaria.py)
     art_urls = [(f"{SITE}/articulos/", TODAY)] if arts else []
     for a in arts:
