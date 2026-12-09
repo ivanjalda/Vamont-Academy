@@ -1,0 +1,13 @@
+{
+ "solo_inyectar": true,
+ "marca": "assets/chat.js",
+ "tag": "<script src=\"/assets/chat.js\" defer></script>",
+ "excluir": [
+  "cart.html"
+ ],
+ "no_inyectar": [],
+ "cfg": {
+  "name": "Valmont",
+  "brand": "Valmont & Co."
+ }
+}
