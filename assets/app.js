@@ -234,6 +234,9 @@
   }
   function dayStrip() {
     var a = ART[0], p = DEST.id ? byId(DEST.id) : null, out = "";
+    /* El destacado sale en la edición del visitante (o la elegida en «Edición»): si es de otro idioma y tiene pareja, se enseña la pareja */
+    var wantEd = ED === "auto" ? L : ED;
+    if (p && wantEd !== "all" && p.kind !== "course" && p.lang !== wantEd && p.pair) { var tw = byId(p.pair); if (tw && tw.pay_url && tw.price_usd > 0) p = tw; }
     if (a) { var v = artV(a); out += '<a class="day-box" href="#/a/' + esc(a.slug) + '"><span class="tag">' + t("artDay") + '</span><h3>' + esc(v.title) + '</h3><p>' + esc(v.summary) + '</p><span class="price">' + t("readArt") + ' →</span></a>'; }
     if (p) out += '<a class="day-box day-p" href="#/p/' + esc(p.id) + '">' + (p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '') +
       '<div><span class="tag">' + t("featDay") + '</span><h3>' + esc(p.title) + '</h3><span class="price">' + (p.price_usd > 0 ? money(p.price_usd) + ' · ' : '') + t("seeProd") + ' →</span></div></a>';

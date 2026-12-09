@@ -11,7 +11,11 @@
     "nexus": "https://nexusterminalalerts.com/espacio.html",
     "equity": "https://equityintrinsic.com/"
   },
-  "products": {},
+  "products": {
+    "real-estate-guide-to-the-stock-market-english-version-digital": {
+      "kind": "book"
+    }
+  },
   "_nota": "valmontco.com apunta a GitHub Pages. La copia desde Shopify usa la dirección myshopify; cuando la tienda se cierre, la web sigue con lo ya copiado.",
   "temas_redes_semana": {
     "from": "2026-12-07",
