@@ -160,6 +160,8 @@ class Ctx:
                 return None
             self._ia_llamadas += 1
         sistema = (system or "") + " " + self.p["REGLAS_IA"]
+        claves = [k for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3", "GROQ_API_KEY", "OPENROUTER_API_KEY", "CLOUDFLARE_API_TOKEN") if env(k)]
+        self.ia_proveedor["claves_disponibles"] = len(claves)
         for fn in (self._gemini, self._groq, self._openrouter, self._cloudflare):
             try:
                 t = fn(prompt, sistema, max_tokens)
@@ -189,9 +191,11 @@ class Ctx:
                                     "generationConfig": {"maxOutputTokens": mt, "temperature": 0.6}}, {})
                     return r["candidates"][0]["content"]["parts"][0]["text"]
                 except urllib.error.HTTPError as e:
+                    self.ia_proveedor["gemini_http_" + str(e.code)] = self.ia_proveedor.get("gemini_http_" + str(e.code), 0) + 1
                     if e.code in (429, 403):
                         break  # esa clave sin cupo: probar la siguiente
-                except Exception:  # noqa: BLE001
+                except Exception as e:  # noqa: BLE001
+                    self.ia_proveedor["gemini_error"] = limpiar(str(e))[:60]
                     continue
         return None
 
