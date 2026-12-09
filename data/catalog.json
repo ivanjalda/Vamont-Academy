@@ -437,6 +437,33 @@
       ]
     },
     {
+      "id": "real-estate-guide-to-the-stock-market-english-version-digital",
+      "title": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
+      "kind": "book",
+      "lang": "en",
+      "price_usd": 5.99,
+      "compare_usd": 22.97,
+      "body": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
+      "images": [
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.png",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.png",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-2.png"
+      ],
+      "pay_url": "https://buy.stripe.com/cNi9AUcnq12c3Ui22a1gZ12",
+      "amazon_url": null,
+      "free_url": null,
+      "sales": null,
+      "title_en": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
+      "body_en": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
+      "title_es": "Valmont Equity Estate: Invertir en inmuebles desde la bolsa (edición en inglés)",
+      "pair": "guide-to-real-estate-on-the-stock-market",
+      "images_web": [
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.webp",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.webp",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-2.webp"
+      ]
+    },
+    {
       "id": "real-estate-courses-on-the-stock-market-in-spanish",
       "title": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español)",
       "kind": "course",
@@ -508,33 +535,6 @@
       "images_web": [
         "assets/img/learn-about-the-stock-market-course-in-spanish-0.webp",
         "assets/img/learn-about-the-stock-market-course-in-spanish-1.webp"
-      ]
-    },
-    {
-      "id": "real-estate-guide-to-the-stock-market-english-version-digital",
-      "title": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
-      "kind": "book",
-      "lang": "en",
-      "price_usd": 5.99,
-      "compare_usd": 22.97,
-      "body": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
-      "images": [
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.png",
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.png",
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-2.png"
-      ],
-      "pay_url": "https://buy.stripe.com/cNi9AUcnq12c3Ui22a1gZ12",
-      "amazon_url": null,
-      "free_url": null,
-      "sales": null,
-      "title_en": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
-      "body_en": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
-      "title_es": "Valmont Equity Estate: Invertir en inmuebles desde la bolsa (edición en inglés)",
-      "pair": "guide-to-real-estate-on-the-stock-market",
-      "images_web": [
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.webp",
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.webp",
-        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-2.webp"
       ]
     },
     {
