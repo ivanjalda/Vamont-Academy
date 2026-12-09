@@ -309,7 +309,7 @@
     $("app").innerHTML = html;
     if (window.VMSchool) window.VMSchool.mount(L);
     $("nav").innerHTML = t("nav").map(function (n) { return '<a href="' + n[0] + '">' + n[1] + '</a>'; }).join("");
-    $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="#/l/' + k + '">' + t(k) + '</a>'; }).join(" · ") +
+    $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="' + (L === "en" ? "/legal/en/#" : "/legal/#") + k + '">' + t(k) + '</a>'; }).join(" · ") +
       '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p><a href="https://www.instagram.com/valmont.investments/" target="_blank" rel="noopener">Instagram @valmont.investments</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
     document.documentElement.lang = L;
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });

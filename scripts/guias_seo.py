@@ -10,6 +10,7 @@ import json
 import os
 
 from common import ROOT, TODAY, load_json
+import legal_pages
 
 DIRS = {"en": "learn", "es": "aprende"}
 TX = {
@@ -71,7 +72,7 @@ def _header(lang, site, other_url):
 
 def _footer(lang):
     return (f'<footer><p>{TX[lang]["disc"]}</p><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · '
-            f'info@valmontco.com · +1 505 437 5675</p></footer><script src="/assets/chat.js" defer></script></body></html>\n')
+            f'info@valmontco.com · +1 505 437 5675</p>' + legal_pages.footer_links(lang) + '</footer><script src="/assets/chat.js" defer></script></body></html>\n')
 
 
 def _title(p, tx, lang):
