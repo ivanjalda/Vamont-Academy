@@ -1,0 +1,666 @@
+{
+ "fecha": "2026-12-09",
+ "ventana": 30,
+ "motores": {
+  "accesibilidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d68f300efb",
+    "v": 0,
+    "r": "2 fallos básicos en 97 páginas: {'sin lang': 1, 'sin viewport': 1, 'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   }
+  ],
+  "actions_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 1.2,
+    "a": 1,
+    "h": "dbf0ea99de",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 2 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web), Motor de suscriptores (diario, en seco has"
+   }
+  ],
+  "afiliados_socios": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 2,
+    "h": "3a84f5800d",
+    "v": 1,
+    "r": "7 tipos de socio objetivo con plantilla de contacto"
+   }
+  ],
+  "alt_imagenes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "263a7f8d91",
+    "v": 0,
+    "r": "0 imágenes sin alt arregladas en 0 páginas de contenido · quedan 0 en páginas generadas por otros motores"
+   }
+  ],
+  "amazon_kdp": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "8a5fb21078",
+    "v": 1,
+    "r": "2 fichas KDP redactadas esta semana"
+   }
+  ],
+  "articulos_frescura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "82699358f0",
+    "v": 0,
+    "r": "7 artículos · el último hace 0 días · 0 con más de 90 días (a refrescar)"
+   }
+  ],
+  "articulos_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "cbfe5c732c",
+    "v": 0,
+    "r": "7 artículos · 0 sin una de las dos versiones publicadas"
+   }
+  ],
+  "bundles_precios": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "db0345b59a",
+    "v": 1,
+    "r": "Paquetes propuestos por idioma (propuestas/bundles_precios.md); sin cambios de precio"
+   }
+  ],
+  "calendario_estacional": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "e83a808a23",
+    "v": 1,
+    "r": "Calendario de 7 campañas; próxima: Black Friday: solo si el dueño aprueba una oferta de entrada"
+   }
+  ],
+  "cambios_catalogo": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "c77b5dc15e",
+    "v": 0,
+    "r": "Catálogo: 23 productos · 0 con precio/título/enlace cambiado · 0 nuevos · 0 desaparecidos"
+   }
+  ],
+  "catalogo_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8bb58280af",
+    "v": 0,
+    "r": "23 fichas revisadas · 0 con problemas"
+   }
+  ],
+  "claims_cumplimiento": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.2,
+    "a": 1,
+    "h": "c9de061371",
+    "v": 0,
+    "r": "101 archivos revisados · 2 con frases que parecen promesa de ganancias"
+   }
+  ],
+  "cobertura_legal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ddcf42be26",
+    "v": 0,
+    "r": "Páginas legales presentes · 0 páginas de contenido sin enlace legal en el pie"
+   }
+  ],
+  "competencia_posicion": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 3,
+    "h": "51291767ec",
+    "v": 1,
+    "r": "4 competidores · brechas frente a ellos: plan_anual, opiniones, prueba_gratis, cancela"
+   }
+  ],
+  "contenido_delgado": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "3c72d83ea1",
+    "v": 0,
+    "r": "20 páginas con menos de 180 palabras (la más corta: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-in"
+   }
+  ],
+  "cro_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7b51dbb8d2",
+    "v": 0,
+    "r": "23 fichas puntuadas · media 6.6/10 · peores: subscription-of-a-group-of-s, trading-group-subscription-1"
+   }
+  ],
+  "cross_sell": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "c98b8e5989",
+    "v": 1,
+    "r": "Venta cruzada definida para 23 productos (data/cross_sell.json, la usan fichas y correos)"
+   }
+  ],
+  "cta_variantes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.4,
+    "a": 1,
+    "h": "a2451c4e1f",
+    "v": 1,
+    "r": "3 fichas con variantes de CTA propuestas"
+   }
+  ],
+  "disclaimers": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "6177d67a8a",
+    "v": 0,
+    "r": "0 páginas de contenido sin aviso legal de inversión"
+   }
+  ],
+  "email_bienvenida": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.4,
+    "a": 2,
+    "h": "dc23a7b339",
+    "v": 1,
+    "r": "Secuencias de bienvenida ES/EN redactadas; se envían solo cuando el dueño las active en Brevo"
+   }
+  ],
+  "email_marca": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "e34514fa94",
+    "v": 0,
+    "r": "Correos visibles: {'info@valmontco.com': 144, 'info@valmontco.com.': 2} · personales en páginas: 0 · config.json contact_email ok"
+   }
+  ],
+  "email_recuperacion": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 2,
+    "h": "97fc6a8c3c",
+    "v": 1,
+    "r": "3 flujos de recuperación redactados (carrito, dudas, reactivación); no se envía nada sin aprobación"
+   }
+  ],
+  "embudo_gratis_pago": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "cbfb8a3d47",
+    "v": 1,
+    "r": "Embudo mapeado: 17 productos de pago, huecos: cursos en inglés (subtítulos EN ya los prepara el motor de subtítulos)"
+   }
+  ],
+  "encabezados": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "cd2a2e85b8",
+    "v": 0,
+    "r": "31 páginas con problemas de encabezados de 97"
+   }
+  ],
+  "enlaces_internos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "28da26f437",
+    "v": 1,
+    "r": "Enlaces internos calculados para 23 productos (las fichas /p/ los muestran como «Sigue aprendiendo»)"
+   }
+  ],
+  "enlaces_rotos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "d6e9001666",
+    "v": 0,
+    "r": "941 enlaces internos revisados · 0 destinos rotos"
+   }
+  ],
+  "esparta_calendario": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "b5b7cfd674",
+    "v": 1,
+    "r": "3 piezas de Zona Esparta propuestas para la semana (pasan por «No publicar»)"
+   }
+  ],
+  "esparta_calidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "0dfebd6233",
+    "v": 0,
+    "r": "16 páginas de Zona Esparta revisadas · 0 problemas"
+   }
+  ],
+  "esparta_cursos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "3820c60861",
+    "v": 1,
+    "r": "3 cursos/guías con ficha de venta y propuesta de precio (en preparación, sin publicar)"
+   }
+  ],
+  "esparta_opiniones": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7ddf8e7725",
+    "v": 1,
+    "r": "0 opiniones reales válidas, 0 descartadas; no se publica ni se crea ninguna sin permiso"
+   }
+  ],
+  "esparta_web": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "19c9c65849",
+    "v": 1,
+    "r": "Zona Esparta publicada: 16 páginas ES/EN (0 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación"
+   }
+  ],
+  "faq_productos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "5cde581d35",
+    "v": 1,
+    "r": "FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)"
+   }
+  ],
+  "glosario_bolsa": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "aa7ccc979f",
+    "v": 1,
+    "r": "Glosario bilingüe publicado: 34 términos por idioma"
+   }
+  ],
+  "hispanos_eeuu": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "9eba173b21",
+    "v": 1,
+    "r": "5 búsquedas hispanas objetivo (1 aún sin página)"
+   }
+  ],
+  "hreflang_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "fa00492049",
+    "v": 0,
+    "r": "97 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
+   }
+  ],
+  "hubs_tematicos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "5d63c9f6fe",
+    "v": 1,
+    "r": "14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos"
+   }
+  ],
+  "instagram_carruseles": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "ce64916c4a",
+    "v": 1,
+    "r": "2 carruseles propuestos desde artículos"
+   }
+  ],
+  "lead_magnets": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.5,
+    "a": 2,
+    "h": "c4cfdc8f0d",
+    "v": 1,
+    "r": "3 imanes propuestos esta semana (propuestas/lead_magnets.md)"
+   }
+  ],
+  "legibilidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3998d75987",
+    "v": 0,
+    "r": "36 textos analizados · frase media 15.9 palabras · 0 demasiado densos (>26)"
+   }
+  ],
+  "linkedin_hilos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "d914a51f08",
+    "v": 1,
+    "r": "2 hilos redactados"
+   }
+  ],
+  "marketplaces_borradores": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "7e77fdbb10",
+    "v": 1,
+    "r": "2 fichas de marketplace redactadas (Hotmart, Udemy)"
+   }
+  ],
+  "merchant_listo": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7704963089",
+    "v": 1,
+    "r": "Feed con 17 artículos · campos que faltan: ninguno · políticas visibles: {'devoluciones': True, 'contacto': True, 'privacidad': True}"
+   }
+  ],
+  "newsletter_semanal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "280b86501f",
+    "v": 1,
+    "r": "Boletín semanal listo con 3 artículos recientes"
+   }
+  ],
+  "pares_idioma": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "85552b58dd",
+    "v": 0,
+    "r": "3 obras de pago sin su edición pareja enlazada en el otro idioma (candidatas a traducir): 3 cursos/libros"
+   }
+  ],
+  "peso_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.3,
+    "a": 1,
+    "h": "a1916765b9",
+    "v": 0,
+    "r": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)"
+   }
+  ],
+  "pinterest_pines": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "e7f4fc75c8",
+    "v": 1,
+    "r": "3 productos con pines propuestos (aprobación por «No publicar»)"
+   }
+  ],
+  "precios_coherencia": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "d49a1ad3c0",
+    "v": 1,
+    "r": "0 parejas ES/EN con precio distinto; informe en propuestas/precios_coherencia.md (ningún precio se modifica)"
+   }
+  ],
+  "prensa_pitches": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 1,
+    "h": "8e63e1f83b",
+    "v": 1,
+    "r": "Kit de prensa renovado (ángulos + nota base)"
+   }
+  ],
+  "reddit_quora": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7e0f08aa52",
+    "v": 1,
+    "r": "2 respuestas útiles redactadas; se publican solo a mano tras revisar las normas de cada foro"
+   }
+  ],
+  "redes_calidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "7165f0fac2",
+    "v": 1,
+    "r": "Filtro de calidad activo (5 reglas) · 19 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles"
+   }
+  ],
+  "resenas_reales": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "f63185f6f3",
+    "v": 1,
+    "r": "0 opiniones reales válidas, 0 descartadas por falta de permiso/origen; nada se inventa"
+   }
+  ],
+  "schema_json": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9a065dd94f",
+    "v": 0,
+    "r": "109 bloques JSON-LD · 0 inválidos · tipos: {'Article': 46, 'FAQPage': 32, 'Product': 23, 'CollectionPage': 5, 'DefinedTermSet': 2, 'Educatio"
+   }
+  ],
+  "secretos_pii": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "f9599f8808",
+    "v": 0,
+    "r": "0 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   }
+  ],
+  "seo_brechas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "8be99e4b9c",
+    "v": 1,
+    "r": "4 búsquedas objetivo sin página propia (2 ES, 2 EN); lista priorizada en propuestas/seo_brechas.md"
+   }
+  ],
+  "sitemap_cobertura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "e308cbc44e",
+    "v": 0,
+    "r": "95 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   }
+  ],
+  "stripe_enlaces": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ada450fe2b",
+    "v": 1,
+    "r": "17 productos de pago · 0 sin enlace válido de Stripe"
+   }
+  ],
+  "tiktok_ganchos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.3,
+    "a": 1,
+    "h": "d4b47989c8",
+    "v": 1,
+    "r": "3 guiones listos"
+   }
+  ],
+  "titulos_meta": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "b398350be6",
+    "v": 0,
+    "r": "97 páginas revisadas · 78 avisos de longitud/vacíos · 0 títulos duplicados"
+   }
+  ],
+  "uptime_urls": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 1.1,
+    "a": 0,
+    "h": "b12f65fb9c",
+    "v": 0,
+    "r": "7/7 direcciones responden 200"
+   }
+  ],
+  "youtube_guiones": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "e8943eee11",
+    "v": 1,
+    "r": "Guion de YouTube del tema «ETF y fondos indexados»"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "firma": "— Equipo Bóveda · Valmont & Co.",
+ "min_motores_por_area": 3,
+ "ideas_extra": [
+  {
+   "area": "Ventas y conversión",
+   "id": "cursos_sin_inscripcion",
+   "idea": "Detectar cursos con visitas y sin inscripciones para proponer mejoras de la ficha"
+  }
+ ]
+}
