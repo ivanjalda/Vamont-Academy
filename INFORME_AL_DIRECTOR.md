@@ -3,7 +3,7 @@
 Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Producto y Contenido). Firmado: — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 60 de 60 (ok 53 · avisos 7 · errores 0) en 2 s.
+- Motores nuevos ejecutados hoy: 60 de 60 (ok 53 · avisos 7 · errores 0) en 40 s.
 - Total del equipo: 86 motores reales (26 existentes + 60 nuevos).
 - Cambios aplicados hoy en la web: 0 · propuestas listas: 26.
 
@@ -86,9 +86,9 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - titulos_meta (aviso): 97 páginas revisadas · 78 avisos de longitud/vacíos · 0 títulos duplicados
 - encabezados (aviso): 31 páginas con problemas de encabezados de 97
 - contenido_delgado (aviso): 20 páginas con menos de 180 palabras (la más corta: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html)
-- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)
 - claims_cumplimiento (aviso): 101 archivos revisados · 2 con frases que parecen promesa de ganancias
-- uptime_urls (aviso): 0/7 direcciones responden 200 · fallan: https://valmontco.com/, https://valmontco.com/sitemap.xml, https://valmontco.com/aprende/
+- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)
+- uptime_urls (aviso): 6/7 direcciones responden 200 · fallan: https://valmontco.com/esparta/
 - actions_salud (aviso): 60 ejecuciones recientes · 2 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web), Motor de suscriptores (diario, en seco hasta tener almacén)
 
 ## Necesita al dueño
@@ -96,9 +96,9 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - Zona Esparta: si hay clientes reales que quieran dar su opinión, enviarla a info@valmontco.com con permiso por escrito; solo entonces se publica.
 - Cuentas gratuitas por abrir cuando quiera vender allí: Amazon KDP, Hotmart, Gumroad, Udemy (las fichas ya están en `propuestas/`).
 - Revisar y retirar frases con promesas de rentabilidad en: p/trading-group-subscription-1-month/index.html, data/catalog.json
-- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Decidir si se crean los packs propuestos (crear el producto en Stripe lo hace el dueño)
 - Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)
+- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
 - Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
 - Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)

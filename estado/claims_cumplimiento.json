@@ -21,7 +21,7 @@
  "dueno": [
   "Revisar y retirar frases con promesas de rentabilidad en: p/trading-group-subscription-1-month/index.html, data/catalog.json"
  ],
- "segundos": 0.3,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "claims_cumplimiento",

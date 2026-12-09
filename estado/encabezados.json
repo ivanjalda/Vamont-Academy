@@ -3,11 +3,11 @@
  "resumen": "31 páginas con problemas de encabezados de 97",
  "detalle": [
   [
-   "cart.html",
+   "googleca7daaefe3656615.html",
    "H1=0"
   ],
   [
-   "googleca7daaefe3656615.html",
+   "cart.html",
    "H1=0"
   ],
   [
@@ -15,15 +15,19 @@
    "salto de nivel"
   ],
   [
-   "glossary/index.html",
-   "salto de nivel"
-  ],
-  [
    "p/learn-about-the-stock-market-course-in-spanish/index.html",
    "salto de nivel"
   ],
   [
-   "p/trading-course-in-spanish/index.html",
+   "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/el-abc-de-la-bolsa/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/get-to-know-the-stock-market-spanish-version/index.html",
    "salto de nivel"
   ],
   [
@@ -35,15 +39,11 @@
    "salto de nivel"
   ],
   [
-   "p/guide-to-real-estate-on-the-stock-market/index.html",
+   "p/real-estate-courses-on-the-stock-market-in-spanish/index.html",
    "salto de nivel"
   ],
   [
-   "p/el-abc-de-la-bolsa/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/complete-trading-guide-spanish-version/index.html",
+   "p/trading-course-in-spanish/index.html",
    "salto de nivel"
   ],
   [
@@ -51,15 +51,11 @@
    "salto de nivel"
   ],
   [
-   "p/get-to-know-the-stock-market-spanish-version/index.html",
+   "p/complete-trading-guide-spanish-version/index.html",
    "salto de nivel"
   ],
   [
-   "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/real-estate-courses-on-the-stock-market-in-spanish/index.html",
+   "p/guide-to-real-estate-on-the-stock-market/index.html",
    "salto de nivel"
   ],
   [
@@ -67,15 +63,19 @@
    "salto de nivel"
   ],
   [
-   "learn/index.html",
+   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
+   "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
    "salto de nivel"
   ],
   [
@@ -87,11 +87,11 @@
    "salto de nivel"
   ],
   [
-   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/index.html",
+   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
    "salto de nivel"
   ],
   [
@@ -104,7 +104,7 @@
   ]
  ],
  "acciones": [
-  "Corregir encabezados de cart.html"
+  "Corregir encabezados de googleca7daaefe3656615.html"
  ],
  "segundos": 0.0,
  "ventas": false,

@@ -7,7 +7,7 @@
   "Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.4,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "email_bienvenida",

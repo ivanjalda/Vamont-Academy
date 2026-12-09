@@ -2,7 +2,7 @@
  "resumen": "0 parejas ES/EN con precio distinto; informe en propuestas/precios_coherencia.md (ningún precio se modifica)",
  "detalle": [],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Responsable de Producto",
  "motor": "precios_coherencia",

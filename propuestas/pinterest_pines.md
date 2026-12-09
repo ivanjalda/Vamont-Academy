@@ -6,7 +6,7 @@
 ## Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)
 _(redacción: plantilla con datos reales)_
 
-**Pin:** What the P/E ratio measures (and what it doesn't)
+**Pin:** First thing to do with $100: learn, don't gamble
 **Descripción:** You already know the basics. This book is the next step. Advanced strategies used by experienced investors. The psychology behind long-term success. How to Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
 **Enlace:** https://valmontco.com/p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version/
@@ -24,7 +24,7 @@ _(redacción: plantilla con datos reales)_
 ## El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en españ
 _(redacción: plantilla con datos reales)_
 
-**Pin:** Lo primero que haría con 100 dólares: aprender (no apostar)
+**Pin:** Qué es un ETF, en 30 segundos
 **Descripción:** El Estándar de Oro en la Protección del Legado La inflación no es simplemente una estadística económica; es la erosión silenciosa de su arduo trabajo y de su Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
 **Enlace:** https://valmontco.com/p/protect-yourself-against-inflation-spanish-version/

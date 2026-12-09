@@ -22,7 +22,7 @@ _(redacción: plantilla con datos reales)_
 ## La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)
 _(redacción: plantilla con datos reales)_
 
-**Gancho (0-3 s):** Esto es lo que mide el PER (y lo que no)
+**Gancho (0-3 s):** La pregunta que todo principiante se hace antes de comprar su primera acción
 **Desarrollo:** 3 ideas del La Ventaja Valmont: Protocolo de Trading de Élite , una por plano.
 **Cierre:** «Más en el enlace de mi perfil» + aviso «contenido educativo».
 **Imagen: foto real o escena de estudio con el producto/lección, con el logo de Valmont & Co. visible; prohibido: render digital plano, recorte de fondo con borde feo, capturas pixeladas (ver data/redes_calidad.json).**

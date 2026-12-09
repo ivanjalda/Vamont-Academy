@@ -1,7 +1,7 @@
 {
  "resumen": "Boletín semanal listo con 3 artículos recientes",
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "newsletter_semanal",

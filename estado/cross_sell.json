@@ -1,7 +1,7 @@
 {
  "resumen": "Venta cruzada definida para 23 productos (data/cross_sell.json, la usan fichas y correos)",
  "estado": "ok",
- "segundos": 0.3,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Jefe de Ventas Directas",
  "motor": "cross_sell",

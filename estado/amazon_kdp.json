@@ -4,7 +4,7 @@
   "Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Responsable de Marketplaces",
  "motor": "amazon_kdp",

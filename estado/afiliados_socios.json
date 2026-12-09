@@ -4,7 +4,7 @@
   "Contactar 3 socios de la lista (envío manual del dueño o aprobado)"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Jefe de Ventas Directas",
  "motor": "afiliados_socios",
