@@ -200,25 +200,19 @@
       "slot": "2026-12-09-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-09-13",
       "slot": "2026-12-09-13",
       "kind": "video",
-      "caption": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition) · Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1796828414.6206982,
-      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version+the-abcs-of-the-digital-stock-market-english-version",
       "summary": "Vídeo del día",
-      "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-09-13-video.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 23,
-      "publish_at": 1796835620.7202568
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
