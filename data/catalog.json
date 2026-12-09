@@ -20,7 +20,11 @@
       "title_en": "The Valmont Gateway: Global Market Entry Protocol — Free Intro (Spanish Edition)",
       "body_en": "<p>A free starter guide, written in Spanish, for anyone who wants to understand the market before investing a single dollar.</p><ul><li><b>Market structure:</b> how the global market works.</li><li><b>Protect your money first:</b> first steps to limit risk.</li><li><b>How to start:</b> principles to enter the market with discipline.</li></ul>",
       "title_es": "La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis (edición en español)",
-      "pair": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      "pair": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction",
+      "images_web": [
+        "assets/img/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction-0.webp",
+        "assets/img/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction-1.webp"
+      ]
     },
     {
       "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version",
@@ -41,7 +45,11 @@
       "title_en": "The Valmont Vantage: Elite Trading Protocol — Free Intro (Spanish Edition)",
       "body_en": "<p>A free introduction to the Valmont trading method, written in Spanish.</p><ul><li><b>Liquidity:</b> how to read where the money is moving.</li><li><b>Risk control:</b> simple rules to protect your capital.</li><li><b>Discipline:</b> a method to trade with clear rules instead of guesses.</li></ul><p>Download it free and see if the method fits you before buying the full guide.</p>",
       "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite — Introducción gratis (edición en español)",
-      "pair": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version"
+      "pair": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version",
+      "images_web": [
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-0.webp",
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version-1.webp"
+      ]
     },
     {
       "id": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction",
@@ -62,7 +70,11 @@
       "title_en": "The Valmont Gateway: Global Market Entry Protocol — Free Intro (English Edition)",
       "body_en": "<p>A free, plain-English overview for first-time investors.</p><ul><li><b>Market basics:</b> how money flows and how the stock market works.</li><li><b>Risk rules:</b> what to do to protect your savings before you invest.</li><li><b>A clear entry plan:</b> simple steps to build a long-term strategy.</li></ul><p>Free download. No credit card needed.</p>",
       "title_es": "La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis (edición en inglés)",
-      "pair": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      "pair": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction",
+      "images_web": [
+        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-0.webp",
+        "assets/img/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction-1.webp"
+      ]
     },
     {
       "id": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version",
@@ -83,7 +95,11 @@
       "title_en": "The Valmont Vantage: Elite Trading Protocol — Free Intro (English Edition)",
       "body_en": "<p>A free introductory report on how professional traders think about the market.</p><ul><li><b>The institutional view:</b> how big players read market structure and liquidity.</li><li><b>Volatility:</b> frameworks to stay calm when prices move fast.</li><li><b>Execution:</b> clear standards to plan every trade before you enter.</li></ul><p>Free download in English. A simple way to try the Valmont method.</p>",
       "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite — Introducción gratis (edición en inglés)",
-      "pair": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version"
+      "pair": "the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version",
+      "images_web": [
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-0.webp",
+        "assets/img/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version-1.webp"
+      ]
     },
     {
       "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -105,7 +121,12 @@
       "title_en": "Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)",
       "body_en": "<p>You already know the basics. This book is the next step.</p><ul><li>Advanced strategies used by experienced investors.</li><li>The psychology behind long-term success.</li><li>How to manage risk as your portfolio grows.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
       "title_es": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en inglés)",
-      "pair": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+      "pair": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+      "images_web": [
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-0.webp",
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-1.webp",
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-2.webp"
+      ]
     },
     {
       "id": "el-abc-de-la-bolsa",
@@ -126,7 +147,11 @@
       "title_en": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our step-by-step beginner's book: how the market works, the principles of the great investors and how to build your first portfolio.</p><p>Digital edition in Spanish. Instant download.</p>",
       "title_es": "El ABC del mercado de valores (edición en español)",
-      "pair": "the-abcs-of-the-digital-stock-market-english-version"
+      "pair": "the-abcs-of-the-digital-stock-market-english-version",
+      "images_web": [
+        "assets/img/el-abc-de-la-bolsa-0.webp",
+        "assets/img/el-abc-de-la-bolsa-1.webp"
+      ]
     },
     {
       "id": "protect-yourself-against-inflation-spanish-version",
@@ -146,7 +171,10 @@
       "title_en": "The Valmont Bulwark: Protect Your Savings From Inflation (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our guide to protecting your buying power from inflation, with the main tools investors use and their risks.</p><p>Digital guide in Spanish. Instant download.</p>",
       "title_es": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)",
-      "pair": "protect-yourself-from-inflation-english-version-digital-guide"
+      "pair": "protect-yourself-from-inflation-english-version-digital-guide",
+      "images_web": [
+        "assets/img/protect-yourself-against-inflation-spanish-version-0.webp"
+      ]
     },
     {
       "id": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
@@ -167,7 +195,11 @@
       "title_en": "The New Yoke: When Power Abandoned the People (Spanish Edition, eBook)",
       "body_en": "<p>The Spanish edition of Ivan J. Valmont's essay on how power and money really move in today's world, and what it means for your savings and your freedom.</p><p>Digital edition in Spanish. Instant download after secure payment with Stripe.</p>",
       "title_es": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital)",
-      "pair": "the-new-yoke-when-power-abandoned-the-people-english-version-digital"
+      "pair": "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
+      "images_web": [
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-0.webp",
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital-1.webp"
+      ]
     },
     {
       "id": "get-to-know-the-stock-market-spanish-version",
@@ -189,7 +221,12 @@
       "title_en": "The Valmont Gateway: Stock Market Starter Guide (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our beginner's guide: how the market works, what you can invest in and the first steps to start, without jargon.</p><p>Digital guide in Spanish. Instant download.</p>",
       "title_es": "La Puerta Valmont: Guía para empezar en la bolsa (edición en español)",
-      "pair": "learn-about-the-stock-market-english-version-digital-guide"
+      "pair": "learn-about-the-stock-market-english-version-digital-guide",
+      "images_web": [
+        "assets/img/get-to-know-the-stock-market-spanish-version-0.webp",
+        "assets/img/get-to-know-the-stock-market-spanish-version-1.webp",
+        "assets/img/get-to-know-the-stock-market-spanish-version-2.webp"
+      ]
     },
     {
       "id": "complete-trading-guide-spanish-version",
@@ -211,7 +248,12 @@
       "title_en": "The Valmont Vantage: Elite Trading Protocol (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our complete trading guide: order types, trading styles, risk management and trader psychology.</p><p>Digital guide in Spanish. Instant download.</p>",
       "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)",
-      "pair": "complete-trading-guide-english-version-digital"
+      "pair": "complete-trading-guide-english-version-digital",
+      "images_web": [
+        "assets/img/complete-trading-guide-spanish-version-0.webp",
+        "assets/img/complete-trading-guide-spanish-version-1.webp",
+        "assets/img/complete-trading-guide-spanish-version-2.webp"
+      ]
     },
     {
       "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
@@ -231,7 +273,10 @@
       "title_en": "Beyond the ABCs: Advanced Strategies to Grow Your Capital (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our advanced investing book: strategies, psychology and risk management for investors who already know the basics.</p><p>Digital edition in Spanish. Instant download.</p>",
       "title_es": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español)",
-      "pair": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+      "pair": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
+      "images_web": [
+        "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version-0.webp"
+      ]
     },
     {
       "id": "the-abcs-of-the-digital-stock-market-english-version",
@@ -254,7 +299,13 @@
       "title_en": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition)",
       "body_en": "<p>Feeling lost about where to start investing? This book takes you step by step.</p><ul><li>How the stock market works, in plain English.</li><li>The timeless principles of the great investors.</li><li>How to build your first portfolio with discipline.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
       "title_es": "El ABC del mercado de valores (edición en inglés)",
-      "pair": "el-abc-de-la-bolsa"
+      "pair": "el-abc-de-la-bolsa",
+      "images_web": [
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-0.webp",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-1.webp",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-2.webp",
+        "assets/img/the-abcs-of-the-digital-stock-market-english-version-3.webp"
+      ]
     },
     {
       "id": "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
@@ -276,7 +327,12 @@
       "title_en": "The New Yoke: When Power Abandoned the People (English Edition, eBook)",
       "body_en": "<p>An essay by Ivan J. Valmont about how power and money really move in today's world — and what it means for your savings and your freedom.</p><ul><li>How power shifts away from ordinary citizens.</li><li>Why understanding this matters for anyone who invests.</li><li>A critical, thought-provoking read for curious investors.</li></ul><p>Digital edition in English. Instant download after secure payment with Stripe.</p>",
       "title_es": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en inglés, libro digital)",
-      "pair": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital"
+      "pair": "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "images_web": [
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-0.webp",
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-1.webp",
+        "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-2.webp"
+      ]
     },
     {
       "id": "protect-yourself-from-inflation-english-version-digital-guide",
@@ -297,7 +353,11 @@
       "title_en": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition)",
       "body_en": "<p>Inflation slowly eats your savings. This guide shows the main tools investors use to protect their buying power.</p><ul><li>What inflation is and how it affects your money.</li><li>Assets that historically help against inflation, and their risks.</li><li>How to build a more resilient portfolio step by step.</li></ul><p>Digital guide in English. Instant download.</p>",
       "title_es": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en inglés)",
-      "pair": "protect-yourself-against-inflation-spanish-version"
+      "pair": "protect-yourself-against-inflation-spanish-version",
+      "images_web": [
+        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-0.webp",
+        "assets/img/protect-yourself-from-inflation-english-version-digital-guide-1.webp"
+      ]
     },
     {
       "id": "learn-about-the-stock-market-english-version-digital-guide",
@@ -318,7 +378,11 @@
       "title_en": "The Valmont Initiative: Global Stock Market Fundamentals (English Edition)",
       "body_en": "<p>The beginner's map to the stock market, without jargon.</p><ul><li>How the stock market works and who takes part.</li><li>Stocks, bonds, funds and ETFs explained simply.</li><li>The basic risks and how to manage them.</li><li>The steps to open your first account and start investing.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
       "title_es": "La Iniciativa Valmont: Fundamentos del mercado global (edición en inglés)",
-      "pair": "get-to-know-the-stock-market-spanish-version"
+      "pair": "get-to-know-the-stock-market-spanish-version",
+      "images_web": [
+        "assets/img/learn-about-the-stock-market-english-version-digital-guide-0.webp",
+        "assets/img/learn-about-the-stock-market-english-version-digital-guide-1.webp"
+      ]
     },
     {
       "id": "guide-to-real-estate-on-the-stock-market",
@@ -339,7 +403,11 @@
       "title_en": "The Valmont Realty Blueprint: Real Estate Income Without a Mortgage (Spanish Edition)",
       "body_en": "<p>The Spanish edition of our real estate guide: earn property income through the stock market with REITs and ETFs — no mortgage, no tenants.</p><p>Digital guide in Spanish. Instant download.</p>",
       "title_es": "The Valmont Realty Blueprint: Rentas inmobiliarias sin hipoteca (edición en español)",
-      "pair": "real-estate-guide-to-the-stock-market-english-version-digital"
+      "pair": "real-estate-guide-to-the-stock-market-english-version-digital",
+      "images_web": [
+        "assets/img/guide-to-real-estate-on-the-stock-market-0.webp",
+        "assets/img/guide-to-real-estate-on-the-stock-market-1.webp"
+      ]
     },
     {
       "id": "complete-trading-guide-english-version-digital",
@@ -361,7 +429,12 @@
       "title_en": "The Valmont Vantage: Elite Trading Protocol (English Edition)",
       "body_en": "<p>A complete trading guide to stop guessing and follow a plan.</p><ul><li>Order types and when to use each one.</li><li>Trading styles: scalping, day trading, swing and position trading.</li><li>Risk management and position sizing.</li><li>Trader psychology and discipline.</li></ul><p>Digital guide in English. Instant download after secure payment with Stripe.</p>",
       "title_es": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en inglés)",
-      "pair": "complete-trading-guide-spanish-version"
+      "pair": "complete-trading-guide-spanish-version",
+      "images_web": [
+        "assets/img/complete-trading-guide-english-version-digital-0.webp",
+        "assets/img/complete-trading-guide-english-version-digital-1.webp",
+        "assets/img/complete-trading-guide-english-version-digital-2.webp"
+      ]
     },
     {
       "id": "real-estate-courses-on-the-stock-market-in-spanish",
@@ -381,7 +454,11 @@
       "sales": null,
       "title_en": "The Valmont Realty Protocol: Real Estate Through the Stock Market — Video Course (taught in Spanish)",
       "body_en": "<p>A video course, taught in Spanish, on investing in real estate without buying a property.</p><ul><li>REITs: what they are, types and how they pay dividends.</li><li>How to analyse a REIT before investing.</li><li>Advantages compared with buying a home to rent.</li><li>How to build a dividend real estate portfolio.</li></ul>",
-      "title_es": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español)"
+      "title_es": "El Protocolo Valmont Realty: Inmuebles desde la bolsa — Curso en vídeo (en español)",
+      "images_web": [
+        "assets/img/real-estate-courses-on-the-stock-market-in-spanish-0.webp",
+        "assets/img/real-estate-courses-on-the-stock-market-in-spanish-1.webp"
+      ]
     },
     {
       "id": "trading-course-in-spanish",
@@ -402,7 +479,12 @@
       "sales": null,
       "title_en": "The Valmont Ascendancy: Trading Video Course (taught in Spanish)",
       "body_en": "<p>A video course, taught in Spanish, to go from zero to your first trading plan.</p><ul><li>How an order works from start to finish, and the six order types.</li><li>Scalping, day, swing and position trading.</li><li>How to choose a style that fits your time and risk profile.</li><li>Risk management, position size and trader psychology.</li></ul>",
-      "title_es": "La Ascendencia Valmont: Curso de trading en vídeo (en español)"
+      "title_es": "La Ascendencia Valmont: Curso de trading en vídeo (en español)",
+      "images_web": [
+        "assets/img/trading-course-in-spanish-0.webp",
+        "assets/img/trading-course-in-spanish-1.webp",
+        "assets/img/trading-course-in-spanish-2.webp"
+      ]
     },
     {
       "id": "learn-about-the-stock-market-course-in-spanish",
@@ -422,7 +504,11 @@
       "sales": null,
       "title_en": "The Valmont Mastery: Stock Market Video Course (taught in Spanish)",
       "body_en": "<p>A video course, taught in Spanish, to understand the stock market from zero.</p><ul><li>How the market works and who takes part.</li><li>Stocks, bonds, funds, ETFs and derivatives.</li><li>Cryptocurrencies and Bitcoin explained simply.</li><li>The steps to start investing safely.</li></ul><p>Ideal for Spanish speakers in the U.S. who want to learn in their own language.</p>",
-      "title_es": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español)"
+      "title_es": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español)",
+      "images_web": [
+        "assets/img/learn-about-the-stock-market-course-in-spanish-0.webp",
+        "assets/img/learn-about-the-stock-market-course-in-spanish-1.webp"
+      ]
     },
     {
       "id": "real-estate-guide-to-the-stock-market-english-version-digital",
@@ -444,7 +530,12 @@
       "title_en": "Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)",
       "body_en": "<p>Earn property income without a mortgage, tenants or repairs. This guide explains how to invest in real estate through the stock market.</p><ul><li>What REITs and real estate ETFs are and how they pay dividends.</li><li>How to compare them before you buy.</li><li>Why liquidity matters: you can sell any market day.</li><li>How to build a simple real estate income portfolio.</li></ul><p>Digital edition in English. Instant download.</p>",
       "title_es": "Valmont Equity Estate: Invertir en inmuebles desde la bolsa (edición en inglés)",
-      "pair": "guide-to-real-estate-on-the-stock-market"
+      "pair": "guide-to-real-estate-on-the-stock-market",
+      "images_web": [
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-0.webp",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.webp",
+        "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-2.webp"
+      ]
     },
     {
       "id": "trading-group-subscription-1-month",
@@ -466,7 +557,13 @@
       "sales": null,
       "title_en": "The Valmont Pulse: Price Action & Trading Tactics (monthly email, in Spanish)",
       "body_en": "<p>A monthly email subscription, in Spanish, for traders who want to read the chart with discipline.</p><ul><li>Price action and key levels explained.</li><li>Trade planning with controlled risk.</li><li>Educational content, not personal financial advice.</li></ul>",
-      "title_es": "El Pulso de Valmont: Acción del precio y táctica de trading (suscripción mensual por correo)"
+      "title_es": "El Pulso de Valmont: Acción del precio y táctica de trading (suscripción mensual por correo)",
+      "images_web": [
+        "assets/img/trading-group-subscription-1-month-0.webp",
+        "assets/img/trading-group-subscription-1-month-1.webp",
+        "assets/img/trading-group-subscription-1-month-2.webp",
+        "assets/img/trading-group-subscription-1-month-3.webp"
+      ]
     },
     {
       "id": "subscription-of-a-group-of-shares-on-the-stock-exchange",
@@ -488,7 +585,13 @@
       "sales": null,
       "title_en": "The Valmont Insider: Monthly Market Intelligence Report (by email, in Spanish)",
       "body_en": "<p>A monthly email subscription, in Spanish, with our view of the market and of solid long-term companies.</p><ul><li>Market overview and key events.</li><li>Ideas to study, explained step by step.</li><li>Educational content, not personal financial advice.</li></ul>",
-      "title_es": "The Valmont Insider: Informe mensual de mercado (por correo)"
+      "title_es": "The Valmont Insider: Informe mensual de mercado (por correo)",
+      "images_web": [
+        "assets/img/subscription-of-a-group-of-shares-on-the-stock-exchange-0.webp",
+        "assets/img/subscription-of-a-group-of-shares-on-the-stock-exchange-1.webp",
+        "assets/img/subscription-of-a-group-of-shares-on-the-stock-exchange-2.webp",
+        "assets/img/subscription-of-a-group-of-shares-on-the-stock-exchange-3.webp"
+      ]
     }
   ],
   "links": {
