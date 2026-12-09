@@ -47,7 +47,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Motor de la academia
-        run: python scripts/academy.py
+        run: pip install --quiet pillow || true; python scripts/academy.py  # Pillow antes: crea las portadas WebP
       - name: Herramientas para fotos y vídeos (Pillow y FFmpeg)
         run: |
           pip install --quiet pillow
