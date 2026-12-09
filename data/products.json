@@ -130,7 +130,7 @@
       "id": "real-estate-guide-to-the-stock-market-english-version-digital",
       "title": "\"VALMONT EQUITY ESTATE: Una clase magistral en bienes raíces sintéticos (Edición digital en inglés)\"",
       "type_shop": "Libros electrónicos",
-      "kind": "course",
+      "kind": "book",
       "lang": "en",
       "price_usd": 5.99,
       "compare_usd": 22.97,
@@ -148,7 +148,8 @@
       "stripe_product": "prod_VhrdFsqTkRBl2Y",
       "pay_url": "https://buy.stripe.com/cNi9AUcnq12c3Ui22a1gZ12",
       "pay_id": "plink_1UgRuQLJVU4oTPuXBjoDVJo8",
-      "pay_sig": "599|https://drive.google.com/drive/folders/1v_hAICuJr7XISrmUVddYSSf1vOaYI_9X"
+      "pay_sig": "599|https://drive.google.com/drive/folders/1v_hAICuJr7XISrmUVddYSSf1vOaYI_9X",
+      "kind_fixed": "book"
     },
     {
       "id": "learn-about-the-stock-market-english-version-digital-guide",
