@@ -1,26 +1,26 @@
 {
   "date": "2026-12-09",
-  "time": "2026-12-09 10:51 UTC",
+  "time": "2026-12-09 20:47 UTC",
   "problems": [
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-07 a las 20:00",
-    "Redes: Instagram falló en 4 de las últimas 6 publicaciones:\n   - 2026-12-05-20: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error\n   - 2026-12-06-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
+    "Redes: Instagram falló en 3 de las últimas 6 publicaciones:\n   - 2026-12-06-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-08-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
     "catálogo: 23 productos revisados (fotos y botones)",
     "catálogo de Google: 17 productos",
-    "mapa del sitio: 63 direcciones",
+    "mapa del sitio: 95 direcciones",
     "portada: móvil y dirección principal",
     "publicaciones pendientes revisadas",
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
-    "motores de GitHub: 11 revisados",
-    "enlaces: 63 páginas y 137 direcciones internas comprobadas"
+    "motores de GitHub: 14 revisados",
+    "enlaces: 95 páginas y 169 direcciones internas comprobadas"
   ],
   "notified": "2026-12-09",
   "notified_problems": [
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-07 a las 20:00",
-    "Redes: Instagram falló en 4 de las últimas 6 publicaciones:\n   - 2026-12-05-20: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error\n   - 2026-12-06-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
+    "Redes: Instagram falló en 3 de las últimas 6 publicaciones:\n   - 2026-12-06-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-08-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }
