@@ -139,7 +139,7 @@ def build(db, site):
         url = f"{site}/{DIRS[lang]}/"
         other = f'{site}/{DIRS["es" if lang == "en" else "en"]}/'
         tiles = "".join(f'<a class="tile" href="{u}"><h3>{_e(d["h1"])}</h3><p>{_e(d["desc"])}</p></a>' for u, d in items)
-        page = (_head(lang, t["hub"], t["hubd"], url, other, []) + _header(lang, site, other) +
+        page = (_head(lang, t["hub"], t["hubd"], url, other, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": t["hub"], "description": t["hubd"], "url": url, "inLanguage": lang, "publisher": {"@type": "Organization", "name": "Valmont & Co.", "url": site}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": u, "name": g["h1"]} for k, (u, g) in enumerate(items)]}}]) + _header(lang, site, other) +
                 f'<section class="hero"><h1>{t["hub"]}</h1><p>{_e(t["hubd"])}</p></section><div class="grid">{tiles}</div>' + _footer(lang))
         os.makedirs(os.path.join(ROOT, DIRS[lang]), exist_ok=True)
         with open(os.path.join(ROOT, DIRS[lang], "index.html"), "w", encoding="utf-8") as f:
