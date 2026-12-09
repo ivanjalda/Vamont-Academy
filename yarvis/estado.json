@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:09:38+00:00",
+ "actualizado": "2026-12-09T03:43:45+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -72,44 +72,49 @@
   ]
  },
  "ejecuciones": {
-  "viralidad.yml": {
+  "academia.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T16:56:11Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T15:54:35Z",
+   "fecha": "2026-12-09T01:55:22Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T15:54:05Z",
+   "fecha": "2026-12-09T01:54:27Z",
    "fallos_recientes": 0
   },
-  "academia.yml": {
+  "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T15:39:29Z",
+   "fecha": "2026-12-09T01:01:35Z",
+   "fallos_recientes": 0
+  },
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T00:24:05Z",
    "fallos_recientes": 0
   },
   "asistente-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T15:18:32Z",
-   "fallos_recientes": 6
+   "fecha": "2026-12-09T00:10:33Z",
+   "fallos_recientes": 5
   },
-  "redes.yml": {
+  "suscriptores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T06:55:56Z",
+   "fecha": "2026-12-08T20:53:22Z",
+   "fallos_recientes": 1
+  },
+  "reunion-semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:42:12Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T04:17:42Z",
+   "fecha": "2026-12-08T18:09:46Z",
    "fallos_recientes": 0
   },
-  "reunion-semanal.yml": {
+  "viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T20:58:39Z",
+   "fecha": "2026-12-08T16:56:11Z",
    "fallos_recientes": 0
   }
  },
@@ -117,7 +122,7 @@
   {
    "gravedad": "medio",
    "codigo": "inestable_asistente-telegram.yml",
-   "texto": "asistente-telegram.yml falló 6 de sus 10 últimas ejecuciones"
+   "texto": "asistente-telegram.yml falló 5 de sus 10 últimas ejecuciones"
   }
  ],
  "pendientes": [
