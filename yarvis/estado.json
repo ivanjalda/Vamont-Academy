@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T03:43:45+00:00",
+ "actualizado": "2026-12-09T20:43:39+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -36,8 +36,14 @@
   "academia.yml": [
    "23 * * * *"
   ],
+  "aprendizaje.yml": [
+   "17 15 * * *"
+  ],
   "asistente-telegram.yml": [
    "17 * * * *"
+  ],
+  "asistente.yml": [
+   "37 5 * * *"
   ],
   "director-yarvis.yml": [
    "11 */3 * * *"
@@ -46,6 +52,9 @@
    "17 6 * * *",
    "47 14 * * *",
    "29 8 * * 1"
+  ],
+  "motores.yml": [
+   "47 9 * * *"
   ],
   "prediccion-semanal.yml": [
    "11 8 * * 1"
@@ -72,30 +81,55 @@
   ]
  },
  "ejecuciones": {
-  "academia.yml": {
+  "aprendizaje.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T01:55:22Z",
+   "fecha": "2026-12-09T19:57:09Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T01:54:27Z",
+   "fecha": "2026-12-09T19:57:38Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
+  "viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T01:01:35Z",
+   "fecha": "2026-12-09T19:10:02Z",
    "fallos_recientes": 0
   },
-  "redes.yml": {
+  "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T00:24:05Z",
+   "fecha": "2026-12-09T18:35:21Z",
+   "fallos_recientes": 0
+  },
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T18:57:11Z",
+   "fallos_recientes": 1
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T17:10:50Z",
    "fallos_recientes": 0
   },
   "asistente-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T00:10:33Z",
-   "fallos_recientes": 5
+   "fecha": "2026-12-09T11:29:11Z",
+   "fallos_recientes": 2
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T10:53:16Z",
+   "fallos_recientes": 0
+  },
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T05:07:54Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T03:43:55Z",
+   "fallos_recientes": 0
   },
   "suscriptores.yml": {
    "resultado": "success",
@@ -106,25 +140,9 @@
    "resultado": "success",
    "fecha": "2026-12-08T19:42:12Z",
    "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T18:09:46Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T16:56:11Z",
-   "fallos_recientes": 0
   }
  },
- "problemas": [
-  {
-   "gravedad": "medio",
-   "codigo": "inestable_asistente-telegram.yml",
-   "texto": "asistente-telegram.yml falló 5 de sus 10 últimas ejecuciones"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "youtube",
