@@ -11,6 +11,10 @@
   "cursos_sin_inscripcion": {
    "fecha": "2026-12-09",
    "idea": "Detectar cursos con visitas y sin inscripciones para proponer mejoras de la ficha"
+  },
+  "ofertas_de_entrada": {
+   "fecha": "2026-12-09",
+   "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
   }
  }
 }

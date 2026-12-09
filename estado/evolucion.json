@@ -14,16 +14,8 @@
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [
     {
-     "id": "prueba_titulares",
-     "idea": "Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal"
-    },
-    {
-     "id": "objeciones_faq",
-     "idea": "Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra"
-    },
-    {
-     "id": "cursos_sin_inscripcion",
-     "idea": "Detectar cursos con visitas y sin inscripciones para proponer mejoras de la ficha"
+     "id": "ofertas_de_entrada",
+     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
     }
    ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
@@ -39,7 +31,7 @@
   "Comunidad y soporte": 19,
   "Datos y producto": 27,
   "Calidad y cumplimiento": 54,
-  "Fiabilidad y coste": 106,
+  "Fiabilidad y coste": 108,
   "Analítica y competencia": 14,
   "Retención y recuperación": 3,
   "Mercados e idiomas": 19
