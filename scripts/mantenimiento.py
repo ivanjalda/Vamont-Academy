@@ -12,7 +12,8 @@ Revisa cada día que todo esté bien y te avisa por Telegram SOLO de lo que fall
   • que el mapa del sitio (sitemap.xml) y la portada (index.html) estén bien;
   • que los motores de GitHub (Actions) no hayan fallado y que el de redes haya funcionado en las últimas 26 h;
   • que ninguna publicación revisada lleve más de 6 h esperando (deberían salir solas a las 2 h);
-  • auditoría de redes: turnos de los últimos 3 días sin publicar y redes que fallan una y otra vez.
+  • auditoría de redes: turnos de los últimos 3 días sin publicar y redes que fallan una y otra vez;
+  • enlaces rotos: abre cada página del mapa del sitio y comprueba todos sus enlaces e imágenes internos.
 No cambia nada de la web: solo revisa e informa. El último informe queda en data/mantenimiento.json.
 Uso: python scripts/mantenimiento.py            (todo)
      python scripts/mantenimiento.py --sin-red   (solo lo que no necesita Internet)
@@ -230,6 +231,45 @@ def check_social(problems, ok):
 
 
 # ------------------------------------------------------------------ comprobaciones con Internet
+def check_links(problems, ok, base="https://valmontco.com"):
+    """Enlaces rotos: abre cada página del mapa del sitio y comprueba todos sus enlaces internos."""
+    def fetch(url):
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ValmontLinkCheck)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status, r.read().decode("utf-8", "replace")
+    _, xml = fetch(base + "/sitemap.xml")
+    pages = [re.sub(r"^https?://[^/]+", base, u.strip()) for u in re.findall(r"<loc>([^<]+)</loc>", xml)][:200]
+    seen, bad = {}, []
+
+    def status(url):
+        if url not in seen:
+            try:
+                seen[url] = fetch(url)[0]
+            except urllib.error.HTTPError as e:
+                seen[url] = e.code
+            except Exception:
+                seen[url] = 0
+        return seen[url]
+
+    for page in pages:
+        try:
+            _, body = fetch(page)
+            seen[page] = 200
+        except Exception as e:
+            bad.append(f"{page.replace(base, '') or '/'} no abre ({str(e)[:40]})")
+            continue
+        for href in sorted(set(re.findall(r'(?:href|src)="(/[^"#?]*)', body))):
+            if href.startswith("//") or len(seen) > 600:
+                continue
+            code = status(base + href)
+            if code != 200:
+                bad.append(f"{page.replace(base, '') or '/'} → {href} ({code or 'sin respuesta'})")
+    if bad:
+        uniq = list(dict.fromkeys(bad))
+        problems.append(f"Enlaces rotos: {len(uniq)} en la web:\n   - " + "\n   - ".join(uniq[:6]))
+    ok.append(f"enlaces: {len(pages)} páginas y {len(seen)} direcciones internas comprobadas")
+
+
 def check_live(cat, problems, ok):
     urls = [f"{SITE}/", f"{SITE}/data/catalog.json", f"{SITE}/data/muestras.json", f"{SITE}/feeds/catalogo.xml", f"{SITE}/sitemap.xml"]
     bad = []
@@ -309,7 +349,8 @@ def main():
         except Exception as e:
             problems.append(f"Una revisión no pudo terminar: {str(e)[:120]}")
     if not offline:
-        for fn in (lambda: check_live(cat, problems, ok), lambda: check_workflows(problems, ok)):
+        for fn in (lambda: check_live(cat, problems, ok), lambda: check_workflows(problems, ok),
+                   lambda: check_links(problems, ok)):
             try:
                 fn()
             except Exception as e:
