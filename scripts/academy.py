@@ -299,6 +299,9 @@ def extras_motores(p, lang):
         _EXTRAS["faq"] = load_json("faq_productos.json", {}) or {}
         _EXTRAS["rel"] = load_json("enlaces_internos.json", {}) or {}
         _EXTRAS["x"] = load_json("cross_sell.json", {}) or {}
+        # Títulos reales de las fichas publicadas (catalog.json se guarda antes de escribir las fichas):
+        # el enlace «Sigue aprendiendo» enseña el nombre del libro y nunca apunta a una ficha oculta.
+        _EXTRAS["t"] = {x.get("id"): x.get("title") for x in (load_json("catalog.json", {}) or {}).get("products", []) if x.get("id")}
     e = lambda x: html.escape(str(x or ""), quote=True)
     out_html, out_ld = "", ""
     f = _EXTRAS["faq"].get(p["id"])
@@ -309,7 +312,9 @@ def extras_motores(p, lang):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in f["qa"]]}, ensure_ascii=False).replace("</", "<\\/")
     r = _EXTRAS["rel"].get(p["id"]) or {}
     links = [(x[lang][0], x[lang][1]) for x in r.get("temas", [])]
-    links += [("/p/%s/" % i, i.replace("-", " ").capitalize()[:60]) for i in (_EXTRAS["x"].get(p["id"]) or [])[:2]]
+    tit = _EXTRAS.get("t") or {}
+    links += [("/p/%s/" % i, tit.get(i) or i.replace("-", " ").capitalize()[:60])
+              for i in (_EXTRAS["x"].get(p["id"]) or []) if not tit or i in tit][:2]
     if links:
         out_html += '<h2 style="font-family:Georgia,serif;color:#e6c98a">%s</h2><ul>%s</ul>' % (
             "Sigue aprendiendo" if lang == "es" else "Keep learning", "".join('<li><a href="%s">%s</a></li>' % (e(u), e(t)) for u, t in links))
