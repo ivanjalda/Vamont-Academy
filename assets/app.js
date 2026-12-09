@@ -287,7 +287,7 @@
   }
   function localize() {
     (CAT.products || []).forEach(function (p) {
-      if (p._t === undefined) { p._t = p.title; p._b = p.body; }
+      if (p._t === undefined) { p._t = p.title; p._b = p.body; if (p.images_web && p.images_web.length === (p.images || []).length) p.images = p.images_web; }
       if (L === "en" && p.title_en) { p.title = p.title_en; p.body = p.body_en || p._b; }
       else { p.title = (L === "es" && p.title_es) ? p.title_es : p._t; p.body = p._b; }
     });

@@ -84,6 +84,30 @@ def clean_html(raw):
     return raw.strip()
 
 
+def webp_of(rel):
+    """Versión WebP ligera de una portada para mostrar en la web. La PNG/JPG original se queda
+    para Google Merchant y las redes. Si la WebP falta y hay Pillow, la crea (máx. 1400 px)."""
+    if not rel or not rel.lower().endswith((".png", ".jpg", ".jpeg")):
+        return rel
+    w = rel.rsplit(".", 1)[0] + ".webp"
+    src, dst = os.path.join(ROOT, rel), os.path.join(ROOT, w)
+    if not os.path.exists(dst) and os.path.exists(src):
+        try:
+            from PIL import Image
+            im = Image.open(src)
+            im = im.convert("RGBA" if (im.mode in ("RGBA", "LA") or "transparency" in im.info) else "RGB")
+            im.thumbnail((1400, 1400))
+            im.save(dst, "WEBP", quality=82, method=6)
+        except Exception as ex:
+            print("webp: no se pudo crear", w, ex)
+            try:
+                os.remove(dst)
+            except OSError:
+                pass
+            return rel
+    return w if os.path.exists(dst) else rel
+
+
 def fetch_image(url, handle, i):
     os.makedirs(IMG_DIR, exist_ok=True)
     ext = url.split("?")[0].rsplit(".", 1)[-1].lower()
@@ -302,7 +326,7 @@ def page_html(p):
         old = f"<s>${p['compare_usd']:.2f}</s>" if p.get("compare_usd") else ""
         price = f'<div class="price">{old}${p["price_usd"]:.2f} USD</div>'
     lazy = ' loading="lazy"'
-    gal = "".join(f'<img src="/{e(i)}" alt="{title}"{lazy if n else ""}>' for n, i in enumerate((p.get("images") or [])[:6]))
+    gal = "".join(f'<img src="/{e(i)}" alt="{title}"{lazy if n else ""}>' for n, i in enumerate([webp_of(x) for x in (p.get("images") or [])[:6]]))
     ld_txt = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     other = PAIRS.get(p["id"])  # la misma obra en el otro idioma
     alt = ""
@@ -405,6 +429,9 @@ def build_site(db):
         for k in ("title_en", "body_en", "title_es", "pair"):
             if t.get(k):
                 pub[-1][k] = t[k]
+        web = [webp_of(i) for i in (p.get("images") or [])]
+        if web and web != (p.get("images") or []):
+            pub[-1]["images_web"] = web
     save_json("catalog.json", {"updated": TODAY, "products": pub,
                                "links": CFG.get("links", {}), "amazon": CFG.get("amazon_author_url", "")})
     urls = [f"{SITE}/"]
