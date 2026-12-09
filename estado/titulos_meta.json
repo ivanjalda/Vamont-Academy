@@ -1,0 +1,136 @@
+{
+ "estado": "aviso",
+ "resumen": "97 páginas revisadas · 78 avisos de longitud/vacíos · 0 títulos duplicados",
+ "acciones": [],
+ "detalle": {
+  "problemas": [
+   [
+    "aprende/etf-o-fondo-indexado-diferencias/index.html",
+    "título largo (78)"
+   ],
+   [
+    "aprende/etf-o-fondo-indexado-diferencias/index.html",
+    "descripción fuera de 40-175 (182)"
+   ],
+   [
+    "aprende/que-es-un-reit-invertir-en-bienes-raices-sin-comprar-casa/index.html",
+    "título largo (83)"
+   ],
+   [
+    "aprende/como-proteger-tus-ahorros-de-la-inflacion/index.html",
+    "título largo (83)"
+   ],
+   [
+    "aprende/trading-para-principiantes-ordenes-y-gestion-del-riesgo/index.html",
+    "título largo (90)"
+   ],
+   [
+    "aprende/como-empezar-a-invertir-con-poco-dinero/index.html",
+    "título largo (91)"
+   ],
+   [
+    "aprende/como-invertir-en-la-bolsa-de-estados-unidos-desde-cero/index.html",
+    "título largo (83)"
+   ],
+   [
+    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
+    "título largo (94)"
+   ],
+   [
+    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
+    "descripción fuera de 40-175 (187)"
+   ],
+   [
+    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
+    "título largo (99)"
+   ],
+   [
+    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
+    "descripción fuera de 40-175 (187)"
+   ],
+   [
+    "aprende/como-leer-un-balance-de-una-empresa/index.html",
+    "título largo (77)"
+   ],
+   [
+    "aprende/invertir-en-dividendos-para-principiantes/index.html",
+    "título largo (83)"
+   ],
+   [
+    "aprende/invertir-en-dividendos-para-principiantes/index.html",
+    "descripción fuera de 40-175 (189)"
+   ],
+   [
+    "topics/bienes-raices-en-bolsa/index.html",
+    "título largo (81)"
+   ],
+   [
+    "topics/etf-y-fondos/index.html",
+    "título largo (71)"
+   ],
+   [
+    "topics/empezar-a-invertir/index.html",
+    "título largo (71)"
+   ],
+   [
+    "topics/trading-para-principiantes/index.html",
+    "título largo (78)"
+   ],
+   [
+    "topics/inflacion-y-ahorro/index.html",
+    "título largo (87)"
+   ],
+   [
+    "topics/analisis-fundamental/index.html",
+    "título largo (88)"
+   ],
+   [
+    "esparta/index.html",
+    "título largo (91)"
+   ],
+   [
+    "esparta/en/index.html",
+    "título largo (90)"
+   ],
+   [
+    "esparta/en/financial-discipline/index.html",
+    "título largo (72)"
+   ],
+   [
+    "esparta/en/morning-routine/index.html",
+    "título largo (71)"
+   ],
+   [
+    "esparta/rutina-de-manana/index.html",
+    "título largo (78)"
+   ],
+   [
+    "esparta/el-hombre-que-quieres-ser/index.html",
+    "título largo (71)"
+   ],
+   [
+    "esparta/mentalidad-espartana/index.html",
+    "título largo (72)"
+   ],
+   [
+    "p/learn-about-the-stock-market-course-in-spanish/index.html",
+    "título largo (87)"
+   ],
+   [
+    "p/trading-course-in-spanish/index.html",
+    "título largo (78)"
+   ],
+   [
+    "p/protect-yourself-against-inflation-spanish-version/index.html",
+    "título largo (99)"
+   ]
+  ],
+  "duplicados": []
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "titulos_meta",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

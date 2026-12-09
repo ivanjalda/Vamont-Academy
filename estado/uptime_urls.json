@@ -1,0 +1,40 @@
+{
+ "estado": "aviso",
+ "resumen": "0/7 direcciones responden 200 · fallan: https://valmontco.com/, https://valmontco.com/sitemap.xml, https://valmontco.com/aprende/",
+ "detalle": [
+  [
+   "https://valmontco.com/",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/sitemap.xml",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/aprende/",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/learn/",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/esparta/",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/p/el-abc-de-la-bolsa/",
+   "<urlopen error Tunnel connection failed:"
+  ],
+  [
+   "https://valmontco.com/legal/",
+   "<urlopen error Tunnel connection failed:"
+  ]
+ ],
+ "segundos": 1.5,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "uptime_urls",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
+}

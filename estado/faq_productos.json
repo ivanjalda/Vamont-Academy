@@ -1,0 +1,13 @@
+{
+ "resumen": "FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)",
+ "metricas": {
+  "fichas": 23
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Producto",
+ "motor": "faq_productos",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Producto"
+}

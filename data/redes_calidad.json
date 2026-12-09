@@ -1,0 +1,18 @@
+{
+ "_nota": "Filtro de calidad de redes de Valmont & Co.: solo fotos de aspecto real con el logo de la marca.",
+ "reglas": [
+  "Foto de aspecto real (escena, libro, escritorio, pantalla real) con el logo de Valmont & Co. visible",
+  "Nada de renders o dibujos digitales planos",
+  "Nada de recortes de fondo con borde feo",
+  "Sin promesas de ganancias ni cifras inventadas",
+  "Aviso: contenido educativo, no asesoramiento financiero"
+ ],
+ "palabras_prohibidas": [
+  "render plano",
+  "recorte feo",
+  "garantizado",
+  "hazte rico",
+  "sin riesgo"
+ ],
+ "logo": "assets/brand/vc-seal.png"
+}

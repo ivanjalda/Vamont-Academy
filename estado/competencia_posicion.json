@@ -1,0 +1,14 @@
+{
+ "resumen": "4 competidores · brechas frente a ellos: plan_anual, opiniones, prueba_gratis, cancela",
+ "acciones": [
+  "Cerrar brecha de venta: plan_anual",
+  "Cerrar brecha de venta: opiniones"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "competencia_posicion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

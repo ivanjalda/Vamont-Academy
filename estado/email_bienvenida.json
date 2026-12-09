@@ -1,0 +1,16 @@
+{
+ "resumen": "Secuencias de bienvenida ES/EN redactadas; se envían solo cuando el dueño las active en Brevo",
+ "acciones": [
+  "Revisar y cargar la secuencia en Brevo (automatización «alta de suscriptor»)"
+ ],
+ "dueno": [
+  "Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Embudos",
+ "motor": "email_bienvenida",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
+}

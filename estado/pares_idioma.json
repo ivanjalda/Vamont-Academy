@@ -1,0 +1,18 @@
+{
+ "estado": "ok",
+ "resumen": "3 obras de pago sin su edición pareja enlazada en el otro idioma (candidatas a traducir): 3 cursos/libros",
+ "acciones": [
+  "Preparar edición pareja de: real-estate-courses-on-the-stock-market-, trading-course-in-spanish"
+ ],
+ "detalle": [
+  "real-estate-courses-on-the-stock-market-in-spanish",
+  "trading-course-in-spanish",
+  "learn-about-the-stock-market-course-in-spanish"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Responsable de Producto",
+ "motor": "pares_idioma",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Producto"
+}

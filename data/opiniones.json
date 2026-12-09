@@ -1,0 +1,4 @@
+{
+ "_nota": "Solo opiniones reales con permiso por escrito. Campos: nombre, texto, origen, fecha, permiso (true). Vacío = no se publica nada.",
+ "opiniones": []
+}

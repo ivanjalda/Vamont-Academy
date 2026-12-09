@@ -1,0 +1,61 @@
+name: Motores del equipo Bóveda (una pasada diaria, ventas y calidad)
+
+# Todos los motores nuevos de Valmont & Co. en UNA sola ejecución diaria (hilos en paralelo).
+# Los semanales y mensuales rotan solos por día. El repositorio es público: minutos gratis, pero sin secretos en pantalla.
+on:
+  schedule:
+    - cron: "47 9 * * *"
+  workflow_dispatch:
+    inputs:
+      todos:
+        description: "Ejecutar TODOS los motores ahora (si no, solo los que tocan hoy)"
+        required: false
+        default: "no"
+        type: choice
+        options: ["no", "si"]
+
+permissions:
+  contents: write
+  actions: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: motores-boveda
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      MOTORES_TODOS: ${{ inputs.todos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Motores (todos en paralelo)
+        run: python motores/ejecutar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "boveda-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A estado propuestas data motores esparta temas topics glosario glossary sitemap.xml MOTORES.md ROLES.md INFORME_AL_DIRECTOR.md articulos aprende learn
+          git diff --cached --quiet || git commit -m "Bóveda: motores diarios (estado, propuestas y mejoras seguras de la web)"
+          for i in 1 2 3; do git pull --rebase -X ours && git push && break || sleep 5; done
+
+  publicar:
+    needs: motores
+    uses: ./.github/workflows/publicar-web.yml

@@ -1,0 +1,679 @@
+{
+ "version": 1,
+ "es": {
+  "titulo": "Zona Esparta",
+  "lema": "Disciplina, carácter y rutinas para hombres que quieren mejorar cada día",
+  "desc": "Zona Esparta de Valmont & Co.: mentalidad de guerrero, disciplina, rutinas de éxito y lo que un hombre debe saber y ser. Contenido gratis y cursos en preparación.",
+  "intro": "Zona Esparta es el rincón de Valmont & Co. para quien quiere más orden, más fuerza de carácter y más control sobre su vida. Aquí no hay atajos ni promesas de dinero fácil: hay hábitos, criterios y práctica. Todo el contenido es educativo y gratuito; los cursos y guías avanzadas están en preparación.",
+  "pilares": [
+   [
+    "mentalidad",
+    "Mentalidad guerrera",
+    "Disciplina, preparación y honor en la vida diaria."
+   ],
+   [
+    "rutinas",
+    "Rutinas de éxito",
+    "Mañanas, hábitos y sistemas que funcionan en tus días malos."
+   ],
+   [
+    "hombre-debe-saber",
+    "Lo que un hombre debe saber",
+    "Dinero, salud, oficios, comunicación y seguridad."
+   ],
+   [
+    "hombre-debe-ser",
+    "Lo que un hombre debe ser",
+    "Carácter, palabra, humildad y servicio."
+   ]
+  ],
+  "gratis_h": "Contenido gratuito",
+  "cursos_h": "Cursos y guías en preparación",
+  "testi_h": "Opiniones de lectores",
+  "testi_vacio": "Todavía no publicamos opiniones porque solo mostramos las de personas reales que nos dan permiso por escrito. Si has usado nuestro contenido, cuéntanos tu experiencia en info@valmontco.com.",
+  "reto_h": "Reto gratuito de 7 días",
+  "enlace_pago": "Ver los libros de Valmont & Co.",
+  "aviso": "Contenido educativo y de desarrollo personal. No es asesoramiento médico, psicológico ni financiero, y no promete resultados ni ingresos concretos. Los resultados dependen de cada persona. Invertir conlleva riesgo de pérdida. Si tienes un problema de salud, consulta a un profesional."
+ },
+ "en": {
+  "titulo": "Sparta Zone",
+  "lema": "Discipline, character and routines for men who want to improve every day",
+  "desc": "Valmont & Co. Sparta Zone: warrior mindset, discipline, success routines and what a man should know and be. Free content and courses in preparation.",
+  "intro": "Sparta Zone is the corner of Valmont & Co. for anyone who wants more order, stronger character and more control over their life. No shortcuts and no easy-money promises: habits, judgment and practice. All content is educational and free; advanced courses and guides are in preparation.",
+  "pilares": [
+   [
+    "mentalidad",
+    "Warrior mindset",
+    "Discipline, preparation and honor in daily life."
+   ],
+   [
+    "rutinas",
+    "Success routines",
+    "Mornings, habits and systems that work on your bad days."
+   ],
+   [
+    "hombre-debe-saber",
+    "What a man should know",
+    "Money, health, trades, communication and safety."
+   ],
+   [
+    "hombre-debe-ser",
+    "What a man should be",
+    "Character, word, humility and service."
+   ]
+  ],
+  "gratis_h": "Free content",
+  "cursos_h": "Courses and guides in preparation",
+  "testi_h": "Reader feedback",
+  "testi_vacio": "We do not publish testimonials yet because we only show those from real people who give written permission. If you have used our content, tell us at info@valmontco.com.",
+  "reto_h": "Free 7-day challenge",
+  "enlace_pago": "See the Valmont & Co. books",
+  "aviso": "Educational and personal-development content. It is not medical, psychological or financial advice and promises no specific results or income. Results vary by person. Investing involves risk of loss. If you have a health concern, consult a professional."
+ },
+ "articulos": [
+  {
+   "id": "mentalidad-espartana",
+   "pilar": "mentalidad",
+   "min": 5,
+   "es": {
+    "title": "La mentalidad espartana: disciplina antes que motivación",
+    "slug": "mentalidad-espartana",
+    "desc": "Qué es la mentalidad de guerrero en la vida diaria: disciplina, preparación y carácter, sin mitos ni promesas.",
+    "intro": "La motivación sube y baja con el día. La disciplina es la decisión de actuar aunque hoy no apetezca. Los espartanos entrenaban para una vida de deber; tú puedes tomar de ellos la parte útil: preparación, sobriedad y compromiso con lo que dices que vas a hacer.",
+    "sec": [
+     {
+      "h": "1. Entrena la decisión, no el ánimo",
+      "p": "Elige pocas cosas importantes y hazlas siempre, sea cual sea tu estado de ánimo. Un compromiso pequeño que cumples cada día construye más confianza en ti mismo que diez planes enormes abandonados.",
+      "li": [
+       "Define 3 acciones diarias no negociables.",
+       "Hazlas a la misma hora para que no dependan de una decisión nueva cada día.",
+       "Si fallas un día, vuelve al siguiente: nunca dos días seguidos."
+      ]
+     },
+     {
+      "h": "2. Prepárate antes de que lo necesites",
+      "p": "El guerrero no improvisa su equipo en plena batalla. Ahorra antes de la emergencia, entrena antes de la lesión, estudia antes del examen. La preparación es la forma más silenciosa de valentía.",
+      "li": []
+     },
+     {
+      "h": "3. Sobriedad: elige lo necesario",
+      "p": "Sobriedad no es sufrir: es no depender de lo que no controlas. Duerme bien, come con cabeza, gasta con intención y reduce el ruido que te distrae de lo importante.",
+      "li": []
+     },
+     {
+      "h": "4. Honor: cumple tu palabra",
+      "p": "Tu palabra es tu reputación. Promete menos, cumple más. Cuando te comprometes con alguien (incluido tú mismo), tratas ese compromiso como una deuda.",
+      "li": []
+     }
+    ],
+    "cierre": "Prueba esta semana una sola cosa: elige una acción pequeña y cúmplela siete días seguidos. Después, sube un escalón."
+   },
+   "en": {
+    "title": "The Spartan mindset: discipline before motivation",
+    "slug": "spartan-mindset",
+    "desc": "What a warrior mindset means in daily life: discipline, preparation and character, with no myths and no promises.",
+    "intro": "Motivation rises and falls with the day. Discipline is the decision to act even when you do not feel like it. The Spartans trained for a life of duty; you can borrow the useful part: preparation, restraint and keeping your word.",
+    "sec": [
+     {
+      "h": "1. Train the decision, not the mood",
+      "p": "Pick a few important things and do them no matter how you feel. A small commitment kept every day builds more self-trust than ten huge plans abandoned.",
+      "li": [
+       "Define 3 non-negotiable daily actions.",
+       "Do them at the same time so they do not need a fresh decision each day.",
+       "If you miss a day, restart the next one: never miss twice in a row."
+      ]
+     },
+     {
+      "h": "2. Prepare before you need it",
+      "p": "A warrior does not assemble his gear mid-battle. Save before the emergency, train before the injury, study before the exam. Preparation is the quietest form of courage.",
+      "li": []
+     },
+     {
+      "h": "3. Restraint: choose what is necessary",
+      "p": "Restraint is not suffering: it is not depending on what you cannot control. Sleep well, eat sensibly, spend with intention and reduce the noise that pulls you away from what matters.",
+      "li": []
+     },
+     {
+      "h": "4. Honor: keep your word",
+      "p": "Your word is your reputation. Promise less, deliver more. When you commit to someone (yourself included), treat that commitment as a debt.",
+      "li": []
+     }
+    ],
+    "cierre": "Try one thing this week: choose a small action and keep it seven days in a row. Then raise the bar one step."
+   }
+  },
+  {
+   "id": "rutina-de-manana",
+   "pilar": "rutinas",
+   "min": 4,
+   "es": {
+    "title": "Rutina de mañana de 60 minutos para empezar el día con control",
+    "slug": "rutina-de-manana",
+    "desc": "Una rutina de mañana sencilla y realista de 60 minutos: despertar, movimiento, mente y planificación.",
+    "intro": "No necesitas despertarte a las 4 de la mañana. Necesitas una secuencia corta, repetible y tuya. Esta es una base de 60 minutos que puedes adaptar a tu horario y a tu trabajo.",
+    "sec": [
+     {
+      "h": "Minutos 0-10: despertar sin pantalla",
+      "p": "Levántate a la primera alarma, bebe un vaso de agua, abre la ventana y respira. Deja el móvil fuera de la cama para no empezar el día reaccionando a los demás.",
+      "li": []
+     },
+     {
+      "h": "Minutos 10-30: mueve el cuerpo",
+      "p": "Camina, haz movilidad o una sesión corta de fuerza. El objetivo no es agotarte, sino empezar con energía. Si tienes algún problema de salud, consulta antes con un profesional.",
+      "li": []
+     },
+     {
+      "h": "Minutos 30-45: ordena la mente",
+      "p": "Escribe tres líneas: qué es lo más importante hoy, qué puede salir mal y qué harás si sale mal. Después, lee diez páginas de un libro que te haga mejor.",
+      "li": []
+     },
+     {
+      "h": "Minutos 45-60: prepara el día",
+      "p": "Ducha, desayuno sencillo y revisión de tu agenda. Elige una tarea importante y decide cuándo la harás.",
+      "li": [
+       "Una tarea importante antes de las 12:00.",
+       "Dos bloques de trabajo profundo sin notificaciones.",
+       "Una hora fija para terminar y descansar."
+      ]
+     }
+    ],
+    "cierre": "Empieza por 20 minutos si 60 te parece mucho. Lo importante es la constancia, no el tamaño."
+   },
+   "en": {
+    "title": "A 60-minute morning routine to start the day in control",
+    "slug": "morning-routine",
+    "desc": "A simple, realistic 60-minute morning routine: waking up, movement, mind and planning.",
+    "intro": "You do not need to wake up at 4 a.m. You need a short, repeatable sequence that is yours. This is a 60-minute base you can adapt to your schedule and your job.",
+    "sec": [
+     {
+      "h": "Minutes 0-10: wake up screen-free",
+      "p": "Get up at the first alarm, drink a glass of water, open the window and breathe. Keep your phone out of bed so you do not start the day reacting to others.",
+      "li": []
+     },
+     {
+      "h": "Minutes 10-30: move your body",
+      "p": "Walk, do mobility work or a short strength session. The goal is not exhaustion but a strong start. If you have any health condition, check with a professional first.",
+      "li": []
+     },
+     {
+      "h": "Minutes 30-45: order your mind",
+      "p": "Write three lines: what matters most today, what could go wrong, and what you will do if it does. Then read ten pages of a book that makes you better.",
+      "li": []
+     },
+     {
+      "h": "Minutes 45-60: prepare the day",
+      "p": "Shower, a simple breakfast and a look at your calendar. Choose one important task and decide when you will do it.",
+      "li": [
+       "One important task before noon.",
+       "Two deep-work blocks without notifications.",
+       "A fixed time to finish and rest."
+      ]
+     }
+    ],
+    "cierre": "Start with 20 minutes if 60 feels like too much. Consistency matters more than size."
+   }
+  },
+  {
+   "id": "habitos",
+   "pilar": "rutinas",
+   "min": 4,
+   "es": {
+    "title": "Hábitos que no dependen del ánimo: 5 reglas simples",
+    "slug": "habitos-que-no-dependen-del-animo",
+    "desc": "Cinco reglas prácticas para construir hábitos duraderos: empezar pequeño, medir, enlazar y recuperarse de los fallos.",
+    "intro": "Casi todos empezamos con ganas y abandonamos por cansancio. Los hábitos duraderos se diseñan para funcionar en tus días malos, no en los buenos.",
+    "sec": [
+     {
+      "h": "Regla 1: hazlo tan pequeño que sea imposible fallar",
+      "p": "Diez flexiones, una página, cinco minutos. Lo pequeño crea identidad: «soy alguien que lo hace». Después ya habrá tiempo de crecer.",
+      "li": []
+     },
+     {
+      "h": "Regla 2: enlázalo a algo que ya haces",
+      "p": "«Después de preparar el café, escribo mi lista del día». Un hábito nuevo pegado a uno antiguo se recuerda solo.",
+      "li": []
+     },
+     {
+      "h": "Regla 3: mídelo con una marca visible",
+      "p": "Marca una X en el calendario cada día cumplido. Ver la cadena es motivador y te avisa cuando se rompe.",
+      "li": []
+     },
+     {
+      "h": "Regla 4: prepara el entorno",
+      "p": "Deja la ropa de entrenar lista, quita las tentaciones de la vista y pon lo importante a la mano. Menos fricción, más constancia.",
+      "li": []
+     },
+     {
+      "h": "Regla 5: la regla del «nunca dos veces»",
+      "p": "Un fallo es un accidente; dos es el inicio de otro hábito. Si hoy fallas, mañana haz la versión mínima.",
+      "li": []
+     }
+    ],
+    "cierre": "Elige un solo hábito, aplica las cinco reglas durante 21 días y revisa qué cambió."
+   },
+   "en": {
+    "title": "Habits that do not depend on mood: 5 simple rules",
+    "slug": "habits-that-do-not-depend-on-mood",
+    "desc": "Five practical rules to build lasting habits: start small, track, anchor and recover from misses.",
+    "intro": "Most of us start with enthusiasm and quit from tiredness. Lasting habits are designed to work on your bad days, not your good ones.",
+    "sec": [
+     {
+      "h": "Rule 1: make it so small you cannot fail",
+      "p": "Ten push-ups, one page, five minutes. Small things build identity: 'I am someone who does this'. Growth can come later.",
+      "li": []
+     },
+     {
+      "h": "Rule 2: anchor it to something you already do",
+      "p": "'After I make coffee, I write my daily list.' A new habit attached to an old one remembers itself.",
+      "li": []
+     },
+     {
+      "h": "Rule 3: track it with a visible mark",
+      "p": "Mark an X on the calendar for each day done. Seeing the chain motivates you and warns you when it breaks.",
+      "li": []
+     },
+     {
+      "h": "Rule 4: set up your environment",
+      "p": "Lay out your training clothes, hide temptations and keep what matters within reach. Less friction, more consistency.",
+      "li": []
+     },
+     {
+      "h": "Rule 5: the 'never twice' rule",
+      "p": "One miss is an accident; two is the start of another habit. If you miss today, do the minimum version tomorrow.",
+      "li": []
+     }
+    ],
+    "cierre": "Pick one habit, apply the five rules for 21 days and review what changed."
+   }
+  },
+  {
+   "id": "doce-cosas",
+   "pilar": "hombre-debe-saber",
+   "min": 6,
+   "es": {
+    "title": "12 cosas que todo hombre debería saber hacer",
+    "slug": "doce-cosas-que-todo-hombre-debe-saber",
+    "desc": "Doce competencias básicas de la vida adulta: dinero, salud, hogar, comunicación y seguridad personal.",
+    "intro": "Ser competente es una forma de libertad. Esta lista no es una competición: es un punto de partida para revisar qué sabes ya y qué te falta aprender.",
+    "sec": [
+     {
+      "h": "Dinero",
+      "p": "Llevar un presupuesto sencillo, tener un fondo de emergencia de varios meses de gastos y entender qué es el interés compuesto, la inflación y la diferencia entre ahorrar e invertir.",
+      "li": [
+       "Hacer un presupuesto mensual.",
+       "Construir un fondo de emergencia.",
+       "Entender los conceptos básicos de inversión (con fuentes educativas)."
+      ]
+     },
+     {
+      "h": "Salud",
+      "p": "Saber qué comer de forma sensata, dormir lo suficiente, moverte con regularidad y pedir ayuda médica a tiempo. Conocer los primeros auxilios básicos (RCP y atragantamiento) con un curso oficial.",
+      "li": [
+       "Primeros auxilios básicos.",
+       "Un plan de movimiento semanal.",
+       "Revisiones médicas periódicas."
+      ]
+     },
+     {
+      "h": "Hogar y oficios",
+      "p": "Cocinar cinco comidas sanas, hacer la colada, arreglar un grifo sencillo, cambiar una rueda y manejar herramientas básicas.",
+      "li": [
+       "Cocinar 5 platos.",
+       "Reparaciones básicas.",
+       "Cambiar una rueda."
+      ]
+     },
+     {
+      "h": "Comunicación y carácter",
+      "p": "Escuchar sin interrumpir, pedir perdón, decir no con respeto, hablar en público con claridad y negociar sin humillar a nadie.",
+      "li": [
+       "Escucha activa.",
+       "Hablar en público.",
+       "Negociar con respeto."
+      ]
+     },
+     {
+      "h": "Seguridad y responsabilidad",
+      "p": "Proteger tus cuentas con contraseñas seguras, conocer tus derechos y deberes legales básicos, y saber qué hacer en una emergencia.",
+      "li": []
+     }
+    ],
+    "cierre": "Elige las dos que menos dominas y dedícales una hora a la semana durante un mes."
+   },
+   "en": {
+    "title": "12 things every man should know how to do",
+    "slug": "twelve-things-every-man-should-know",
+    "desc": "Twelve core adult skills: money, health, home, communication and personal safety.",
+    "intro": "Competence is a form of freedom. This list is not a contest: it is a starting point to check what you already know and what you still need to learn.",
+    "sec": [
+     {
+      "h": "Money",
+      "p": "Keep a simple budget, hold an emergency fund of several months of expenses, and understand compound interest, inflation and the difference between saving and investing.",
+      "li": [
+       "Make a monthly budget.",
+       "Build an emergency fund.",
+       "Learn investing basics (from educational sources)."
+      ]
+     },
+     {
+      "h": "Health",
+      "p": "Know how to eat sensibly, sleep enough, move regularly and seek medical help in time. Learn basic first aid (CPR and choking) through an official course.",
+      "li": [
+       "Basic first aid.",
+       "A weekly movement plan.",
+       "Regular check-ups."
+      ]
+     },
+     {
+      "h": "Home and trades",
+      "p": "Cook five healthy meals, do laundry, fix a simple faucet, change a tire and handle basic tools.",
+      "li": [
+       "Cook 5 dishes.",
+       "Basic repairs.",
+       "Change a tire."
+      ]
+     },
+     {
+      "h": "Communication and character",
+      "p": "Listen without interrupting, apologize, say no respectfully, speak in public clearly and negotiate without humiliating anyone.",
+      "li": [
+       "Active listening.",
+       "Public speaking.",
+       "Respectful negotiation."
+      ]
+     },
+     {
+      "h": "Safety and responsibility",
+      "p": "Protect your accounts with strong passwords, know your basic legal rights and duties, and know what to do in an emergency.",
+      "li": []
+     }
+    ],
+    "cierre": "Pick the two you know least and give each one hour a week for a month."
+   }
+  },
+  {
+   "id": "el-hombre-que-quieres-ser",
+   "pilar": "hombre-debe-ser",
+   "min": 5,
+   "es": {
+    "title": "El hombre que quieres ser: carácter, palabra y servicio",
+    "slug": "el-hombre-que-quieres-ser",
+    "desc": "Cualidades de carácter que importan más que la fuerza: responsabilidad, palabra, humildad, servicio y autodominio.",
+    "intro": "La fuerza física se nota a primera vista; el carácter se nota con el tiempo. Estas son cinco cualidades que merece la pena entrenar cada día.",
+    "sec": [
+     {
+      "h": "Responsabilidad",
+      "p": "Hacerse cargo de lo propio sin buscar culpables: tu trabajo, tu salud, tus finanzas, tu familia. Responsabilidad no es carga, es poder: lo que es tuyo, puedes cambiarlo.",
+      "li": []
+     },
+     {
+      "h": "Palabra",
+      "p": "Decir la verdad aunque incomode y cumplir lo prometido. Quien cuida su palabra gana confianza, y la confianza abre puertas que el dinero no abre.",
+      "li": []
+     },
+     {
+      "h": "Humildad",
+      "p": "Aprender de cualquiera, pedir ayuda y reconocer errores. La humildad no es debilidad; es la condición para mejorar.",
+      "li": []
+     },
+     {
+      "h": "Servicio",
+      "p": "Ser útil a otros: a tu familia, a tu comunidad, a tus compañeros. El carácter se forma cuando haces algo por alguien que no puede devolverte el favor.",
+      "li": []
+     },
+     {
+      "h": "Autodominio",
+      "p": "Gobernar tus impulsos: la ira, el gasto, la pantalla, la comida. No se trata de no sentir, sino de elegir qué haces con lo que sientes.",
+      "li": []
+     }
+    ],
+    "cierre": "Escribe en una hoja cómo quieres que te describan dentro de diez años y elige una acción de hoy que apunte hacia esa descripción."
+   },
+   "en": {
+    "title": "The man you want to be: character, word and service",
+    "slug": "the-man-you-want-to-be",
+    "desc": "Character traits that matter more than strength: responsibility, word, humility, service and self-mastery.",
+    "intro": "Physical strength shows at first glance; character shows over time. These are five qualities worth training every day.",
+    "sec": [
+     {
+      "h": "Responsibility",
+      "p": "Own what is yours without hunting for someone to blame: your work, health, finances and family. Responsibility is not a burden, it is power: what is yours, you can change.",
+      "li": []
+     },
+     {
+      "h": "Word",
+      "p": "Tell the truth even when it is uncomfortable and do what you promised. People who guard their word earn trust, and trust opens doors money cannot.",
+      "li": []
+     },
+     {
+      "h": "Humility",
+      "p": "Learn from anyone, ask for help and admit mistakes. Humility is not weakness; it is the condition for improvement.",
+      "li": []
+     },
+     {
+      "h": "Service",
+      "p": "Be useful to others: your family, your community, your teammates. Character forms when you do something for someone who cannot repay you.",
+      "li": []
+     },
+     {
+      "h": "Self-mastery",
+      "p": "Govern your impulses: anger, spending, screens, food. It is not about not feeling, it is about choosing what you do with what you feel.",
+      "li": []
+     }
+    ],
+    "cierre": "Write on a sheet how you want to be described ten years from now and choose one action today that points toward it."
+   }
+  },
+  {
+   "id": "disciplina-financiera",
+   "pilar": "hombre-debe-saber",
+   "min": 5,
+   "es": {
+    "title": "Disciplina financiera: la base de la libertad personal",
+    "slug": "disciplina-financiera",
+    "desc": "Principios de disciplina con el dinero: presupuesto, fondo de emergencia, deuda, inversión a largo plazo y aprender antes de invertir.",
+    "intro": "Lo que se aplica al entrenamiento se aplica al dinero: gana quien repite lo correcto durante años. Este artículo es educativo; no es asesoramiento financiero y no promete resultados. Invertir conlleva riesgo de pérdida.",
+    "sec": [
+     {
+      "h": "1. Conoce a dónde va tu dinero",
+      "p": "Apunta ingresos y gastos durante un mes. No para juzgarte, sino para ver con claridad. Lo que se mide, se puede mejorar.",
+      "li": []
+     },
+     {
+      "h": "2. Primero la reserva",
+      "p": "Antes de invertir, construye una reserva para emergencias en una cuenta separada. Te protege de tener que vender en mal momento.",
+      "li": []
+     },
+     {
+      "h": "3. Cuidado con la deuda cara",
+      "p": "Las deudas con intereses altos erosionan cualquier plan. Entiende cuánto pagas realmente y ordena qué liquidar primero.",
+      "li": []
+     },
+     {
+      "h": "4. Aprende antes de invertir",
+      "p": "Invertir sin entender es apostar. Empieza por lo básico: qué es una acción, un ETF, la diversificación y el riesgo. En Valmont & Co. tienes una edición gratuita para dar el primer paso.",
+      "li": []
+     },
+     {
+      "h": "5. Piensa en décadas, no en días",
+      "p": "El tiempo y la constancia importan más que acertar el momento. Aun así, ninguna estrategia está libre de riesgo: diversifica y consulta a un profesional si lo necesitas.",
+      "li": []
+     }
+    ],
+    "cierre": "Siguiente paso: lee gratis «El ABC de la bolsa» y apunta tus gastos de este mes."
+   },
+   "en": {
+    "title": "Financial discipline: the foundation of personal freedom",
+    "slug": "financial-discipline",
+    "desc": "Principles of money discipline: budgeting, emergency fund, debt, long-term investing and learning before investing.",
+    "intro": "What applies to training applies to money: those who repeat the right things for years win. This article is educational; it is not financial advice and promises no results. Investing involves risk of loss.",
+    "sec": [
+     {
+      "h": "1. Know where your money goes",
+      "p": "Track income and expenses for a month. Not to judge yourself, but to see clearly. What you measure, you can improve.",
+      "li": []
+     },
+     {
+      "h": "2. Reserve first",
+      "p": "Before investing, build an emergency reserve in a separate account. It protects you from having to sell at a bad time.",
+      "li": []
+     },
+     {
+      "h": "3. Beware expensive debt",
+      "p": "High-interest debt erodes any plan. Understand what you really pay and decide what to clear first.",
+      "li": []
+     },
+     {
+      "h": "4. Learn before you invest",
+      "p": "Investing without understanding is gambling. Start with the basics: what a share is, an ETF, diversification and risk. Valmont & Co. has a free edition to take the first step.",
+      "li": []
+     },
+     {
+      "h": "5. Think in decades, not days",
+      "p": "Time and consistency matter more than timing. Still, no strategy is free of risk: diversify and consult a professional if you need to.",
+      "li": []
+     }
+    ],
+    "cierre": "Next step: read the free beginner's edition and track this month's spending."
+   }
+  }
+ ],
+ "reto": {
+  "es": {
+   "slug": "reto-7-dias",
+   "title": "Reto gratuito de 7 días: disciplina en pequeño",
+   "desc": "Un reto de siete días con una acción pequeña por día para entrenar disciplina, cuerpo, mente y dinero.",
+   "dias": [
+    "Día 1 — Orden: haz la cama y ordena tu espacio de trabajo. Anota tus 3 acciones diarias.",
+    "Día 2 — Cuerpo: 20 minutos de caminata o ejercicio. Bebe agua antes que café.",
+    "Día 3 — Mente: 10 páginas de lectura sin móvil cerca.",
+    "Día 4 — Dinero: apunta todo lo que gastes hoy y revisa una suscripción que no uses.",
+    "Día 5 — Palabra: cumple un compromiso pendiente con alguien (incluido tú).",
+    "Día 6 — Servicio: haz algo útil por otra persona sin esperar nada.",
+    "Día 7 — Revisión: escribe qué funcionó, qué no y tu acción diaria para la próxima semana."
+   ],
+   "cierre": "Repite el reto con una acción más difícil la semana siguiente."
+  },
+  "en": {
+   "slug": "7-day-challenge",
+   "title": "Free 7-day challenge: discipline in small steps",
+   "desc": "A seven-day challenge with one small action a day to train discipline, body, mind and money.",
+   "dias": [
+    "Day 1 — Order: make your bed and tidy your workspace. Write your 3 daily actions.",
+    "Day 2 — Body: 20 minutes of walking or exercise. Drink water before coffee.",
+    "Day 3 — Mind: 10 pages of reading with your phone out of reach.",
+    "Day 4 — Money: write down everything you spend today and review one subscription you do not use.",
+    "Day 5 — Word: keep one pending commitment to someone (yourself included).",
+    "Day 6 — Service: do something useful for someone without expecting anything.",
+    "Day 7 — Review: write what worked, what did not and your daily action for next week."
+   ],
+   "cierre": "Repeat the challenge next week with one harder action."
+  }
+ },
+ "cursos": [
+  {
+   "id": "disciplina-30-dias",
+   "estado": "en preparación",
+   "es": {
+    "titulo": "Curso «Disciplina Espartana: 30 días»",
+    "para": "Hombres que quieren construir hábitos estables sin depender del ánimo.",
+    "formato": "Curso en vídeo corto + hoja de trabajo diaria",
+    "modulos": [
+     "Módulo 1 — Identidad y valores: quién quieres ser",
+     "Módulo 2 — Sistemas de hábitos: empezar pequeño, medir y recuperarse",
+     "Módulo 3 — Cuerpo: movimiento, sueño y alimentación sensata",
+     "Módulo 4 — Mente: foco, lectura y control de pantallas",
+     "Módulo 5 — Dinero: presupuesto, reserva y primeros pasos para invertir con método",
+     "Módulo 6 — Plan de 90 días y revisión semanal"
+    ]
+   },
+   "en": {
+    "titulo": "Course “Spartan Discipline: 30 days”",
+    "para": "Men who want to build stable habits without depending on mood.",
+    "formato": "Short video course + daily worksheet",
+    "modulos": [
+     "Module 1 — Identity and values: who you want to be",
+     "Module 2 — Habit systems: start small, track and recover",
+     "Module 3 — Body: movement, sleep and sensible eating",
+     "Module 4 — Mind: focus, reading and screen control",
+     "Module 5 — Money: budget, reserve and first steps to invest with a method",
+     "Module 6 — 90-day plan and weekly review"
+    ]
+   }
+  },
+  {
+   "id": "manual-hombre-completo",
+   "estado": "en preparación",
+   "es": {
+    "titulo": "Guía «El manual del hombre completo»",
+    "para": "Quien quiere dominar las competencias básicas de la vida adulta.",
+    "formato": "Guía digital ilustrada (PDF)",
+    "modulos": [
+     "Cap. 1 — Dinero básico",
+     "Cap. 2 — Salud y primeros auxilios",
+     "Cap. 3 — Hogar y oficios",
+     "Cap. 4 — Cocina esencial",
+     "Cap. 5 — Comunicación y negociación",
+     "Cap. 6 — Seguridad digital y personal",
+     "Cap. 7 — Trabajo y carrera",
+     "Cap. 8 — Carácter y servicio"
+    ]
+   },
+   "en": {
+    "titulo": "Guide “The Complete Man's Manual”",
+    "para": "Anyone who wants to master the core skills of adult life.",
+    "formato": "Illustrated digital guide (PDF)",
+    "modulos": [
+     "Ch. 1 — Money basics",
+     "Ch. 2 — Health and first aid",
+     "Ch. 3 — Home and trades",
+     "Ch. 4 — Essential cooking",
+     "Ch. 5 — Communication and negotiation",
+     "Ch. 6 — Digital and personal security",
+     "Ch. 7 — Work and career",
+     "Ch. 8 — Character and service"
+    ]
+   }
+  },
+  {
+   "id": "plan-financiero",
+   "estado": "en preparación",
+   "es": {
+    "titulo": "Guía «Plan financiero del guerrero»",
+    "para": "Quien quiere ordenar su dinero y aprender a invertir con método (educativo, sin asesoramiento).",
+    "formato": "Guía digital + plantillas de presupuesto",
+    "modulos": [
+     "Cap. 1 — Radiografía de tus finanzas",
+     "Cap. 2 — Reserva de emergencia",
+     "Cap. 3 — Deuda: cómo salir con orden",
+     "Cap. 4 — Conceptos de inversión: riesgo, diversificación, tiempo",
+     "Cap. 5 — Errores frecuentes del principiante",
+     "Cap. 6 — Tu revisión mensual"
+    ]
+   },
+   "en": {
+    "titulo": "Guide “The Warrior's Financial Plan”",
+    "para": "Anyone who wants to organize their money and learn to invest with a method (educational, not advice).",
+    "formato": "Digital guide + budget templates",
+    "modulos": [
+     "Ch. 1 — X-ray of your finances",
+     "Ch. 2 — Emergency reserve",
+     "Ch. 3 — Debt: getting out in order",
+     "Ch. 4 — Investing concepts: risk, diversification, time",
+     "Ch. 5 — Common beginner mistakes",
+     "Ch. 6 — Your monthly review"
+    ]
+   }
+  }
+ ],
+ "productos_relacionados": {
+  "es": [
+   "el-abc-de-la-bolsa",
+   "protect-yourself-against-inflation-spanish-version"
+  ],
+  "en": [
+   "the-abcs-of-the-digital-stock-market-english-version",
+   "protect-yourself-from-inflation-english-version-digital-guide"
+  ]
+ }
+}

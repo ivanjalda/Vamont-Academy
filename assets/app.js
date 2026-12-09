@@ -3,7 +3,7 @@
   "use strict";
   var T = {
     es: {
-      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/mercados", "Escuela de Mercados"], ["#/articulos", "Artículos"], ["#/s/subs", "Suscripciones"]],
+      nav: [["#/", "Inicio"], ["#/s/free", "Gratis"], ["#/s/book", "Libros"], ["#/s/guide", "Guías"], ["#/s/course", "Cursos"], ["#/mercados", "Escuela de Mercados"], ["#/articulos", "Artículos"], ["#/s/subs", "Suscripciones"], ["/esparta/", "Zona Esparta"]],
       hero: "Aprende a invertir en bolsa con método",
       heroSub: "Libros digitales, guías ilustradas y cursos en vídeo sobre el mercado de valores. Descarga inmediata tras el pago.",
       cta: "Empieza gratis", ctaB: "Ver libros",
@@ -49,7 +49,7 @@
       subsSoon: "Muy pronto · Avísame", subsFree: "Gratis y Premium: empieza gratis hoy y pasa a Premium cuando quieras."
     },
     en: {
-      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/articulos", "Articles"], ["#/s/subs", "Subscriptions"]],
+      nav: [["#/", "Home"], ["#/s/free", "Free"], ["#/s/book", "Books"], ["#/s/guide", "Guides"], ["#/s/course", "Courses"], ["#/mercados", "Markets School"], ["#/articulos", "Articles"], ["#/s/subs", "Subscriptions"], ["/esparta/en/", "Sparta Zone"]],
       hero: "Learn to invest in the stock market with a method",
       heroSub: "Digital books, illustrated guides and video courses on the stock market. Instant download after payment.",
       cta: "Start free", ctaB: "See books",

@@ -1,0 +1,14 @@
+{
+ "estado": "ok",
+ "resumen": "Catálogo: 23 productos · 0 con precio/título/enlace cambiado · 0 nuevos · 0 desaparecidos",
+ "detalle": {
+  "cambiados": [],
+  "quitados": []
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Responsable de Producto",
+ "motor": "cambios_catalogo",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Producto"
+}

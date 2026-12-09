@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-12-09",
+ "motores_hoy": 60,
+ "ok": 53,
+ "avisos": 7,
+ "errores": 0,
+ "segundos": 1.8,
+ "aplicados": [
+  "INFORME_AL_DIRECTOR.md"
+ ],
+ "propuestas": [
+  "propuestas/afiliados_socios.md",
+  "propuestas/amazon_kdp.md",
+  "propuestas/bundles_precios.md",
+  "propuestas/calendario_estacional.md",
+  "propuestas/competencia_posicion.md",
+  "propuestas/cta_variantes.md",
+  "propuestas/email_bienvenida.md",
+  "propuestas/email_recuperacion.md",
+  "propuestas/embudo_gratis_pago.md",
+  "propuestas/esparta_calendario.md",
+  "propuestas/esparta_cursos.md",
+  "propuestas/esparta_opiniones.md",
+  "propuestas/hispanos_eeuu.md",
+  "propuestas/instagram_carruseles.md",
+  "propuestas/lead_magnets.md",
+  "propuestas/linkedin_hilos.md",
+  "propuestas/marketplaces_borradores.md",
+  "propuestas/newsletter_semanal.md",
+  "propuestas/pinterest_pines.md",
+  "propuestas/precios_coherencia.md",
+  "propuestas/prensa_pitches.md",
+  "propuestas/reddit_quora.md",
+  "propuestas/resenas_reales.md",
+  "propuestas/seo_brechas.md",
+  "propuestas/tiktok_ganchos.md",
+  "propuestas/youtube_guiones.md"
+ ],
+ "ia": {}
+}

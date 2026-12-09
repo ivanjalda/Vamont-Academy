@@ -1,0 +1,115 @@
+{
+ "estado": "aviso",
+ "resumen": "31 páginas con problemas de encabezados de 97",
+ "detalle": [
+  [
+   "cart.html",
+   "H1=0"
+  ],
+  [
+   "googleca7daaefe3656615.html",
+   "H1=0"
+  ],
+  [
+   "aprende/index.html",
+   "salto de nivel"
+  ],
+  [
+   "glossary/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/learn-about-the-stock-market-course-in-spanish/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/trading-course-in-spanish/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/protect-yourself-against-inflation-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/guide-to-real-estate-on-the-stock-market/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/el-abc-de-la-bolsa/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/complete-trading-guide-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/trading-group-subscription-1-month/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/get-to-know-the-stock-market-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/real-estate-courses-on-the-stock-market-in-spanish/index.html",
+   "salto de nivel"
+  ],
+  [
+   "glosario/index.html",
+   "salto de nivel"
+  ],
+  [
+   "learn/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
+   "salto de nivel"
+  ]
+ ],
+ "acciones": [
+  "Corregir encabezados de cart.html"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "encabezados",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

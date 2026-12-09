@@ -1,0 +1,13 @@
+{
+ "resumen": "3 flujos de recuperación redactados (carrito, dudas, reactivación); no se envía nada sin aprobación",
+ "acciones": [
+  "Aprobar flujo de carrito abandonado en Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Embudos",
+ "motor": "email_recuperacion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
+}

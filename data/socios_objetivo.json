@@ -1,0 +1,46 @@
+{
+ "objetivos": [
+  {
+   "tipo": "Newsletters de finanzas personales",
+   "idioma": "EN/ES",
+   "como": "ofrecer copia gratuita y comisión por referido",
+   "porque": "audiencia que ya busca aprender a invertir"
+  },
+  {
+   "tipo": "Canales de YouTube de educación financiera (pequeños y medianos)",
+   "idioma": "ES",
+   "como": "colaboración con guía gratuita para su comunidad",
+   "porque": "confianza y audiencia hispana en EE. UU."
+  },
+  {
+   "tipo": "Blogs de finanzas para inmigrantes e hispanos en EE. UU.",
+   "idioma": "ES/EN",
+   "como": "artículo invitado + enlace al recurso gratis",
+   "porque": "tema ITIN, cuentas y primeros pasos"
+  },
+  {
+   "tipo": "Podcasts de inversión para principiantes",
+   "idioma": "EN/ES",
+   "como": "entrevista de invitado sobre lectura de balances",
+   "porque": "alcance cualificado"
+  },
+  {
+   "tipo": "Comunidades de universitarios y clubes de inversión",
+   "idioma": "EN",
+   "como": "ofrecer sesión gratuita + guías",
+   "porque": "público que quiere aprender"
+  },
+  {
+   "tipo": "Bibliotecas públicas y centros comunitarios",
+   "idioma": "ES/EN",
+   "como": "donar acceso al recurso introductorio gratuito",
+   "porque": "educación financiera accesible"
+  },
+  {
+   "tipo": "Creadores de contenido de disciplina y fitness (para Zona Esparta)",
+   "idioma": "ES/EN",
+   "como": "intercambio de contenido, sin promesas de ingresos",
+   "porque": "audiencia afín a hábitos y carácter"
+  }
+ ]
+}

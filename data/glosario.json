@@ -1,0 +1,344 @@
+{
+ "terminos": [
+  {
+   "es": {
+    "t": "Acción",
+    "d": "Parte del capital de una empresa; quien la posee es propietario de una fracción de ella."
+   },
+   "en": {
+    "t": "Share (stock)",
+    "d": "A unit of ownership in a company; holders own a fraction of it."
+   }
+  },
+  {
+   "es": {
+    "t": "ETF",
+    "d": "Fondo que cotiza en bolsa y replica un índice o una cesta de activos."
+   },
+   "en": {
+    "t": "ETF",
+    "d": "An exchange-traded fund that tracks an index or a basket of assets."
+   }
+  },
+  {
+   "es": {
+    "t": "Fondo indexado",
+    "d": "Fondo de inversión que replica un índice con gestión pasiva y costes bajos."
+   },
+   "en": {
+    "t": "Index fund",
+    "d": "A fund that tracks an index with passive management and low costs."
+   }
+  },
+  {
+   "es": {
+    "t": "Diversificación",
+    "d": "Repartir la inversión entre distintos activos para reducir el impacto de uno solo."
+   },
+   "en": {
+    "t": "Diversification",
+    "d": "Spreading investments across assets to reduce the impact of any single one."
+   }
+  },
+  {
+   "es": {
+    "t": "Interés compuesto",
+    "d": "Intereses que generan nuevos intereses con el paso del tiempo."
+   },
+   "en": {
+    "t": "Compound interest",
+    "d": "Interest that earns further interest over time."
+   }
+  },
+  {
+   "es": {
+    "t": "Inflación",
+    "d": "Aumento general de los precios que reduce el poder adquisitivo."
+   },
+   "en": {
+    "t": "Inflation",
+    "d": "A general rise in prices that reduces purchasing power."
+   }
+  },
+  {
+   "es": {
+    "t": "Dividendo",
+    "d": "Parte de los beneficios que una empresa reparte a sus accionistas."
+   },
+   "en": {
+    "t": "Dividend",
+    "d": "A portion of profits a company distributes to shareholders."
+   }
+  },
+  {
+   "es": {
+    "t": "Rentabilidad por dividendo",
+    "d": "Dividendo anual dividido entre el precio de la acción."
+   },
+   "en": {
+    "t": "Dividend yield",
+    "d": "Annual dividend divided by the share price."
+   }
+  },
+  {
+   "es": {
+    "t": "PER (P/E)",
+    "d": "Precio de la acción dividido entre el beneficio por acción; sirve para comparar valoraciones."
+   },
+   "en": {
+    "t": "P/E ratio",
+    "d": "Share price divided by earnings per share; used to compare valuations."
+   }
+  },
+  {
+   "es": {
+    "t": "Valor intrínseco",
+    "d": "Estimación del valor de una empresa según sus fundamentos."
+   },
+   "en": {
+    "t": "Intrinsic value",
+    "d": "An estimate of a company's worth based on its fundamentals."
+   }
+  },
+  {
+   "es": {
+    "t": "Margen de seguridad",
+    "d": "Diferencia entre el valor estimado y el precio pagado, como colchón ante errores."
+   },
+   "en": {
+    "t": "Margin of safety",
+    "d": "The gap between estimated value and price paid, as a cushion against errors."
+   }
+  },
+  {
+   "es": {
+    "t": "Balance general",
+    "d": "Estado financiero que muestra activos, pasivos y patrimonio."
+   },
+   "en": {
+    "t": "Balance sheet",
+    "d": "A financial statement showing assets, liabilities and equity."
+   }
+  },
+  {
+   "es": {
+    "t": "Cuenta de resultados",
+    "d": "Estado que muestra ingresos, gastos y beneficio en un periodo."
+   },
+   "en": {
+    "t": "Income statement",
+    "d": "A statement showing revenue, expenses and profit over a period."
+   }
+  },
+  {
+   "es": {
+    "t": "Flujo de caja libre",
+    "d": "Efectivo que genera una empresa tras sus inversiones necesarias."
+   },
+   "en": {
+    "t": "Free cash flow",
+    "d": "Cash a company generates after necessary investments."
+   }
+  },
+  {
+   "es": {
+    "t": "Capitalización bursátil",
+    "d": "Precio de la acción multiplicado por el número de acciones."
+   },
+   "en": {
+    "t": "Market capitalization",
+    "d": "Share price multiplied by the number of shares."
+   }
+  },
+  {
+   "es": {
+    "t": "Orden de mercado",
+    "d": "Orden para comprar o vender al mejor precio disponible en ese momento."
+   },
+   "en": {
+    "t": "Market order",
+    "d": "An order to buy or sell at the best available price right now."
+   }
+  },
+  {
+   "es": {
+    "t": "Orden limitada",
+    "d": "Orden que se ejecuta solo al precio fijado o mejor."
+   },
+   "en": {
+    "t": "Limit order",
+    "d": "An order that executes only at the set price or better."
+   }
+  },
+  {
+   "es": {
+    "t": "Orden stop",
+    "d": "Orden que se activa cuando el precio alcanza un nivel determinado."
+   },
+   "en": {
+    "t": "Stop order",
+    "d": "An order that activates when the price reaches a set level."
+   }
+  },
+  {
+   "es": {
+    "t": "Soporte",
+    "d": "Nivel de precio donde históricamente ha habido interés comprador."
+   },
+   "en": {
+    "t": "Support",
+    "d": "A price level where buying interest has historically appeared."
+   }
+  },
+  {
+   "es": {
+    "t": "Resistencia",
+    "d": "Nivel de precio donde históricamente ha habido presión vendedora."
+   },
+   "en": {
+    "t": "Resistance",
+    "d": "A price level where selling pressure has historically appeared."
+   }
+  },
+  {
+   "es": {
+    "t": "Liquidez",
+    "d": "Facilidad para comprar o vender un activo sin mover mucho su precio."
+   },
+   "en": {
+    "t": "Liquidity",
+    "d": "How easily an asset can be bought or sold without moving its price much."
+   }
+  },
+  {
+   "es": {
+    "t": "Volatilidad",
+    "d": "Intensidad de las variaciones del precio de un activo."
+   },
+   "en": {
+    "t": "Volatility",
+    "d": "How strongly an asset's price fluctuates."
+   }
+  },
+  {
+   "es": {
+    "t": "REIT",
+    "d": "Sociedad que posee o financia inmuebles y cotiza en bolsa."
+   },
+   "en": {
+    "t": "REIT",
+    "d": "A listed company that owns or finances real estate."
+   }
+  },
+  {
+   "es": {
+    "t": "Bono",
+    "d": "Deuda emitida por un gobierno o empresa que paga intereses (cupón)."
+   },
+   "en": {
+    "t": "Bond",
+    "d": "Debt issued by a government or company that pays interest (coupon)."
+   }
+  },
+  {
+   "es": {
+    "t": "Cuenta de corretaje",
+    "d": "Cuenta en un bróker para comprar y vender valores."
+   },
+   "en": {
+    "t": "Brokerage account",
+    "d": "An account with a broker to buy and sell securities."
+   }
+  },
+  {
+   "es": {
+    "t": "Roth IRA",
+    "d": "Cuenta de jubilación de EE. UU. con aportes tras impuestos y retiros cualificados libres de impuestos."
+   },
+   "en": {
+    "t": "Roth IRA",
+    "d": "A U.S. retirement account funded after tax, with qualified withdrawals tax-free."
+   }
+  },
+  {
+   "es": {
+    "t": "ITIN",
+    "d": "Número de identificación fiscal de EE. UU. para quien no puede obtener un SSN."
+   },
+   "en": {
+    "t": "ITIN",
+    "d": "A U.S. tax identification number for people who cannot obtain an SSN."
+   }
+  },
+  {
+   "es": {
+    "t": "Fondo de emergencia",
+    "d": "Reserva de dinero líquido para imprevistos antes de invertir."
+   },
+   "en": {
+    "t": "Emergency fund",
+    "d": "A liquid reserve for unexpected costs, built before investing."
+   }
+  },
+  {
+   "es": {
+    "t": "Promedio de costo (DCA)",
+    "d": "Invertir cantidades fijas a intervalos regulares, sin intentar acertar el momento."
+   },
+   "en": {
+    "t": "Dollar-cost averaging",
+    "d": "Investing fixed amounts at regular intervals instead of timing the market."
+   }
+  },
+  {
+   "es": {
+    "t": "Gestión del riesgo",
+    "d": "Decidir de antemano cuánto se puede perder y respetarlo."
+   },
+   "en": {
+    "t": "Risk management",
+    "d": "Deciding in advance how much you can lose and sticking to it."
+   }
+  },
+  {
+   "es": {
+    "t": "Ventaja competitiva (moat)",
+    "d": "Característica que protege a una empresa de la competencia durante años."
+   },
+   "en": {
+    "t": "Economic moat",
+    "d": "A feature that protects a company from competitors for years."
+   }
+  },
+  {
+   "es": {
+    "t": "Recompra de acciones",
+    "d": "Cuando una empresa compra sus propias acciones, reduciendo las que circulan."
+   },
+   "en": {
+    "t": "Share buyback",
+    "d": "When a company buys back its own shares, reducing those outstanding."
+   }
+  },
+  {
+   "es": {
+    "t": "Ratio de gastos (TER)",
+    "d": "Coste anual de un fondo expresado como porcentaje del patrimonio."
+   },
+   "en": {
+    "t": "Expense ratio",
+    "d": "A fund's annual cost expressed as a percentage of assets."
+   }
+  },
+  {
+   "es": {
+    "t": "Cartera",
+    "d": "Conjunto de inversiones que posee una persona."
+   },
+   "en": {
+    "t": "Portfolio",
+    "d": "The set of investments a person holds."
+   }
+  }
+ ]
+}

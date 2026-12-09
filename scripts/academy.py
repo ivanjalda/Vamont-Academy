@@ -289,6 +289,33 @@ PAGE_TXT = {
 }
 
 
+_EXTRAS = {}
+
+
+def extras_motores(p, lang):
+    """FAQ verdadera (FAQPage) y enlaces internos «Sigue aprendiendo» que preparan los motores del equipo Bóveda.
+    Lee data/faq_productos.json y data/enlaces_internos.json; si no existen, la ficha queda igual que antes."""
+    if not _EXTRAS:
+        _EXTRAS["faq"] = load_json("faq_productos.json", {}) or {}
+        _EXTRAS["rel"] = load_json("enlaces_internos.json", {}) or {}
+        _EXTRAS["x"] = load_json("cross_sell.json", {}) or {}
+    e = lambda x: html.escape(str(x or ""), quote=True)
+    out_html, out_ld = "", ""
+    f = _EXTRAS["faq"].get(p["id"])
+    if f and f.get("qa"):
+        out_html += '<h2 style="font-family:Georgia,serif;color:#e6c98a">%s</h2>' % ("Preguntas frecuentes" if lang == "es" else "Frequently asked questions")
+        out_html += "".join('<details><summary><b>%s</b></summary><p>%s</p></details>' % (e(q), e(a)) for q, a in f["qa"])
+        out_ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in f["qa"]]}, ensure_ascii=False).replace("</", "<\\/")
+    r = _EXTRAS["rel"].get(p["id"]) or {}
+    links = [(x[lang][0], x[lang][1]) for x in r.get("temas", [])]
+    links += [("/p/%s/" % i, i.replace("-", " ").capitalize()[:60]) for i in (_EXTRAS["x"].get(p["id"]) or [])[:2]]
+    if links:
+        out_html += '<h2 style="font-family:Georgia,serif;color:#e6c98a">%s</h2><ul>%s</ul>' % (
+            "Sigue aprendiendo" if lang == "es" else "Keep learning", "".join('<li><a href="%s">%s</a></li>' % (e(u), e(t)) for u, t in links))
+    return out_html, out_ld
+
+
 def page_html(p):
     """Página real de producto (para Google y Merchant Center): foto, precio, descripción y botón de compra."""
     e = lambda x: html.escape(str(x or ""), quote=True)
@@ -328,6 +355,7 @@ def page_html(p):
     lazy = ' loading="lazy"'
     gal = "".join(f'<img src="/{e(i)}" alt="{title}"{lazy if n else ""}>' for n, i in enumerate([webp_of(x) for x in (p.get("images") or [])[:6]]))
     ld_txt = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    extra_html, extra_ld = extras_motores(p, lang)
     other = PAIRS.get(p["id"])  # la misma obra en el otro idioma
     alt = ""
     if other:
@@ -342,13 +370,13 @@ def page_html(p):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{e(img)}">
 <meta property="og:type" content="product"><meta property="og:url" content="{url}">
 <link rel="icon" type="image/png" href="/assets/brand/vc-seal-96.png">
-<script type="application/ld+json">{ld_txt}</script>
+<script type="application/ld+json">{ld_txt}</script>{extra_ld}
 <style>{PAGE_CSS}</style></head><body>
 <header class="top"><a class="brand" href="{SITE}/"><img src="/assets/brand/vc-seal-96.png" alt="Valmont &amp; Co."><span>Valmont <em>&amp;</em> Co.</span></a>
 <nav><a href="{SITE}/">{tx["home"]}</a><a href="{SITE}/#/s/free">{tx["lib"]}</a><a href="{SITE}/#/articulos">{tx["arts"]}</a></nav></header>
 <main><div class="gal">{gal or '<img src="/assets/og.jpg" alt="Valmont &amp; Co.">'}</div>
 <div class="info"><span class="tag">{e(kind)} · {"ES" if p["kind"] == "course" else lang.upper()}</span><h1>{title}</h1>{price}{act}
-<div class="body">{p.get("body", "")}</div><p class="muted">{tx["disc"]}</p></div></main>
+<div class="body">{p.get("body", "")}{extra_html}</div><p class="muted">{tx["disc"]}</p></div></main>
 <footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@valmontco.com">info@valmontco.com</a> · +1 505 437 5675</p>{legal_pages.footer_links(lang)}</footer>
 </body></html>
 """
@@ -393,7 +421,8 @@ def write_feed(visible):
 
 
 BRAND_FIX = [("Colección Privada <b>Dynamite DAZ</b>", "colección <b>Valmont &amp; Co.</b>"), ("<b>Dynamite DAZ</b>", "<b>Valmont &amp; Co.</b>"),
-             ("Comunidad Dynamite", "comunidad Valmont &amp; Co."), ("Dynamite DAZ", "Valmont & Co.")]
+             ("Comunidad Dynamite", "comunidad Valmont &amp; Co."), ("Dynamite DAZ", "Valmont & Co."),
+             ("para que nunca pierdas una oportunidad de mercado", "para que estés al tanto de lo que ocurre en el mercado")]  # cumplimiento: sin promesas de oportunidad
 
 
 def localized(p, tx):
@@ -451,6 +480,8 @@ def build_site(db):
         urls += legal_pages.build()
     except Exception as ex:  # noqa: BLE001
         log(f"Páginas legales: no se generaron ({ex})")
+    extra_urls = (load_json("sitemap_extra.json", {}) or {}).get("urls", [])  # hubs, glosario y Zona Esparta (motores Bóveda)
+    urls += [u for u in extra_urls if u not in urls]
     arts = load_json("articulos.json", {"articulos": []}).get("articulos", [])  # artículos del día (web_diaria.py)
     art_urls = [(f"{SITE}/articulos/", TODAY)] if arts else []
     for a in arts:

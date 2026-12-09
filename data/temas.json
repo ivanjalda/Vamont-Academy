@@ -1,0 +1,366 @@
+{
+ "temas": [
+  {
+   "id": "empezar-a-invertir",
+   "productos": [
+    "el-abc-de-la-bolsa",
+    "the-abcs-of-the-digital-stock-market-english-version",
+    "learn-about-the-stock-market-english-version-digital-guide",
+    "get-to-know-the-stock-market-spanish-version"
+   ],
+   "es": {
+    "h1": "Cómo empezar a invertir desde cero",
+    "title": "Cómo empezar a invertir desde cero: guía para principiantes",
+    "desc": "Pasos, conceptos y recursos gratuitos para dar tus primeros pasos en bolsa con una base sólida.",
+    "claves": [
+     "empez",
+     "invertir",
+     "poco dinero",
+     "cero",
+     "principiante"
+    ],
+    "intro": "Empezar a invertir no empieza comprando: empieza entendiendo. Esta página reúne los recursos gratuitos y los libros de Valmont & Co. para dar los primeros pasos con orden.",
+    "faq": [
+     [
+      "¿Cuánto dinero necesito para empezar?",
+      "No hay una cifra única. Lo primero es tener una reserva de emergencia y aprender los conceptos básicos; después puedes decidir cuánto destinar según tu situación."
+     ],
+     [
+      "¿Es seguro invertir en bolsa?",
+      "Toda inversión conlleva riesgo de pérdida. Por eso conviene aprender antes, diversificar y no invertir dinero que necesites a corto plazo."
+     ],
+     [
+      "¿Por dónde empiezo?",
+      "Con una edición introductoria gratuita y una guía de conceptos básicos: acción, ETF, diversificación y riesgo."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "How to start investing from scratch",
+    "title": "How to start investing from scratch: a beginner's guide",
+    "desc": "Steps, concepts and free resources to take your first steps in the stock market on a solid base.",
+    "claves": [
+     "start",
+     "investing",
+     "little money",
+     "beginner",
+     "scratch"
+    ],
+    "intro": "Starting to invest does not begin with buying: it begins with understanding. This page gathers Valmont & Co. free resources and books to take the first steps in an orderly way.",
+    "faq": [
+     [
+      "How much money do I need to start?",
+      "There is no single number. First build an emergency reserve and learn the basics; then decide how much to allocate according to your situation."
+     ],
+     [
+      "Is investing in the stock market safe?",
+      "Every investment carries risk of loss. That is why you should learn first, diversify and avoid investing money you may need soon."
+     ],
+     [
+      "Where do I begin?",
+      "With a free introductory edition and a guide to the basics: shares, ETFs, diversification and risk."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "etf-y-fondos",
+   "productos": [
+    "el-abc-de-la-bolsa",
+    "the-abcs-of-the-digital-stock-market-english-version"
+   ],
+   "es": {
+    "h1": "ETF y fondos indexados",
+    "title": "ETF y fondos indexados: qué son y en qué se diferencian",
+    "desc": "Explicación sencilla de qué es un ETF, cómo se diferencia de un fondo indexado y qué mirar antes de elegir.",
+    "claves": [
+     "etf",
+     "fondo indexado",
+     "fondos indexados",
+     "index fund"
+    ],
+    "intro": "Los ETF y los fondos indexados permiten diversificar con una sola compra. Esta guía explica cómo funcionan y qué conviene revisar.",
+    "faq": [
+     [
+      "¿Qué es un ETF?",
+      "Un fondo que cotiza en bolsa y replica un índice o una cesta de activos."
+     ],
+     [
+      "¿ETF o fondo indexado?",
+      "Ambos replican índices; difieren en cómo se compran, sus costes y su fiscalidad según el país."
+     ],
+     [
+      "¿Qué costes debo mirar?",
+      "La comisión anual (TER), el diferencial de compra-venta y los impuestos aplicables."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "ETFs and index funds",
+    "title": "ETFs and index funds: what they are and how they differ",
+    "desc": "A simple explanation of what an ETF is, how it differs from an index fund and what to check before choosing.",
+    "claves": [
+     "etf",
+     "index fund",
+     "index funds"
+    ],
+    "intro": "ETFs and index funds let you diversify with one purchase. This guide explains how they work and what to review.",
+    "faq": [
+     [
+      "What is an ETF?",
+      "A fund that trades on an exchange and tracks an index or a basket of assets."
+     ],
+     [
+      "ETF or index fund?",
+      "Both track indexes; they differ in how they are bought, their costs and taxation depending on the country."
+     ],
+     [
+      "Which costs should I check?",
+      "The annual expense ratio, the bid-ask spread and applicable taxes."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "analisis-fundamental",
+   "productos": [
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+   ],
+   "es": {
+    "h1": "Análisis fundamental paso a paso",
+    "title": "Análisis fundamental: balance, resultados, márgenes y valor intrínseco",
+    "desc": "Cómo leer los estados financieros de una empresa y estimar su valor con método.",
+    "claves": [
+     "balance",
+     "márgenes",
+     "per",
+     "valor intrínseco",
+     "flujo de caja",
+     "análisis fundamental"
+    ],
+    "intro": "El análisis fundamental estudia el negocio detrás de la acción. Aquí tienes las piezas básicas: balance, cuenta de resultados, flujo de caja, márgenes y valor intrínseco.",
+    "faq": [
+     [
+      "¿Qué es el valor intrínseco?",
+      "Una estimación del valor de una empresa basada en sus fundamentos, no en su cotización diaria."
+     ],
+     [
+      "¿Qué mide el PER?",
+      "Relaciona el precio de la acción con el beneficio por acción; sirve para comparar, no para decidir solo."
+     ],
+     [
+      "¿Cuántos estados financieros hay que leer?",
+      "Tres: balance, cuenta de resultados y flujo de caja."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "Fundamental analysis step by step",
+    "title": "Fundamental analysis: balance sheet, income, margins and intrinsic value",
+    "desc": "How to read a company's financial statements and estimate its value with a method.",
+    "claves": [
+     "balance sheet",
+     "margins",
+     "p/e",
+     "intrinsic",
+     "cash flow",
+     "fundamental"
+    ],
+    "intro": "Fundamental analysis studies the business behind the share. Here are the basic pieces: balance sheet, income statement, cash flow, margins and intrinsic value.",
+    "faq": [
+     [
+      "What is intrinsic value?",
+      "An estimate of a company's worth based on its fundamentals, not its daily quote."
+     ],
+     [
+      "What does the P/E ratio measure?",
+      "It relates the share price to earnings per share; it is useful for comparing, not for deciding alone."
+     ],
+     [
+      "How many financial statements should I read?",
+      "Three: the balance sheet, the income statement and the cash flow statement."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "trading-para-principiantes",
+   "productos": [
+    "complete-trading-guide-spanish-version",
+    "complete-trading-guide-english-version-digital",
+    "trading-course-in-spanish"
+   ],
+   "es": {
+    "h1": "Trading para principiantes",
+    "title": "Trading para principiantes: órdenes, estilos y gestión del riesgo",
+    "desc": "Tipos de órdenes, estilos de trading y gestión del riesgo explicados paso a paso, sin promesas.",
+    "claves": [
+     "trading",
+     "orden",
+     "órdenes",
+     "gestión del riesgo",
+     "gráfico"
+    ],
+    "intro": "Operar en bolsa exige reglas claras. Aquí encontrarás los conceptos básicos de órdenes, estilos de trading y gestión del riesgo. Es contenido educativo y el trading conlleva riesgo de pérdida.",
+    "faq": [
+     [
+      "¿Qué tipos de órdenes existen?",
+      "Las principales son de mercado, limitada y stop, además de variantes combinadas."
+     ],
+     [
+      "¿Qué es la gestión del riesgo?",
+      "Decidir de antemano cuánto estás dispuesto a perder en cada operación y respetarlo."
+     ],
+     [
+      "¿Se gana dinero seguro con el trading?",
+      "No. Nadie puede garantizarlo; el trading implica riesgo, incluida la pérdida de todo el capital."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "Trading for beginners",
+    "title": "Trading for beginners: order types, styles and risk management",
+    "desc": "Order types, trading styles and risk management explained step by step, with no promises.",
+    "claves": [
+     "trading",
+     "order",
+     "risk management",
+     "chart"
+    ],
+    "intro": "Trading requires clear rules. Here you will find the basics of orders, trading styles and risk management. This is educational content and trading involves risk of loss.",
+    "faq": [
+     [
+      "What order types exist?",
+      "The main ones are market, limit and stop orders, plus combined variants."
+     ],
+     [
+      "What is risk management?",
+      "Deciding in advance how much you are willing to lose on each trade and sticking to it."
+     ],
+     [
+      "Can trading make money for sure?",
+      "No. Nobody can guarantee it; trading involves risk, including loss of all capital."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bienes-raices-en-bolsa",
+   "productos": [
+    "guide-to-real-estate-on-the-stock-market",
+    "real-estate-guide-to-the-stock-market-english-version-digital",
+    "real-estate-courses-on-the-stock-market-in-spanish"
+   ],
+   "es": {
+    "h1": "Bienes raíces en bolsa (REIT)",
+    "title": "Bienes raíces en bolsa: qué son los REIT y cómo funcionan",
+    "desc": "Cómo invertir en el sector inmobiliario sin comprar una propiedad: REIT, dividendos y riesgos.",
+    "claves": [
+     "reit",
+     "bienes ra",
+     "inmobil",
+     "real estate"
+    ],
+    "intro": "Los REIT permiten exponerse al sector inmobiliario desde la bolsa. Esta página explica qué son, cómo reparten ingresos y qué riesgos tienen.",
+    "faq": [
+     [
+      "¿Qué es un REIT?",
+      "Una sociedad que posee o financia inmuebles y suele repartir buena parte de sus ingresos."
+     ],
+     [
+      "¿Qué riesgos tiene?",
+      "Sensibilidad a tipos de interés, ciclo inmobiliario y concentración sectorial."
+     ],
+     [
+      "¿Es lo mismo que comprar una casa?",
+      "No: es una inversión cotizada, con liquidez distinta y sin gestión directa del inmueble."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "Real estate in the stock market (REITs)",
+    "title": "Real estate in the stock market: what REITs are and how they work",
+    "desc": "How to get exposure to real estate without buying property: REITs, dividends and risks.",
+    "claves": [
+     "reit",
+     "real estate"
+    ],
+    "intro": "REITs let you gain exposure to real estate through the stock market. This page explains what they are, how they distribute income and what risks they carry.",
+    "faq": [
+     [
+      "What is a REIT?",
+      "A company that owns or finances real estate and usually distributes much of its income."
+     ],
+     [
+      "What risks does it have?",
+      "Sensitivity to interest rates, the property cycle and sector concentration."
+     ],
+     [
+      "Is it the same as buying a house?",
+      "No: it is a listed investment, with different liquidity and no direct property management."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "inflacion-y-ahorro",
+   "productos": [
+    "protect-yourself-against-inflation-spanish-version",
+    "protect-yourself-from-inflation-english-version-digital-guide"
+   ],
+   "es": {
+    "h1": "Inflación y protección del ahorro",
+    "title": "Inflación y ahorro: cómo afecta a tu dinero y qué opciones existen",
+    "desc": "Qué es la inflación, cómo erosiona el poder adquisitivo y qué conceptos conviene conocer para proteger el ahorro.",
+    "claves": [
+     "inflación",
+     "inflation",
+     "ahorro",
+     "savings",
+     "preserv"
+    ],
+    "intro": "La inflación reduce lo que puedes comprar con el mismo dinero. Conocer el concepto ayuda a tomar decisiones informadas sobre ahorro e inversión. Contenido educativo.",
+    "faq": [
+     [
+      "¿Qué es la inflación?",
+      "El aumento general y sostenido de los precios, que reduce el poder adquisitivo."
+     ],
+     [
+      "¿Cómo puede afectar a mis ahorros?",
+      "Si tu dinero crece menos que los precios, puedes comprar menos con él con el tiempo."
+     ],
+     [
+      "¿Existe una solución garantizada?",
+      "No. Cada opción tiene riesgos; conviene informarse y diversificar."
+     ]
+    ]
+   },
+   "en": {
+    "h1": "Inflation and protecting your savings",
+    "title": "Inflation and savings: how it affects your money and what options exist",
+    "desc": "What inflation is, how it erodes purchasing power and which concepts help protect savings.",
+    "claves": [
+     "inflation",
+     "savings",
+     "preserv"
+    ],
+    "intro": "Inflation reduces what you can buy with the same money. Knowing the concept helps you make informed decisions about saving and investing. Educational content.",
+    "faq": [
+     [
+      "What is inflation?",
+      "The general, sustained rise in prices, which reduces purchasing power."
+     ],
+     [
+      "How can it affect my savings?",
+      "If your money grows less than prices, you can buy less with it over time."
+     ],
+     [
+      "Is there a guaranteed solution?",
+      "No. Every option carries risks; it pays to learn and diversify."
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "estado": "aviso",
+ "resumen": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)",
+ "acciones": [
+  "Convertir a WebP: assets/brand/vc-seal.png"
+ ],
+ "detalle": {
+  "paginas": [
+   [
+    13,
+    "index.html"
+   ],
+   [
+    12,
+    "p/trading-course-in-spanish/index.html"
+   ],
+   [
+    12,
+    "p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html"
+   ],
+   [
+    12,
+    "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html"
+   ],
+   [
+    12,
+    "p/real-estate-courses-on-the-stock-market-in-spanish/index.html"
+   ]
+  ],
+  "grandes": [
+   [
+    1746,
+    "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-0.png"
+   ],
+   [
+    1662,
+    "assets/img/learn-about-the-stock-market-english-version-digital-guide-1.png"
+   ],
+   [
+    1651,
+    "assets/img/the-new-yoke-when-power-abandoned-the-people-english-version-digital-1.png"
+   ],
+   [
+    1574,
+    "assets/img/real-estate-guide-to-the-stock-market-english-version-digital-1.png"
+   ],
+   [
+    1562,
+    "assets/img/guide-to-real-estate-on-the-stock-market-1.png"
+   ],
+   [
+    1559,
+    "assets/img/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction-0.png"
+   ],
+   [
+    1558,
+    "assets/img/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version-1.png"
+   ],
+   [
+    1542,
+    "assets/img/get-to-know-the-stock-market-spanish-version-2.png"
+   ],
+   [
+    1537,
+    "assets/img/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction-1.png"
+   ],
+   [
+    1534,
+    "assets/img/subscription-of-a-group-of-shares-on-the-stock-exchange-3.png"
+   ]
+  ]
+ },
+ "segundos": 0.1,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "peso_paginas",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
+}

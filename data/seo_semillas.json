@@ -1,0 +1,253 @@
+{
+ "_nota": "Búsquedas objetivo para educación de inversión (EE. UU./hispano). Las usa el motor seo_brechas.",
+ "es": [
+  {
+   "q": "cómo empezar a invertir con poco dinero",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "qué es un etf y cómo funciona",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "cómo leer un balance de una empresa",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "qué es el per y cómo se interpreta",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "interés compuesto explicado",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "cómo invertir en estados unidos siendo hispano",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "itin para invertir en bolsa",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "roth ira para hispanos",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "qué es una cuenta de corretaje",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "diferencia entre etf y fondo indexado",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "cómo proteger tus ahorros de la inflación",
+   "producto": "protect-yourself-against-inflation-spanish-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "qué son los reit y cómo invertir en bienes raíces con bolsa",
+   "producto": "guide-to-real-estate-on-the-stock-market",
+   "intencion": "informativa"
+  },
+  {
+   "q": "tipos de órdenes en bolsa",
+   "producto": "trading-course-in-spanish",
+   "intencion": "comercial"
+  },
+  {
+   "q": "curso de trading para principiantes",
+   "producto": "trading-course-in-spanish",
+   "intencion": "comercial"
+  },
+  {
+   "q": "libros de bolsa para principiantes",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "comercial"
+  },
+  {
+   "q": "cómo analizar una acción paso a paso",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "qué es el valor intrínseco de una acción",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "dividendos para principiantes",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "errores comunes del inversor principiante",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "cómo hacer un presupuesto y empezar a ahorrar",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "qué es el margen de seguridad en inversión",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "cómo funciona la bolsa de valores de estados unidos",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "cómo comprar acciones de estados unidos desde latinoamérica",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "glosario de términos de bolsa",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  },
+  {
+   "q": "disciplina financiera para hombres",
+   "producto": "el-abc-de-la-bolsa",
+   "intencion": "informativa"
+  }
+ ],
+ "en": [
+  {
+   "q": "how to start investing with little money",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "what is an etf and how does it work",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "how to read a balance sheet",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "what is the p/e ratio",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "compound interest explained",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "roth ira vs 401k",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "etf vs index fund difference",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "how to open a brokerage account",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "what is a reit",
+   "producto": "real-estate-guide-to-the-stock-market-english-version-digital",
+   "intencion": "informativa"
+  },
+  {
+   "q": "how to protect your savings from inflation",
+   "producto": "protect-yourself-from-inflation-english-version-digital-guide",
+   "intencion": "informativa"
+  },
+  {
+   "q": "stock market for beginners",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "best stock market books for beginners",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "comercial"
+  },
+  {
+   "q": "trading for beginners order types",
+   "producto": "complete-trading-guide-english-version-digital",
+   "intencion": "comercial"
+  },
+  {
+   "q": "how to read a stock chart support and resistance",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "what is intrinsic value",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "dividend investing for beginners",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "common beginner investing mistakes",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "investing in the us with an itin",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa",
+   "hispano": true
+  },
+  {
+   "q": "stock market glossary",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "margin of safety investing",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "how to build an emergency fund before investing",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "what is dollar cost averaging",
+   "producto": "the-abcs-of-the-digital-stock-market-english-version",
+   "intencion": "informativa"
+  },
+  {
+   "q": "how stock orders work market limit stop",
+   "producto": "complete-trading-guide-english-version-digital",
+   "intencion": "informativa"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "estado": "ok",
+ "resumen": "Feed con 17 artículos · campos que faltan: ninguno · políticas visibles: {'devoluciones': True, 'contacto': True, 'privacidad': True}",
+ "dueno": [
+  "Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)"
+ ],
+ "acciones": [
+  "Subir feed a Merchant Center (fichas gratuitas)"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Ventas Directas",
+ "motor": "merchant_listo",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefe de Ventas Directas"
+}
