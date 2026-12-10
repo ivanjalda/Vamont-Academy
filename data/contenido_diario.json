@@ -15,7 +15,9 @@
     "2026-12-08-13",
     "2026-12-08-20",
     "2026-12-09-13",
-    "2026-12-09-20"
+    "2026-12-09-20",
+    "2026-12-10-13",
+    "2026-12-10-20"
   ],
   "lessons": [
     13,
@@ -24,7 +26,8 @@
     4,
     9,
     3,
-    22
+    22,
+    25
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -44,7 +47,9 @@
     "real-estate-guide-to-the-stock-market-english-version-digital",
     "learn-about-the-stock-market-english-version-digital-guide",
     "the-abcs-of-the-digital-stock-market-english-version",
-    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+    "complete-trading-guide-english-version-digital",
+    "get-to-know-the-stock-market-spanish-version"
   ],
   "log": [
     {
@@ -227,9 +232,51 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-10-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
+    },
+    {
+      "slot": "2026-12-10-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-10-13",
+      "slot": "2026-12-10-13",
+      "kind": "video",
+      "caption": "The Valmont Vantage: Elite Trading Protocol (English Edition) · La Puerta Valmont: Guía para empezar en la bolsa (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796943576.163938,
+      "key": "video:complete-trading-guide-english-version-digital+get-to-know-the-stock-market-spanish-version",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-10-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 32,
+      "publish_at": 1796950780.897616
+    },
+    {
+      "id": "2026-12-10-20",
+      "slot": "2026-12-10-20",
+      "kind": "leccion",
+      "caption": "Liquidez · Poder vender cuando quieras\nUn activo líquido se vende rápido sin mover el precio. Antes de comprar, piensa también en cómo saldrás.\n\nEN · Being able to sell when you want: A liquid asset sells quickly without moving the price. Before you buy, think about how you'll get out.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796943588.812865,
+      "key": "leccion:25",
+      "summary": "Lección del día: Liquidez",
+      "urls": {
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-10-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-10-20-leccion.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 34,
+      "publish_at": 1796950794.9273975
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -260,6 +307,18 @@
       "ts": 1796852489.034269,
       "key": "leccion:22",
       "hash": "085c9e04b8c448f8"
+    },
+    {
+      "id": "2026-12-10-13",
+      "ts": 1796943579.1809301,
+      "key": "video:complete-trading-guide-english-version-digital+get-to-know-the-stock-market-spanish-version",
+      "hash": "2fe9084b4ada9909"
+    },
+    {
+      "id": "2026-12-10-20",
+      "ts": 1796943592.9864473,
+      "key": "leccion:25",
+      "hash": "b1f83c5b564af963"
     }
   ]
 }
