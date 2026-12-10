@@ -4,9 +4,9 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 **Motores reales del equipo: 156** (26 existentes + 130 nuevos) · de ventas y captación: 102.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 130 de 130 (ok 106 · avisos 24 · errores 0) en 3 s.
+- Motores nuevos ejecutados hoy: 130 de 130 (ok 107 · avisos 23 · errores 0) en 2 s.
 - Total del equipo: 156 motores reales (26 existentes + 130 nuevos).
-- Cambios aplicados hoy en la web: 1 · propuestas listas: 55.
+- Cambios aplicados hoy en la web: 38 · propuestas listas: 55.
 
 ## Ventas y captación de clientes
 - **afiliados_socios**: 7 tipos de socio objetivo con plantilla de contacto
@@ -25,7 +25,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **descargas_gratis_vivas**: 5 de 21 descargas gratis comprobadas hoy, todas responden
 - **ebook_distribuidores**: 2 libros con metadatos para distribuidores (0 con IA)
 - **email_bienvenida**: Secuencias de bienvenida ES/EN redactadas; se envían solo cuando el dueño las active en Brevo
-- **email_entregabilidad_dns**: 2 ajustes de DNS de correo pendientes
+- **email_entregabilidad_dns**: Consulta DNS no disponible desde esta ejecución; se repite la semana próxima
 - **email_recuperacion**: 3 flujos de recuperación redactados (carrito, dudas, reactivación); no se envía nada sin aprobación
 - **emails_postcompra**: 2 pares de correos postcompra (0 con IA); no se envía nada sin aprobar
 - **embudo_gratis_pago**: Embudo mapeado: 17 productos de pago, huecos: cursos en inglés (subtítulos EN ya los prepara el motor de subtítulos)
@@ -34,7 +34,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **esparta_calendario**: 3 piezas de Zona Esparta propuestas para la semana (pasan por «No publicar»)
 - **esparta_cursos**: 3 cursos/guías con ficha de venta y propuesta de precio (en preparación, sin publicar)
 - **esparta_opiniones**: 0 opiniones reales válidas, 0 descartadas; no se publica ni se crea ninguna sin permiso
-- **esparta_web**: Zona Esparta publicada: 16 páginas ES/EN (0 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación
+- **esparta_web**: Zona Esparta publicada: 16 páginas ES/EN (16 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación
 - **faq_productos**: FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)
 - **feed_valores_validos**: Valores del feed válidos para Meta, Pinterest y Google
 - **formulario_salida**: Propuesta de mensaje de salida lista (plantilla)
@@ -42,13 +42,13 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **hispanos_eeuu**: 5 búsquedas hispanas objetivo (1 aún sin página)
 - **hitos_cliente**: Mensajes de hito (mes 1 y 3) redactados
 - **hora_optima**: Horas de publicación de partida (aún sin datos propios medidos)
-- **hubs_tematicos**: 14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos
+- **hubs_tematicos**: 14 hubs temáticos ES/EN publicados (14 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos
 - **imagenes_dimensiones**: 7 imágenes por debajo de 800 px
 - **indexnow_cobertura**: 63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí
 - **instagram_carruseles**: 2 carruseles propuestos desde artículos
 - **intencion_comercial**: 2 búsquedas de comprador sin página propia de 14
 - **jsonld_cobertura**: Cada clase de página tiene su tipo de dato estructurado
-- **kit_prensa_pagina**: Kit de prensa ES/EN al día
+- **kit_prensa_pagina**: Kit de prensa ES/EN publicado
 - **lead_magnets**: 3 imanes propuestos esta semana (propuestas/lead_magnets.md)
 - **linkedin_hilos**: 2 hilos redactados
 - **listados_comparadores**: 2 fichas para directorios de libros redactadas (0 con IA)
@@ -62,10 +62,10 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **objeciones_faq**: 2 fichas con dudas sin contestar (2 huecos en total)
 - **ofertas_de_entrada**: 6 ofertas de entrada diseñadas (0 con IA); cero cambios de precio
 - **opengraph_twitter**: 3 páginas con etiquetas de compartir incompletas
-- **pagina_404_recupera**: Página 404 de la marca al día
+- **pagina_404_recupera**: Página 404 de la marca publicada
 - **pagina_gracias**: 3 textos de «gracias» redactados (0 con IA)
-- **pagina_links_bio**: Páginas /links/ ES y EN al día (enlaces con UTM por canal)
-- **paginas_huerfanas**: 5 páginas huérfanas (nadie enlaza a ellas)
+- **pagina_links_bio**: Páginas /links/ ES y EN publicadas (enlaces con UTM por canal)
+- **paginas_huerfanas**: 2 páginas huérfanas (nadie enlaza a ellas)
 - **paginas_long_tail**: 2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)
 - **pinterest_pines**: 3 productos con pines propuestos (aprobación por «No publicar»)
 - **pinterest_tableros**: 12 tableros de Pinterest diseñados (ES/EN)
@@ -104,7 +104,44 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - colaboraciones_micro: Buscar 5 cuentas reales con las búsquedas del kit
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
+- `404.html`
 - `MOTORES.md`
+- `esparta/disciplina-financiera/index.html`
+- `esparta/doce-cosas-que-todo-hombre-debe-saber/index.html`
+- `esparta/el-hombre-que-quieres-ser/index.html`
+- `esparta/en/7-day-challenge/index.html`
+- `esparta/en/financial-discipline/index.html`
+- `esparta/en/habits-that-do-not-depend-on-mood/index.html`
+- `esparta/en/index.html`
+- `esparta/en/morning-routine/index.html`
+- `esparta/en/spartan-mindset/index.html`
+- `esparta/en/the-man-you-want-to-be/index.html`
+- `esparta/en/twelve-things-every-man-should-know/index.html`
+- `esparta/habitos-que-no-dependen-del-animo/index.html`
+- `esparta/index.html`
+- `esparta/mentalidad-espartana/index.html`
+- `esparta/reto-7-dias/index.html`
+- `esparta/rutina-de-manana/index.html`
+- `glosario/index.html`
+- `glossary/index.html`
+- `links/en/index.html`
+- `links/index.html`
+- `prensa/index.html`
+- `press/index.html`
+- `temas/analisis-fundamental/index.html`
+- `temas/bienes-raices-en-bolsa/index.html`
+- `temas/empezar-a-invertir/index.html`
+- `temas/etf-y-fondos/index.html`
+- `temas/index.html`
+- `temas/inflacion-y-ahorro/index.html`
+- `temas/trading-para-principiantes/index.html`
+- `topics/analisis-fundamental/index.html`
+- `topics/bienes-raices-en-bolsa/index.html`
+- `topics/empezar-a-invertir/index.html`
+- `topics/etf-y-fondos/index.html`
+- `topics/index.html`
+- `topics/inflacion-y-ahorro/index.html`
+- `topics/trading-para-principiantes/index.html`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_socios.md`
@@ -151,55 +188,53 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 ## Alertas
 - titulos_meta (aviso): 101 páginas revisadas · 80 avisos de longitud/vacíos · 0 títulos duplicados
 - encabezados (aviso): 31 páginas con problemas de encabezados de 101
-- contenido_delgado (aviso): 13 páginas con menos de 180 palabras (la más corta: press/index.html)
+- contenido_delgado (aviso): 11 páginas con menos de 180 palabras (la más corta: press/index.html)
 - peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html (15 KB)
+- esparta_calidad (aviso): 16 páginas de Zona Esparta revisadas · 1 problemas
 - objeciones_faq (aviso): 2 fichas con dudas sin contestar (2 huecos en total)
 - checkout_friccion (aviso): 14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)
 - cta_sobre_el_pliegue (aviso): 23 fichas con botón tarde y 0 sin botón
 - titulos_producto_feed (aviso): 10 títulos del feed por mejorar
-- hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
 - imagenes_dimensiones (aviso): 7 imágenes por debajo de 800 px
+- hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
 - moderacion_comunidad (aviso): Reglas de comunidad preparadas; canal enlazado en la web: no
 - preguntas_sin_respuesta (aviso): 3 de 30 preguntas típicas sin respuesta en la web
 - opengraph_twitter (aviso): 3 páginas con etiquetas de compartir incompletas
-- paginas_huerfanas (aviso): 5 páginas huérfanas (nadie enlaza a ellas)
-- profundidad_clics (aviso): 11 páginas a más de 3 clics o fuera del alcance de la portada
+- profundidad_clics (aviso): 2 páginas a más de 3 clics o fuera del alcance de la portada
+- paginas_huerfanas (aviso): 2 páginas huérfanas (nadie enlaza a ellas)
 - imagenes_lazy_dims (aviso): 8 páginas con imágenes sin tamaño o sin lazy (ver detalle)
 - pixels_medicion (aviso): Medición activa: ninguna · sin instalar: 7
 - localizacion_ejemplos (aviso): 1 ejemplos mal localizados en páginas EN
 - verificaciones_buscadores (aviso): 2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)
-- pruebas_de_humo (aviso): 4 fallos de la prueba de humo móvil
 - indexnow_cobertura (aviso): 63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí
+- uptime_urls (aviso): 0/7 direcciones responden 200 · fallan: https://valmontco.com/, https://valmontco.com/sitemap.xml, https://valmontco.com/aprende/
 - actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web)
-- email_entregabilidad_dns (aviso): 2 ajustes de DNS de correo pendientes
-- runtime_workflows (aviso): 58.1 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Academia (copia de Shopify, cobros, vent 31.4, Publicar la web 9.8, Redes de Valmont (contenido diario a las 5.9
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precios, paquetes y correos en `propuestas/` antes de cualquier uso; nada de eso se aplica solo.
 - Zona Esparta: si hay clientes reales que quieran dar su opinión, enviarla a info@valmontco.com con permiso por escrito; solo entonces se publica.
 - Cuentas gratuitas por abrir cuando quiera vender allí: Amazon KDP, Hotmart, Gumroad, Udemy (las fichas ya están en `propuestas/`).
+- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Decidir si se crean los packs propuestos (crear el producto en Stripe lo hace el dueño)
 - Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)
-- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
-- Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
 - Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
+- Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
 - Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)
-- Elegir la oferta de entrada en propuestas/ofertas_de_entrada.md
 - Crear en Stripe el enlace de pago de las suscripciones (solo el dueño crea productos de cobro)
 - Pegar el texto de gracias en la confirmación de Stripe / Brevo cuando lo apruebes
+- Elegir la oferta de entrada en propuestas/ofertas_de_entrada.md
 - Decidir el plan anual y el precio de las suscripciones (propuestas/suscripcion_valor.md)
 - Elegir fecha y plataforma gratuita (YouTube Live / Zoom gratis) para la clase del mes
+- Aprobar la secuencia de reenganche y cargarla en Brevo
 - Activar la encuesta en la página de baja de Brevo
 - Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
 - Aprobar el mensaje de salida antes de instalarlo
-- Aprobar la secuencia de reenganche y cargarla en Brevo
-- Abrir las cuentas gratuitas de las 5 plataformas con más puntos (propuestas/programas_afiliados_nuevos.md)
-- Crear perfil de autor gratuito en Goodreads y Google Books Partner (fichas en propuestas/)
-- Abrir cuentas gratuitas de distribuidor (Kobo Writing Life, Google Play Books Partner, Apple Books)
-- Crear el canal público de Telegram de alumnos (gratis) para abrir la comunidad
 - Aprobar los mensajes de hito en Brevo
+- Abrir las cuentas gratuitas de las 5 plataformas con más puntos (propuestas/programas_afiliados_nuevos.md)
+- Crear el canal público de Telegram de alumnos (gratis) para abrir la comunidad
+- Abrir cuentas gratuitas de distribuidor (Kobo Writing Life, Google Play Books Partner, Apple Books)
+- Crear perfil de autor gratuito en Goodreads y Google Books Partner (fichas en propuestas/)
 - Crear las cuentas gratuitas de Pinterest Tag, Meta Pixel y Clarity para medir ventas por canal
 - Verificar valmontco.com en Pinterest y Meta Business (rich pins y catálogo)
-- Añadir en Cloudflare los registros SPF/DKIM/DMARC de Brevo para valmontco.com: el SPF no incluye Brevo, sin DKIM de Brevo
 
 — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda

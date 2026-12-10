@@ -220,7 +220,7 @@ def accesibilidad(ctx):
 def contenido_delgado(ctx):
     delg = []
     for rel, h in _pag(ctx).items():
-        if rel.startswith(("legal", "cart", "asistente", "googleca")) or rel == "index.html":
+        if rel.startswith(("legal", "cart", "asistente", "googleca")) or rel == "index.html" or re.search(r'(?i)name=["\']robots["\'][^>]*noindex', h):
             continue
         pal = len(texto_plano(re.sub(r"(?is)<(header|footer|nav).*?</\1>", " ", h)).split())
         if pal < 180:
@@ -320,8 +320,8 @@ details{border:1px solid rgba(201,164,92,.3);border-radius:10px;padding:10px 14p
 .aviso{border-left:3px solid #c9a45c;padding:10px 16px;background:#111a2e;margin:18px 0;max-width:110ch}
 footer{padding:28px clamp(16px,6vw,120px);border-top:1px solid rgba(201,164,92,.25);color:#a9a294;font-size:13px;text-align:center}"""
 
-NAV = {"es": [("/", "Academia"), ("/aprende/", "Guías gratis"), ("/temas/", "Temas"), ("/glosario/", "Glosario"), ("/esparta/", "Zona Esparta")],
-       "en": [("/?lang=en", "Academy"), ("/learn/", "Free guides"), ("/topics/", "Topics"), ("/glossary/", "Glossary"), ("/esparta/en/", "Sparta Zone")]}
+NAV = {"es": [("/", "Academia"), ("/aprende/", "Guías gratis"), ("/temas/", "Temas"), ("/glosario/", "Glosario"), ("/articulos/", "Artículos"), ("/esparta/", "Zona Esparta")],
+       "en": [("/?lang=en", "Academy"), ("/learn/", "Free guides"), ("/topics/", "Topics"), ("/glossary/", "Glossary"), ("/articulos/", "Articles"), ("/esparta/en/", "Sparta Zone")]}
 
 
 ETIQ_RUTA = {"temas": "Temas", "topics": "Topics", "glosario": "Glosario", "glossary": "Glossary", "esparta": "Zona Esparta", "en": "English", "links": "Links", "prensa": "Prensa", "press": "Press"}
@@ -356,7 +356,7 @@ def pagina_base(lang, title, desc, url, otra, body, ld=(), og_type="website"):
             '<meta property="og:image" content="%s/assets/og.jpg"><link rel="icon" type="image/png" href="/assets/brand/vc-seal-96.png">%s<style>%s</style></head><body>'
             '<header><a class="brand" href="/"><img src="/assets/brand/vc-seal-96.png" alt="Valmont &amp; Co.">Valmont &amp; Co.</a><nav>%s</nav></header>'
             '<main>%s</main><footer><p>Valmont &amp; Co. · Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com · +1 505 437 5675</p>'
-            '<p><a href="/legal/">Aviso legal · Privacidad · Condiciones · Devoluciones</a> | <a href="/legal/en/">Legal notice · Privacy · Terms · Refunds</a></p></footer>'
+            '<p><a href="/legal/">Aviso legal · Privacidad · Condiciones · Devoluciones</a> | <a href="/legal/en/">Legal notice · Privacy · Terms · Refunds</a> | <a href="/prensa/">Prensa</a> · <a href="/press/">Press</a></p></footer>'
             '<script src="/assets/chat.js" defer></script></body></html>\n') % (
         lang, esc(title), esc(desc), url, alt, esc(title), esc(desc), url, og_type, SITE, lds, CSS, nav, body)
 

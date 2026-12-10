@@ -230,7 +230,7 @@ def kit_prensa_pagina(ctx):
         es = lang == "es"
         cuerpo = ('<h1>%s</h1><p class="lead">%s</p><h2>%s</h2><ul><li>%s</li><li>%s</li><li>%s</li><li>%s</li></ul>'
                   '<h2>%s</h2><p><a class="btn" href="/assets/brand/valmont-logo.png">%s</a> <a class="btn gh" href="/assets/brand/vc-seal.png">%s</a></p><p class="muted">%s</p>'
-                  '<h2>%s</h2><p>%s · %s</p><div class="aviso">%s</div>') % (
+                  '<h2>%s</h2><p>%s · %s</p><h2>%s</h2><p>%s</p><h2>%s</h2><p>%s</p><div class="aviso">%s</div>') % (
             "Kit de prensa" if es else "Press kit", "Valmont & Co. es una academia digital de libros, guías y cursos de inversión en bolsa, en español e inglés." if es else
             "Valmont & Co. is a digital academy of investing books, guides and courses in English and Spanish.",
             "Datos verificables" if es else "Verifiable facts",
@@ -241,6 +241,10 @@ def kit_prensa_pagina(ctx):
             "Logotipos" if es else "Logos", "Logotipo (PNG)" if es else "Logo (PNG)", "Sello (PNG)" if es else "Seal (PNG)",
             "Colores de marca: azul noche #0b1220 y dorado #c9a45c." if es else "Brand colors: midnight blue #0b1220 and gold #c9a45c.",
             "Contacto" if es else "Contact", EMAIL, SITE,
+            "Temas que cubrimos" if es else "Topics we cover", ("; ".join(t["es" if es else "en"]["h1"] for t in _temas(ctx)) + ". Todo en formato digital y con recursos gratuitos para empezar.") if es else
+            ("; ".join(t["en"]["h1"] for t in _temas(ctx)) + ". Everything is digital, with free resources to get started."),
+            "Cómo trabajamos" if es else "How we work", "Publicamos educación, no recomendaciones personales: cada página lleva el aviso de que invertir implica riesgo de pérdida, no prometemos resultados y solo mostramos opiniones reales con permiso de quien las escribe. Las fichas de producto indican precio, formato, idioma y política de devolución antes del pago." if es else
+            "We publish education, not personal recommendations: every page carries the notice that investing involves risk of loss, we do not promise results and we only show real reviews with their author's permission. Product pages state price, format, language and refund policy before payment.",
             "Contenido educativo. No es asesoramiento financiero. Invertir conlleva riesgo de pérdida." if es else "Educational content. Not financial advice. Investing involves risk of loss.")
         h = pagina_base(lang, "Kit de prensa" if es else "Press kit", "Datos de marca, logotipos y contacto de Valmont & Co." if es else "Brand facts, logos and contact for Valmont & Co.",
                         "%s/%s/" % (SITE, base), "%s/%s/" % (SITE, "press" if es else "prensa"), cuerpo)

@@ -353,7 +353,7 @@ def pruebas_de_humo(ctx):
         n += 1
         if 'name="viewport"' not in h:
             mal.append("%s: sin viewport" % r)
-        if re.search(r"(?i)\bwidth:\s*\d{4,}px", h):
+        if re.search(r"(?i)(?<![-\w])width:\s*\d{4,}px", h):
             mal.append("%s: ancho fijo de 4 cifras" % r)
         if re.search(r"(?i)font-size:\s*(?:[0-9]|1[01])px", h):
             mal.append("%s: texto menor de 12 px" % r)
@@ -415,7 +415,8 @@ def velocidad_psi(ctx):
     ok = [r for r in res if "nota" in r]
     bajos = [r for r in ok if r["nota"] < 70]
     return {"estado": "ok" if not bajos else "aviso", "resumen": "PSI móvil: %s" % ("; ".join("%s → %d (LCP %s)" % (r["url"].replace(SITE, "") or "/", r["nota"], r["lcp"]) for r in ok) or "sin respuesta de la API hoy (cuota o red)"),
-            "acciones": ["Mejorar la velocidad de " + bajos[0]["url"]] if bajos else [], "detalle": res}
+            "acciones": ["Mejorar la velocidad de " + bajos[0]["url"]] if bajos else [], "detalle": res,
+            "dueno": ["Crear una clave gratuita de PageSpeed Insights (Google Cloud) y guardarla como secreto PSI_API_KEY: sin ella Google limita las medidas"] if res and not ok and any("429" in r.get("error", "") for r in res) else []}
 
 
 @motor("nap_consistencia", R_CUMP, "Comprueba que nombre, dirección, teléfono y correo de la empresa sean idénticos en todas las páginas (requisito de Google Merchant y confianza del comprador)", "HTML del repo", "semanal", ventas=True)
