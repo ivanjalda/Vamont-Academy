@@ -49,7 +49,7 @@ def a_rel(ctx, href, desde=""):
     else:
         base = os.path.dirname(desde)
         rel = os.path.normpath(os.path.join(base, href)).replace(os.sep, "/")
-    return rel or "index.html"
+    return "index.html" if rel in ("", ".") else rel
 
 
 def destino_existe(ctx, rel):
