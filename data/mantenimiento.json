@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "time": "2026-12-10 05:19 UTC",
+  "time": "2026-12-10 22:31 UTC",
   "problems": [
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-07 a las 20:00",
     "Redes: Instagram falló en 2 de las últimas 6 publicaciones:\n   - 2026-12-07-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa\n   - 2026-12-08-13: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":fa",
@@ -15,7 +15,7 @@
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
     "motores de GitHub: 14 revisados",
-    "enlaces: 97 páginas y 173 direcciones internas comprobadas"
+    "enlaces: 99 páginas y 175 direcciones internas comprobadas"
   ],
   "notified": "2026-12-10",
   "notified_problems": [
