@@ -1,31 +1,31 @@
 # Calendario de redes — Zona Esparta
 
-> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-09
+> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
-## 12 cosas que todo hombre debería saber hacer
+## La mentalidad espartana: disciplina antes que motivación
 _(redacción: plantilla con datos reales)_
 
-**Pieza:** 12 cosas que todo hombre debería saber hacer
-- Gancho: «Dinero»
-- 3 ideas del artículo https://valmontco.com/esparta/doce-cosas-que-todo-hombre-debe-saber/
+**Pieza:** La mentalidad espartana: disciplina antes que motivación
+- Gancho: «1. Entrena la decisión, no el ánimo»
+- 3 ideas del artículo https://valmontco.com/esparta/mentalidad-espartana/
 - Cierre: «Guárdalo y empieza hoy con una acción pequeña». Aviso: contenido educativo.
 - Imagen: foto real (persona entrenando, escritorio ordenado, libro) con el logo de Valmont & Co.; sin render plano ni recorte feo.
 
-## El hombre que quieres ser: carácter, palabra y servicio
+## Rutina de mañana de 60 minutos para empezar el día con control
 _(redacción: plantilla con datos reales)_
 
-**Pieza:** El hombre que quieres ser: carácter, palabra y servicio
-- Gancho: «Responsabilidad»
-- 3 ideas del artículo https://valmontco.com/esparta/el-hombre-que-quieres-ser/
+**Pieza:** Rutina de mañana de 60 minutos para empezar el día con control
+- Gancho: «Minutos 0-10: despertar sin pantalla»
+- 3 ideas del artículo https://valmontco.com/esparta/rutina-de-manana/
 - Cierre: «Guárdalo y empieza hoy con una acción pequeña». Aviso: contenido educativo.
 - Imagen: foto real (persona entrenando, escritorio ordenado, libro) con el logo de Valmont & Co.; sin render plano ni recorte feo.
 
-## Disciplina financiera: la base de la libertad personal
+## Hábitos que no dependen del ánimo: 5 reglas simples
 _(redacción: plantilla con datos reales)_
 
-**Pieza:** Disciplina financiera: la base de la libertad personal
-- Gancho: «1. Conoce a dónde va tu dinero»
-- 3 ideas del artículo https://valmontco.com/esparta/disciplina-financiera/
+**Pieza:** Hábitos que no dependen del ánimo: 5 reglas simples
+- Gancho: «Regla 1: hazlo tan pequeño que sea imposible fallar»
+- 3 ideas del artículo https://valmontco.com/esparta/habitos-que-no-dependen-del-animo/
 - Cierre: «Guárdalo y empieza hoy con una acción pequeña». Aviso: contenido educativo.
 - Imagen: foto real (persona entrenando, escritorio ordenado, libro) con el logo de Valmont & Co.; sin render plano ni recorte feo.

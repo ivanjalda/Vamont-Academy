@@ -1,0 +1,13 @@
+{
+ "resumen": "Secuencia de reenganche ES/EN redactada (0 con IA); se activa solo cuando el dueño la apruebe",
+ "dueno": [
+  "Aprobar la secuencia de reenganche y cargarla en Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Embudos",
+ "motor": "secuencia_reenganche",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
+}

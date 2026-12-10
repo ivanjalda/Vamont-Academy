@@ -1,6 +1,6 @@
 # Brechas de palabras clave: páginas por crear
 
-> SEO · Equipo Bóveda · Valmont & Co. · generado el 2026-12-09
+> SEO · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Búsquedas objetivo que todavía no tienen una página propia (orden de prioridad). Cada una se resuelve con una página corta, educativa, con FAQ y enlace al producto gratis o de pago que mejor encaja.

@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "2 fichas con dudas sin contestar (2 huecos en total)",
+ "acciones": [
+  "Añadir la respuesta de «nivel» a The Valmont Realty Blueprint: Rentas…"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "objeciones_faq",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

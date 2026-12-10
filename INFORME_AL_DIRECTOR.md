@@ -4,9 +4,9 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 **Motores reales del equipo: 156** (26 existentes + 130 nuevos) · de ventas y captación: 102.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 130 de 130 (ok 107 · avisos 23 · errores 0) en 2 s.
+- Motores nuevos ejecutados hoy: 130 de 130 (ok 106 · avisos 24 · errores 0) en 3 s.
 - Total del equipo: 156 motores reales (26 existentes + 130 nuevos).
-- Cambios aplicados hoy en la web: 11 · propuestas listas: 55.
+- Cambios aplicados hoy en la web: 1 · propuestas listas: 55.
 
 ## Ventas y captación de clientes
 - **afiliados_socios**: 7 tipos de socio objetivo con plantilla de contacto
@@ -19,13 +19,13 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **comparativas_borradores**: Borrador de comparativa «Ahorrar vs invertir» listo (esquema)
 - **competencia_posicion**: 4 competidores · brechas frente a ellos: plan_anual, opiniones, prueba_gratis, cancela
 - **cross_sell**: Venta cruzada definida para 23 productos (data/cross_sell.json, la usan fichas y correos)
-- **cta_articulo_producto**: Llamada a la acción propia en 7 artículos ×2 idiomas · 3 páginas actualizadas
+- **cta_articulo_producto**: Llamada a la acción propia en 7 artículos ×2 idiomas · 0 páginas actualizadas
 - **cta_sobre_el_pliegue**: 23 fichas con botón tarde y 0 sin botón
 - **cta_variantes**: 3 fichas con variantes de CTA propuestas
 - **descargas_gratis_vivas**: 5 de 21 descargas gratis comprobadas hoy, todas responden
 - **ebook_distribuidores**: 2 libros con metadatos para distribuidores (0 con IA)
 - **email_bienvenida**: Secuencias de bienvenida ES/EN redactadas; se envían solo cuando el dueño las active en Brevo
-- **email_entregabilidad_dns**: Consulta DNS no disponible desde esta ejecución; se repite la semana próxima
+- **email_entregabilidad_dns**: 2 ajustes de DNS de correo pendientes
 - **email_recuperacion**: 3 flujos de recuperación redactados (carrito, dudas, reactivación); no se envía nada sin aprobación
 - **emails_postcompra**: 2 pares de correos postcompra (0 con IA); no se envía nada sin aprobar
 - **embudo_gratis_pago**: Embudo mapeado: 17 productos de pago, huecos: cursos en inglés (subtítulos EN ya los prepara el motor de subtítulos)
@@ -64,7 +64,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **opengraph_twitter**: 3 páginas con etiquetas de compartir incompletas
 - **pagina_404_recupera**: Página 404 de la marca al día
 - **pagina_gracias**: 3 textos de «gracias» redactados (0 con IA)
-- **pagina_links_bio**: Páginas /links/ ES y EN publicadas (enlaces con UTM por canal)
+- **pagina_links_bio**: Páginas /links/ ES y EN al día (enlaces con UTM por canal)
 - **paginas_huerfanas**: 5 páginas huérfanas (nadie enlaza a ellas)
 - **paginas_long_tail**: 2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)
 - **pinterest_pines**: 3 productos con pines propuestos (aprobación por «No publicar»)
@@ -80,7 +80,7 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - **reddit_quora**: 2 respuestas útiles redactadas; se publican solo a mano tras revisar las normas de cada foro
 - **redes_calidad**: Filtro de calidad activo (5 reglas) · 20 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles
 - **referidos_alumnos**: Programa de recomendación redactado (plantilla); no se activa nada sin aprobación
-- **relacionados_articulo**: «Sigue leyendo» calculado para 7 artículos ×2 idiomas · 4 páginas actualizadas
+- **relacionados_articulo**: «Sigue leyendo» calculado para 7 artículos ×2 idiomas · 0 páginas actualizadas
 - **resenas_reales**: 0 opiniones reales válidas, 0 descartadas por falta de permiso/origen; nada se inventa
 - **rss_articulos**: Feed RSS con 14 entradas al día
 - **secuencia_reenganche**: Secuencia de reenganche ES/EN redactada (0 con IA); se activa solo cuando el dueño la apruebe
@@ -105,16 +105,6 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
 - `MOTORES.md`
-- `articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html`
-- `articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html`
-- `articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html`
-- `articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html`
-- `articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html`
-- `articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html`
-- `articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html`
-- `data/live_cta.json`
-- `links/en/index.html`
-- `links/index.html`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_socios.md`
@@ -161,14 +151,14 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 ## Alertas
 - titulos_meta (aviso): 101 páginas revisadas · 80 avisos de longitud/vacíos · 0 títulos duplicados
 - encabezados (aviso): 31 páginas con problemas de encabezados de 101
-- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html (15 KB)
 - contenido_delgado (aviso): 13 páginas con menos de 180 palabras (la más corta: press/index.html)
-- checkout_friccion (aviso): 14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)
+- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html (15 KB)
 - objeciones_faq (aviso): 2 fichas con dudas sin contestar (2 huecos en total)
+- checkout_friccion (aviso): 14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)
 - cta_sobre_el_pliegue (aviso): 23 fichas con botón tarde y 0 sin botón
 - titulos_producto_feed (aviso): 10 títulos del feed por mejorar
-- imagenes_dimensiones (aviso): 7 imágenes por debajo de 800 px
 - hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
+- imagenes_dimensiones (aviso): 7 imágenes por debajo de 800 px
 - moderacion_comunidad (aviso): Reglas de comunidad preparadas; canal enlazado en la web: no
 - preguntas_sin_respuesta (aviso): 3 de 30 preguntas típicas sin respuesta en la web
 - opengraph_twitter (aviso): 3 páginas con etiquetas de compartir incompletas
@@ -176,38 +166,40 @@ Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Produ
 - profundidad_clics (aviso): 11 páginas a más de 3 clics o fuera del alcance de la portada
 - imagenes_lazy_dims (aviso): 8 páginas con imágenes sin tamaño o sin lazy (ver detalle)
 - pixels_medicion (aviso): Medición activa: ninguna · sin instalar: 7
-- verificaciones_buscadores (aviso): 2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)
 - localizacion_ejemplos (aviso): 1 ejemplos mal localizados en páginas EN
+- verificaciones_buscadores (aviso): 2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)
 - pruebas_de_humo (aviso): 4 fallos de la prueba de humo móvil
 - indexnow_cobertura (aviso): 63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí
 - actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web)
-- uptime_urls (aviso): 0/7 direcciones responden 200 · fallan: https://valmontco.com/, https://valmontco.com/sitemap.xml, https://valmontco.com/aprende/
+- email_entregabilidad_dns (aviso): 2 ajustes de DNS de correo pendientes
+- runtime_workflows (aviso): 58.1 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Academia (copia de Shopify, cobros, vent 31.4, Publicar la web 9.8, Redes de Valmont (contenido diario a las 5.9
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precios, paquetes y correos en `propuestas/` antes de cualquier uso; nada de eso se aplica solo.
 - Zona Esparta: si hay clientes reales que quieran dar su opinión, enviarla a info@valmontco.com con permiso por escrito; solo entonces se publica.
 - Cuentas gratuitas por abrir cuando quiera vender allí: Amazon KDP, Hotmart, Gumroad, Udemy (las fichas ya están en `propuestas/`).
-- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Decidir si se crean los packs propuestos (crear el producto en Stripe lo hace el dueño)
 - Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)
-- Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
+- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
+- Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
 - Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)
 - Elegir la oferta de entrada en propuestas/ofertas_de_entrada.md
 - Crear en Stripe el enlace de pago de las suscripciones (solo el dueño crea productos de cobro)
 - Pegar el texto de gracias en la confirmación de Stripe / Brevo cuando lo apruebes
 - Decidir el plan anual y el precio de las suscripciones (propuestas/suscripcion_valor.md)
 - Elegir fecha y plataforma gratuita (YouTube Live / Zoom gratis) para la clase del mes
-- Aprobar la secuencia de reenganche y cargarla en Brevo
-- Aprobar el mensaje de salida antes de instalarlo
 - Activar la encuesta en la página de baja de Brevo
+- Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
+- Aprobar el mensaje de salida antes de instalarlo
+- Aprobar la secuencia de reenganche y cargarla en Brevo
 - Abrir las cuentas gratuitas de las 5 plataformas con más puntos (propuestas/programas_afiliados_nuevos.md)
 - Crear perfil de autor gratuito en Goodreads y Google Books Partner (fichas en propuestas/)
 - Abrir cuentas gratuitas de distribuidor (Kobo Writing Life, Google Play Books Partner, Apple Books)
-- Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
 - Crear el canal público de Telegram de alumnos (gratis) para abrir la comunidad
 - Aprobar los mensajes de hito en Brevo
 - Crear las cuentas gratuitas de Pinterest Tag, Meta Pixel y Clarity para medir ventas por canal
 - Verificar valmontco.com en Pinterest y Meta Business (rich pins y catálogo)
+- Añadir en Cloudflare los registros SPF/DKIM/DMARC de Brevo para valmontco.com: el SPF no incluye Brevo, sin DKIM de Brevo
 
 — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda

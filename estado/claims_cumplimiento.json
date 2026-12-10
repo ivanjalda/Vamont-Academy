@@ -1,30 +1,13 @@
 {
- "estado": "aviso",
- "resumen": "101 archivos revisados · 2 con frases que parecen promesa de ganancias",
- "acciones": [
-  "Reescribir sin promesas: p/trading-group-subscription-1-month/index.html → ['nunca pierdas']"
- ],
- "detalle": [
-  [
-   "p/trading-group-subscription-1-month/index.html",
-   [
-    "nunca pierdas"
-   ]
-  ],
-  [
-   "data/catalog.json",
-   [
-    "nunca pierdas"
-   ]
-  ]
- ],
- "dueno": [
-  "Revisar y retirar frases con promesas de rentabilidad en: p/trading-group-subscription-1-month/index.html, data/catalog.json"
- ],
+ "estado": "ok",
+ "resumen": "105 archivos revisados · 0 con frases que parecen promesa de ganancias",
+ "acciones": [],
+ "detalle": [],
+ "dueno": [],
  "segundos": 0.2,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "claims_cumplimiento",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Cumplimiento y Calidad"
 }

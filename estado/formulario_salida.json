@@ -1,0 +1,13 @@
+{
+ "resumen": "Propuesta de mensaje de salida lista (plantilla)",
+ "dueno": [
+  "Aprobar el mensaje de salida antes de instalarlo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Ventas Directas",
+ "motor": "formulario_salida",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefe de Ventas Directas"
+}

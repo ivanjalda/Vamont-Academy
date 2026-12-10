@@ -1,0 +1,37 @@
+{
+ "estado": "aviso",
+ "resumen": "11 páginas a más de 3 clics o fuera del alcance de la portada",
+ "acciones": [
+  "Acercar a la portada: articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html"
+ ],
+ "detalle": [
+  "profunda articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
+  "profunda articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
+  "profunda articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+  "profunda articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
+  "profunda articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+  "profunda articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
+  "inalcanzable press/index.html",
+  "inalcanzable prensa/index.html",
+  "inalcanzable articulos/index.html",
+  "inalcanzable links/index.html",
+  "inalcanzable links/en/index.html"
+ ],
+ "metricas": {
+  "distribucion": {
+   "0": 1,
+   "1": 33,
+   "2": 46,
+   "3": 8,
+   "4": 5,
+   "5": 1
+  },
+  "inalcanzables": 5
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO",
+ "motor": "profundidad_clics",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

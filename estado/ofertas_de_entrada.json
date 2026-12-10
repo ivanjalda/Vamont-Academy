@@ -1,0 +1,16 @@
+{
+ "resumen": "6 ofertas de entrada diseñadas (0 con IA); cero cambios de precio",
+ "acciones": [
+  "Elegir una oferta de entrada y activarla con el formulario de Brevo"
+ ],
+ "dueno": [
+  "Elegir la oferta de entrada en propuestas/ofertas_de_entrada.md"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Ventas Directas",
+ "motor": "ofertas_de_entrada",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefe de Ventas Directas"
+}

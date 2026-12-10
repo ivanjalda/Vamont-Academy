@@ -1,0 +1,13 @@
+{
+ "resumen": "Encuesta de baja de una pregunta lista (ES/EN)",
+ "dueno": [
+  "Activar la encuesta en la página de baja de Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Embudos",
+ "motor": "encuesta_baja",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
+}

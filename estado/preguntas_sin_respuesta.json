@@ -1,0 +1,18 @@
+{
+ "estado": "aviso",
+ "resumen": "3 de 30 preguntas típicas sin respuesta en la web",
+ "acciones": [
+  "Contestar en la web: ¿Venden en Amazon?"
+ ],
+ "detalle": [
+  "¿Venden en Amazon?",
+  "¿Puedo regalar un libro?",
+  "¿Hay descuentos para estudiantes?"
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "preguntas_sin_respuesta",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

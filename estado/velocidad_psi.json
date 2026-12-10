@@ -1,0 +1,21 @@
+{
+ "estado": "ok",
+ "resumen": "PSI móvil: sin respuesta de la API hoy (cuota o red)",
+ "acciones": [],
+ "detalle": [
+  {
+   "url": "https://valmontco.com/articulos/",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://valmontco.com/p/trading-course-in-spanish/",
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Ingeniería Web",
+ "motor": "velocidad_psi",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
+}

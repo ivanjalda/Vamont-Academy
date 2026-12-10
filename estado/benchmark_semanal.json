@@ -1,0 +1,20 @@
+{
+ "resumen": "Señales propias 2/9 frente a 3.7 de media en 3 competidores; huecos: prueba_gratis, plan_anual, opiniones, cancela",
+ "acciones": [
+  "Cerrar hueco frente a la competencia: prueba_gratis"
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-10",
+   "propias": 2,
+   "media_competidores": 3.7
+  }
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "benchmark_semanal",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

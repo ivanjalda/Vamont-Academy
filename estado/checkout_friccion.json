@@ -1,0 +1,32 @@
+{
+ "estado": "aviso",
+ "resumen": "14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)",
+ "acciones": [
+  "Corregir: el-abc-de-la-bolsa: sin aviso de devolución cerca del botón"
+ ],
+ "detalle": [
+  "el-abc-de-la-bolsa: sin aviso de devolución cerca del botón",
+  "protect-yourself-against-inflation-spanish-ve: sin aviso de devolución cerca del botón",
+  "the-new-yoke-when-power-abandoned-the-people-: sin aviso de devolución cerca del botón",
+  "get-to-know-the-stock-market-spanish-version: sin aviso de devolución cerca del botón",
+  "complete-trading-guide-spanish-version: sin aviso de devolución cerca del botón",
+  "beyond-the-abcs-advanced-strategies-to-multip: sin aviso de devolución cerca del botón",
+  "the-new-yoke-when-power-abandoned-the-people-: sin aviso de devolución cerca del botón",
+  "guide-to-real-estate-on-the-stock-market: sin aviso de devolución cerca del botón",
+  "real-estate-guide-to-the-stock-market-english: sin aviso de devolución cerca del botón",
+  "real-estate-courses-on-the-stock-market-in-sp: sin aviso de devolución cerca del botón",
+  "trading-course-in-spanish: sin aviso de devolución cerca del botón",
+  "learn-about-the-stock-market-course-in-spanis: sin aviso de devolución cerca del botón",
+  "trading-group-subscription-1-month: sin botón de pago (tipo subscription, precio $9.99)",
+  "subscription-of-a-group-of-shares-on-the-stoc: sin botón de pago (tipo subscription, precio $9.99)"
+ ],
+ "dueno": [
+  "Crear en Stripe el enlace de pago de las suscripciones (solo el dueño crea productos de cobro)"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "checkout_friccion",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

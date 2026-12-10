@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "Reglas de comunidad preparadas; canal enlazado en la web: no",
+ "acciones": [
+  "Crear el canal de Telegram de alumnos y enlazarlo"
+ ],
+ "dueno": [
+  "Crear el canal público de Telegram de alumnos (gratis) para abrir la comunidad"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Redes",
+ "motor": "moderacion_comunidad",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Redes"
+}

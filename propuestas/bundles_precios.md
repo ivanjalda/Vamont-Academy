@@ -1,6 +1,6 @@
 # Paquetes y precios propuestos
 
-> propuesta de precios (requiere aprobación) · Equipo Bóveda · Valmont & Co. · generado el 2026-12-09
+> propuesta de precios (requiere aprobación) · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Los precios de abajo son PROPUESTAS de cálculo. Para activarlos haría falta que el dueño crease el producto y el enlace en Stripe (no lo hace ningún motor).

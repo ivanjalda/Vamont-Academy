@@ -1,53 +1,25 @@
 {
  "estado": "aviso",
- "resumen": "20 páginas con menos de 180 palabras (la más corta: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html)",
+ "resumen": "13 páginas con menos de 180 palabras (la más corta: press/index.html)",
  "acciones": [
-  "Ampliar con FAQ y contexto: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html, p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version/index.html, p/complete-trading-guide-english-version-digital/index.html"
+  "Ampliar con FAQ y contexto: press/index.html, prensa/index.html, links/en/index.html"
  ],
  "detalle": [
   [
-   101,
-   "p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html"
+   79,
+   "press/index.html"
   ],
   [
-   105,
-   "p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version/index.html"
+   86,
+   "prensa/index.html"
   ],
   [
-   106,
-   "p/complete-trading-guide-english-version-digital/index.html"
+   99,
+   "links/en/index.html"
   ],
   [
-   106,
-   "p/the-valmont-vantage-elite-trading-protocol-free-intro-edition-english-version/index.html"
-  ],
-  [
-   114,
-   "p/learn-about-the-stock-market-english-version-digital-guide/index.html"
-  ],
-  [
-   116,
-   "p/the-abcs-of-the-digital-stock-market-english-version/index.html"
-  ],
-  [
-   118,
-   "p/protect-yourself-from-inflation-english-version-digital-guide/index.html"
-  ],
-  [
-   124,
-   "p/the-new-yoke-when-power-abandoned-the-people-english-version-digital/index.html"
-  ],
-  [
-   131,
-   "p/real-estate-guide-to-the-stock-market-english-version-digital/index.html"
-  ],
-  [
-   140,
-   "p/the-valmont-vantage-elite-trading-protocol-free-intro-edition-spanish-version/index.html"
-  ],
-  [
-   141,
-   "p/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction/index.html"
+   109,
+   "links/index.html"
   ],
   [
    150,
@@ -90,6 +62,6 @@
  "ventas": false,
  "rol": "Editor jefe",
  "motor": "contenido_delgado",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Editor jefe"
 }

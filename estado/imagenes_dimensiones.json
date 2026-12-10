@@ -1,0 +1,27 @@
+{
+ "estado": "aviso",
+ "resumen": "7 imágenes por debajo de 800 px",
+ "acciones": [
+  "Rehacer la imagen: beyond-the-abcs-advanced-strategies-to-multip (768x1376)"
+ ],
+ "detalle": [
+  "beyond-the-abcs-advanced-strategies-to-multip (768x1376)",
+  "el-abc-de-la-bolsa-0.png (768x1376)",
+  "get-to-know-the-stock-market-spanish-version- (768x1376)",
+  "the-abcs-of-the-digital-stock-market-english- (768x1376)",
+  "complete-trading-guide-english-version-digita (672x1200)",
+  "real-estate-courses-on-the-stock-market-in-sp (768x1376)",
+  "trading-course-in-spanish-0.png (768x1376)"
+ ],
+ "metricas": {
+  "cuadrada": 0,
+  "vertical": 17,
+  "horizontal": 0
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Producto",
+ "motor": "imagenes_dimensiones",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Producto"
+}

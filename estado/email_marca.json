@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "Correos visibles: {'info@valmontco.com': 144, 'info@valmontco.com.': 2} · personales en páginas: 0 · config.json contact_email ok",
+ "resumen": "Correos visibles: {'info@valmontco.com': 150, 'info@valmontco.com.': 2} · personales en páginas: 0 · config.json contact_email ok",
  "acciones": [],
  "segundos": 0.1,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "email_marca",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Cumplimiento y Calidad"
 }

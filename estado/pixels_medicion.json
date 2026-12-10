@@ -1,0 +1,25 @@
+{
+ "estado": "aviso",
+ "resumen": "Medición activa: ninguna · sin instalar: 7",
+ "acciones": [
+  "Instalar medición gratuita de conversión (Pinterest Tag / Meta Pixel / Clarity) solo con consentimiento"
+ ],
+ "detalle": [
+  "falta: Analítica propia (c16-analitica)",
+  "falta: Google tag / GA4",
+  "falta: Meta Pixel",
+  "falta: Pinterest Tag",
+  "falta: TikTok Pixel",
+  "falta: Microsoft Clarity",
+  "falta: Cloudflare Web Analytics"
+ ],
+ "dueno": [
+  "Crear las cuentas gratuitas de Pinterest Tag, Meta Pixel y Clarity para medir ventas por canal"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "pixels_medicion",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
+}

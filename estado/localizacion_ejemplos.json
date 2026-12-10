@@ -1,0 +1,19 @@
+{
+ "estado": "aviso",
+ "resumen": "1 ejemplos mal localizados en páginas EN",
+ "acciones": [
+  "Cambiar a dólares/fecha de EE. UU.: articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html (EN) usa euros"
+ ],
+ "detalle": [
+  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html (EN) usa euros"
+ ],
+ "metricas": {
+  "paginas_es_con_euros": 7
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Editor jefe",
+ "motor": "localizacion_ejemplos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Editor jefe"
+}

@@ -1,128 +1,128 @@
 {
  "estado": "aviso",
- "resumen": "97 páginas revisadas · 78 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "101 páginas revisadas · 80 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
    [
-    "temas/etf-y-fondos/index.html",
+    "esparta/index.html",
+    "título largo (91)"
+   ],
+   [
+    "esparta/mentalidad-espartana/index.html",
+    "título largo (72)"
+   ],
+   [
+    "esparta/rutina-de-manana/index.html",
+    "título largo (78)"
+   ],
+   [
+    "esparta/el-hombre-que-quieres-ser/index.html",
     "título largo (71)"
    ],
    [
-    "temas/empezar-a-invertir/index.html",
-    "título largo (75)"
+    "esparta/en/index.html",
+    "título largo (90)"
    ],
    [
-    "temas/bienes-raices-en-bolsa/index.html",
-    "título largo (73)"
+    "esparta/en/financial-discipline/index.html",
+    "título largo (72)"
    ],
    [
-    "temas/trading-para-principiantes/index.html",
+    "esparta/en/morning-routine/index.html",
+    "título largo (71)"
+   ],
+   [
+    "topics/analisis-fundamental/index.html",
+    "título largo (88)"
+   ],
+   [
+    "topics/trading-para-principiantes/index.html",
+    "título largo (78)"
+   ],
+   [
+    "topics/etf-y-fondos/index.html",
+    "título largo (71)"
+   ],
+   [
+    "topics/inflacion-y-ahorro/index.html",
+    "título largo (87)"
+   ],
+   [
+    "topics/bienes-raices-en-bolsa/index.html",
     "título largo (81)"
+   ],
+   [
+    "topics/empezar-a-invertir/index.html",
+    "título largo (71)"
    ],
    [
     "temas/analisis-fundamental/index.html",
     "título largo (86)"
    ],
    [
+    "temas/trading-para-principiantes/index.html",
+    "título largo (81)"
+   ],
+   [
+    "temas/etf-y-fondos/index.html",
+    "título largo (71)"
+   ],
+   [
     "temas/inflacion-y-ahorro/index.html",
     "título largo (82)"
    ],
    [
-    "learn/what-is-a-reit-real-estate-investing-without-buying-property/index.html",
-    "título largo (84)"
-   ],
-   [
-    "learn/trading-for-beginners-order-types-and-risk/index.html",
-    "título largo (86)"
-   ],
-   [
-    "learn/how-to-start-investing-with-little-money/index.html",
-    "título largo (88)"
-   ],
-   [
-    "learn/dividend-investing-for-beginners-how-dividends-work/index.html",
-    "título largo (75)"
-   ],
-   [
-    "learn/dividend-investing-for-beginners-how-dividends-work/index.html",
-    "descripción fuera de 40-175 (181)"
-   ],
-   [
-    "learn/how-to-protect-your-savings-from-inflation/index.html",
-    "título largo (74)"
-   ],
-   [
-    "learn/etf-vs-index-funds-what-is-the-difference/index.html",
-    "título largo (80)"
-   ],
-   [
-    "learn/etf-vs-index-funds-what-is-the-difference/index.html",
-    "descripción fuera de 40-175 (180)"
-   ],
-   [
-    "learn/roth-ira-vs-401k-retirement-accounts-explained/index.html",
-    "título largo (88)"
-   ],
-   [
-    "learn/roth-ira-vs-401k-retirement-accounts-explained/index.html",
-    "descripción fuera de 40-175 (179)"
-   ],
-   [
-    "learn/investing-in-the-us-as-an-immigrant-itin-and-first-steps/index.html",
-    "título largo (84)"
-   ],
-   [
-    "learn/how-to-read-a-balance-sheet-for-beginners/index.html",
-    "título largo (83)"
-   ],
-   [
-    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
-    "título largo (85)"
-   ],
-   [
-    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
-    "título largo (82)"
-   ],
-   [
-    "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
-    "título largo (76)"
-   ],
-   [
-    "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/index.html",
+    "temas/bienes-raices-en-bolsa/index.html",
     "título largo (73)"
    ],
    [
-    "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
-    "título largo (91)"
+    "temas/empezar-a-invertir/index.html",
+    "título largo (75)"
    ],
    [
-    "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
-    "título largo (81)"
-   ],
-   [
-    "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+    "aprende/como-leer-un-balance-de-una-empresa/index.html",
     "título largo (77)"
    ],
    [
-    "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
-    "título largo (72)"
+    "aprende/trading-para-principiantes-ordenes-y-gestion-del-riesgo/index.html",
+    "título largo (90)"
    ],
    [
-    "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
-    "título largo (77)"
+    "aprende/etf-o-fondo-indexado-diferencias/index.html",
+    "título largo (78)"
    ],
    [
-    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
-    "título largo (76)"
+    "aprende/etf-o-fondo-indexado-diferencias/index.html",
+    "descripción fuera de 40-175 (182)"
    ],
    [
-    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-    "título largo (71)"
+    "aprende/invertir-en-dividendos-para-principiantes/index.html",
+    "título largo (83)"
    ],
    [
-    "p/complete-trading-guide-english-version-digital/index.html",
-    "título largo (77)"
+    "aprende/invertir-en-dividendos-para-principiantes/index.html",
+    "descripción fuera de 40-175 (189)"
+   ],
+   [
+    "aprende/como-invertir-en-la-bolsa-de-estados-unidos-desde-cero/index.html",
+    "título largo (83)"
+   ],
+   [
+    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
+    "título largo (99)"
+   ],
+   [
+    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
+    "descripción fuera de 40-175 (187)"
+   ],
+   [
+    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
+    "título largo (94)"
+   ],
+   [
+    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
+    "descripción fuera de 40-175 (187)"
    ]
   ],
   "duplicados": []
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

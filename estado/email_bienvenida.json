@@ -7,10 +7,10 @@
   "Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)"
  ],
  "estado": "ok",
- "segundos": 0.4,
+ "segundos": 0.3,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "email_bienvenida",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
 }

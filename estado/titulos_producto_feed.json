@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "10 títulos del feed por mejorar",
+ "acciones": [
+  "Mejorar el título de beyond-the-abcs-advanced-strategies"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Producto",
+ "motor": "titulos_producto_feed",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Producto"
+}

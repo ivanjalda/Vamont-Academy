@@ -1,0 +1,21 @@
+{
+ "estado": "aviso",
+ "resumen": "3 páginas con etiquetas de compartir incompletas",
+ "acciones": [
+  "Completar etiquetas: index.html: faltan og:url"
+ ],
+ "detalle": [
+  "index.html: faltan og:url",
+  "legal/index.html: faltan og:title, og:description, og:image, og:url",
+  "legal/en/index.html: faltan og:title, og:description, og:image, og:url"
+ ],
+ "metricas": {
+  "sin_twitter_card": 96
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefa de SEO",
+ "motor": "opengraph_twitter",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

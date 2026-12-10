@@ -1,0 +1,21 @@
+{
+ "estado": "aviso",
+ "resumen": "2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)",
+ "acciones": [
+  "Verificar el dominio en Pinterest"
+ ],
+ "detalle": [
+  "Pinterest (p:domain_verify)",
+  "Meta (facebook-domain-verification)",
+  "Bing (msvalidate.01)"
+ ],
+ "dueno": [
+  "Verificar valmontco.com en Pinterest y Meta Business (rich pins y catálogo)"
+ ],
+ "segundos": 0.1,
+ "ventas": true,
+ "rol": "Jefa de SEO",
+ "motor": "verificaciones_buscadores",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

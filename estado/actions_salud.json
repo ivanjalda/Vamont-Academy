@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "60 ejecuciones recientes · 2 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web), Motor de suscriptores (diario, en seco hasta tener almacén)",
+ "resumen": "60 ejecuciones recientes · 1 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web)",
  "acciones": [
   "Revisar workflow fallido: Academia (copia de Shopify, cobros, ventas y web)"
  ],
@@ -8,6 +8,6 @@
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "actions_salud",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

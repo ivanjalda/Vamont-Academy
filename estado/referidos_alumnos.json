@@ -1,0 +1,13 @@
+{
+ "resumen": "Programa de recomendación redactado (plantilla); no se activa nada sin aprobación",
+ "acciones": [
+  "Aprobar la recompensa digital del programa de recomendación"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Ventas Directas",
+ "motor": "referidos_alumnos",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefe de Ventas Directas"
+}

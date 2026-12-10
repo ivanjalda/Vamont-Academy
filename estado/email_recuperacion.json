@@ -4,10 +4,10 @@
   "Aprobar flujo de carrito abandonado en Brevo"
  ],
  "estado": "ok",
- "segundos": 0.3,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "email_recuperacion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
 }

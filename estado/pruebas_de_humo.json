@@ -1,0 +1,19 @@
+{
+ "estado": "aviso",
+ "resumen": "4 fallos de la prueba de humo móvil",
+ "acciones": [
+  "Corregir: index.html: ancho fijo de 4 cifras"
+ ],
+ "detalle": [
+  "index.html: ancho fijo de 4 cifras",
+  "aprende/index.html: ancho fijo de 4 cifras",
+  "learn/index.html: ancho fijo de 4 cifras",
+  "articulos/index.html: ancho fijo de 4 cifras"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "pruebas_de_humo",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
+}

@@ -1,6 +1,6 @@
 # Boletín semanal (borrador para Brevo)
 
-> borrador de email · Equipo Bóveda · Valmont & Co. · generado el 2026-12-09
+> borrador de email · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Boletín de la semana
@@ -12,6 +12,6 @@ Asunto: Lo que aprendimos esta semana
 - Dominar los tipos de orden: clave para ejecutar con precisión: https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/
 - Entendiendo los márgenes: bruto, operativo y neto: https://valmontco.com/articulos/entendiendo-los-margenes-bruto-operativo-y-neto/
 
-Recomendado: La Puerta Valmont: Guía para empezar en la bolsa (edición en español) → https://valmontco.com/p/get-to-know-the-stock-market-spanish-version/
+Recomendado: La Ventaja Valmont: Protocolo de Trading de Élite (edición en español) → https://valmontco.com/p/complete-trading-guide-spanish-version/
 
 Contenido educativo, no asesoramiento financiero. Invertir implica riesgo de pérdida. Para darte de baja responde «baja».

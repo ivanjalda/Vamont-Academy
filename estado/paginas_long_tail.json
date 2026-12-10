@@ -1,0 +1,16 @@
+{
+ "resumen": "2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)",
+ "acciones": [
+  "Revisar y publicar el borrador: ES · qué es el per y cómo se interpreta"
+ ],
+ "metricas": {
+  "brechas": 4
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefa de SEO",
+ "motor": "paginas_long_tail",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
+}

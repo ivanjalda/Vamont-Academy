@@ -1,30 +1,30 @@
 {
  "estado": "aviso",
- "resumen": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)",
+ "resumen": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html (15 KB)",
  "acciones": [
   "Convertir a WebP: assets/brand/vc-seal.png"
  ],
  "detalle": {
   "paginas": [
    [
-    13,
-    "index.html"
-   ],
-   [
-    12,
-    "p/trading-course-in-spanish/index.html"
-   ],
-   [
-    12,
+    15,
     "p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html"
    ],
    [
-    12,
+    15,
+    "p/real-estate-courses-on-the-stock-market-in-spanish/index.html"
+   ],
+   [
+    14,
+    "p/trading-course-in-spanish/index.html"
+   ],
+   [
+    14,
     "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html"
    ],
    [
-    12,
-    "p/real-estate-courses-on-the-stock-market-in-spanish/index.html"
+    14,
+    "p/protect-yourself-against-inflation-spanish-version/index.html"
    ]
   ],
   "grandes": [
@@ -74,6 +74,6 @@
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

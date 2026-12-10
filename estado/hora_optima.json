@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "Horas de publicación de partida (aún sin datos propios medidos)",
+ "acciones": [
+  "Renovar el token de Instagram para medir el alcance real"
+ ],
+ "metricas": {
+  "datos_propios": false
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Redes",
+ "motor": "hora_optima",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Redes"
+}

@@ -1,0 +1,16 @@
+{
+ "resumen": "6 segmentos por interés definidos (data/segmentos_brevo.json)",
+ "acciones": [
+  "Crear los 6 segmentos en Brevo"
+ ],
+ "dueno": [
+  "Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Embudos",
+ "motor": "segmentos_intereses",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
+}

@@ -1,25 +1,25 @@
 # Fichas Amazon KDP (borradores)
 
-> borrador de marketplace · Equipo Bóveda · Valmont & Co. · generado el 2026-12-09
+> borrador de marketplace · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
-## Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)
+## El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en españ
 _(redacción: plantilla con datos reales)_
 
-**Título:** Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)
+**Título:** El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)
 **Subtítulo:** edición digital de Valmont & Co.
-**Descripción (≈150 palabras):** You already know the basics. This book is the next step. Advanced strategies used by experienced investors. The psychology behind long-term success. How to manage risk as your portfolio grows. Digital edition in English. Instant download after secure payment with
+**Descripción (≈150 palabras):** El Estándar de Oro en la Protección del Legado La inflación no es simplemente una estadística económica; es la erosión silenciosa de su arduo trabajo y de su futuro. Para el inversor de alto nivel, simplemente protegerse no es suficiente: hay que dominar el entorno. "El Baluarte Valmont" es una hoja de ruta digital exclusiva diseñada por Ivan J. Valmont para servir como su guía definitiva a través de la volatilidad y la pérdida de poder adquisitivo. En un mundo donde el valor de la moneda está bajo asedio, Valmont & Co. proporciona las fortificaciones estratégicas necesarias para construir
 **Palabras clave (7):** bolsa para principiantes, invertir desde cero, análisis fundamental, ETF, dividendos, finanzas personales, libro de inversión
 **Categorías:** Business & Money > Investing; Kindle eBooks > Business > Investing
 **Portada:** usar la portada de assets/img con el logo de Valmont & Co.
 **Aviso:** contenido educativo, sin promesas de resultados.
 
-## El ABC del mercado de valores (edición en español)
+## El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro dig
 _(redacción: plantilla con datos reales)_
 
-**Título:** El ABC del mercado de valores (edición en español)
+**Título:** El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital)
 **Subtítulo:** edición digital de Valmont & Co.
-**Descripción (≈150 palabras):** La Arquitectura Definitiva para el Inversor Global: Paso a Paso (en español) ¿Quiere aprender a invertir en el mercado de valores pero se siente abrumado por dónde empezar? El camino hacia la riqueza no se construye con suerte, sino sobre una base de conocimiento profesional y una estrategia disciplinada. "El ABC del Mercado de Valores" es la obra maestra fundamental escrita específicamente como un protocolo paso a paso para equiparlo con la inteligencia esencial necesaria para ingresar al mercado y multiplicar su capital. Escrito por Ivan J. Valmont , un experto en inversiones en el mercado
+**Descripción (≈150 palabras):** "LA REVELACIÓN VALMONT: El Nuevo Yugo – Edición Digital Premier" La Arquitectura de la Inteligencia Estratégica En los niveles más altos del comercio financiero, la verdadera riqueza no se encuentra en los símbolos bursátiles, sino en la capacidad de decodificar la arquitectura misma del poder. "La Revelación Valmont" es más que un volumen digital; es un activo estratégico vital para el inversor que exige profundidad, rigor y una visión que trascienda el mercado común. Bajo la firma de Ivan J. Valmont , esta obra emerge como un grito ahogado desde las profundidades de una democracia
 **Palabras clave (7):** bolsa para principiantes, invertir desde cero, análisis fundamental, ETF, dividendos, finanzas personales, libro de inversión
 **Categorías:** Business & Money > Investing; Kindle eBooks > Business > Investing
 **Portada:** usar la portada de assets/img con el logo de Valmont & Co.

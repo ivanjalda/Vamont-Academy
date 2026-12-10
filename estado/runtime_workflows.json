@@ -1,0 +1,24 @@
+{
+ "estado": "aviso",
+ "resumen": "58.1 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Academia (copia de Shopify, cobros, vent 31.4, Publicar la web 9.8, Redes de Valmont (contenido diario a las 5.9",
+ "acciones": [
+  "Espaciar o agrupar: Academia (copia de Shopify, cobros, vent"
+ ],
+ "metricas": {
+  "minutos_24h": 58.1
+ },
+ "detalle": [
+  "Academia (copia de Shopify, cobros, vent: 31.4 min",
+  "Publicar la web: 9.8 min",
+  "Redes de Valmont (contenido diario a las: 5.9 min",
+  "Web diaria y mantenimiento (artículo del: 5.2 min",
+  "Motores del equipo Bóveda (una pasada di: 2.9 min",
+  "Asistente de Valmont por Telegram (cada : 0.8 min"
+ ],
+ "segundos": 1.7,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "runtime_workflows",
+ "fecha": "2026-12-10",
+ "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
+}
