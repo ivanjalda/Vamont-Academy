@@ -1,6 +1,95 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "articulos": [
+    {
+      "slug": "el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio",
+      "date": "2026-12-10",
+      "topic": 30,
+      "es": {
+        "title": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+        "summary": "Aprende qué es el rebalanceo de cartera, por qué resulta fundamental para gestionar el riesgo y cómo aplicarlo mediante reglas sencillas y sistemáticas.",
+        "takeaway": "El rebalanceo sistemático te permite mantener el control del riesgo y seguir fiel a tu plan de inversión sin necesidad de predecir los mercados.",
+        "sections": [
+          {
+            "heading": "Qué es el rebalanceo de cartera y por qué es necesario",
+            "paragraphs": [
+              "Cuando construyes una cartera de inversión, el primer paso suele ser definir una asignación de activos adecuada a tus objetivos personales y a tu tolerancia al riesgo. Por ejemplo, un inversor prudente podría establecer una distribución inicial del 60 por ciento en renta variable y el 40 por ciento en renta fija. Sin embargo, los mercados cambian constantemente y cada tipo de activo evoluciona a un ritmo diferente.",
+              "Con el transcurso del tiempo, los activos que mejor se comportan aumentan su peso relativo en la cartera, mientras que los activos más rezagados ven reducida su presencia. El rebalanceo es el proceso mediante el cual se restablecen las proporciones originales fijadas en tu plan estratégico. No consiste en adivinar la dirección del mercado, sino en mantener la disciplina y controlar la exposición al riesgo."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Un ejemplo numérico para comprender el desequilibrio",
+            "paragraphs": [
+              "Supongamos que comienzas tu camino inversor con un capital total de 10.000 euros. De acuerdo con tu plan estratégico, destinas 6.000 euros a renta variable y 4.000 euros a renta fija. Tras un periodo de fuerte crecimiento económico, la valoración de tus acciones asciende a 12.000 euros, mientras que tus posiciones en renta fija se mantienen estables en 4.000 euros. El valor total de tu cartera es ahora de 16.000 euros.",
+              "Al calcular los nuevos porcentajes, descubres que la renta variable representa ahora el 75 por ciento del total y la renta fija solo el 25 por ciento. Aunque el valor global ha crecido, tu nivel de riesgo ha cambiado de forma automática: tu cartera se ha vuelto notablemente más agresiva y sensible a las caídas del mercado bursátil de lo que habías determinado en un principio."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Métodos prácticos para reajustar tu asignación",
+            "paragraphs": [
+              "Para devolver esta cartera de 16.000 euros a la proporción inicial del 60 y 40 por ciento, deberías contar con 9.600 euros en acciones y 6.400 euros en bonos. Para alcanzar este objetivo, existen dos métodos principales:"
+            ],
+            "bullets": [
+              "Reorganizar mediante compras y ventas: Vender 2.400 euros de acciones apreciadas e invertir ese importe en comprar renta fija.",
+              "Rebalancear mediante nuevas aportaciones: Aportar nuevos ahorros periódicos directamente a los activos rezagados hasta equilibrar los porcentajes."
+            ]
+          },
+          {
+            "heading": "Cuándo conviene ejecutar esta estrategia",
+            "paragraphs": [
+              "La clave de un rebalanceo eficaz radica en seguir un criterio metódico en lugar de reaccionar ante los movimientos diarios del mercado. Los inversores suelen adoptar dos enfoques habituales: el rebalanceo por calendario, que consiste en revisar las posiciones una o dos veces al año, o el rebalanceo por umbrales, que se activa cuando una categoría se desvía más de un porcentaje determinado, como un 5 por ciento. Mantener esta rutina te ayuda a comprar cuando los activos están ajustados y a vender cuando han subido, sin dejarte llevar por las emociones."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 469,
+        "html": "<h3>Qué es el rebalanceo de cartera y por qué es necesario</h3><p>Cuando construyes una cartera de inversión, el primer paso suele ser definir una asignación de activos adecuada a tus objetivos personales y a tu tolerancia al riesgo. Por ejemplo, un inversor prudente podría establecer una distribución inicial del 60 por ciento en renta variable y el 40 por ciento en renta fija. Sin embargo, los mercados cambian constantemente y cada tipo de activo evoluciona a un ritmo diferente.</p><p>Con el transcurso del tiempo, los activos que mejor se comportan aumentan su peso relativo en la cartera, mientras que los activos más rezagados ven reducida su presencia. El rebalanceo es el proceso mediante el cual se restablecen las proporciones originales fijadas en tu plan estratégico. No consiste en adivinar la dirección del mercado, sino en mantener la disciplina y controlar la exposición al riesgo.</p><h3>Un ejemplo numérico para comprender el desequilibrio</h3><p>Supongamos que comienzas tu camino inversor con un capital total de 10.000 euros. De acuerdo con tu plan estratégico, destinas 6.000 euros a renta variable y 4.000 euros a renta fija. Tras un periodo de fuerte crecimiento económico, la valoración de tus acciones asciende a 12.000 euros, mientras que tus posiciones en renta fija se mantienen estables en 4.000 euros. El valor total de tu cartera es ahora de 16.000 euros.</p><p>Al calcular los nuevos porcentajes, descubres que la renta variable representa ahora el 75 por ciento del total y la renta fija solo el 25 por ciento. Aunque el valor global ha crecido, tu nivel de riesgo ha cambiado de forma automática: tu cartera se ha vuelto notablemente más agresiva y sensible a las caídas del mercado bursátil de lo que habías determinado en un principio.</p><h3>Métodos prácticos para reajustar tu asignación</h3><p>Para devolver esta cartera de 16.000 euros a la proporción inicial del 60 y 40 por ciento, deberías contar con 9.600 euros en acciones y 6.400 euros en bonos. Para alcanzar este objetivo, existen dos métodos principales:</p><ul><li>Reorganizar mediante compras y ventas: Vender 2.400 euros de acciones apreciadas e invertir ese importe en comprar renta fija.</li><li>Rebalancear mediante nuevas aportaciones: Aportar nuevos ahorros periódicos directamente a los activos rezagados hasta equilibrar los porcentajes.</li></ul><h3>Cuándo conviene ejecutar esta estrategia</h3><p>La clave de un rebalanceo eficaz radica en seguir un criterio metódico en lugar de reaccionar ante los movimientos diarios del mercado. Los inversores suelen adoptar dos enfoques habituales: el rebalanceo por calendario, que consiste en revisar las posiciones una o dos veces al año, o el rebalanceo por umbrales, que se activa cuando una categoría se desvía más de un porcentaje determinado, como un 5 por ciento. Mantener esta rutina te ayuda a comprar cuando los activos están ajustados y a vender cuando han subido, sin dejarte llevar por las emociones.</p><p><strong>Idea clave:</strong> El rebalanceo sistemático te permite mantener el control del riesgo y seguir fiel a tu plan de inversión sin necesidad de predecir los mercados.</p>"
+      },
+      "en": {
+        "title": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+        "summary": "Discover how periodic portfolio rebalancing helps you manage risk and stay committed to your long-term investment strategy without emotional bias.",
+        "takeaway": "Systematic portfolio rebalancing preserves your target risk level without relying on market predictions or market timing.",
+        "sections": [
+          {
+            "heading": "Understanding portfolio rebalancing and its purpose",
+            "paragraphs": [
+              "When designing an investment portfolio, your first step is setting an asset allocation that reflects your personal financial goals and risk tolerance. For instance, you might choose a balanced portfolio composed of 60 percent equities and 40 percent fixed income. Over time, however, financial markets move continuously, and different asset classes grow at varying rates.",
+              "As certain assets outperform others, their proportion within your portfolio expands beyond your original target. Portfolio rebalancing is the deliberate practice of restoring your investments to their initial target weights. It is not about timing the market or predicting short-term price movements, but rather about maintaining discipline and keeping your risk profile consistent."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "A simple numeric example of portfolio drift",
+            "paragraphs": [
+              "Imagine you start investing with a total capital of 10,000 dollars. Following your strategy, you allocate 6,000 dollars to stocks and 4,000 dollars to bonds. After a strong market period, your stock holdings appreciate to 12,000 dollars, while your bond holdings remain unchanged at 4,000 dollars. Your total portfolio value has now increased to 16,000 dollars.",
+              "Evaluating your updated proportions reveals that equities now account for 75 percent of your total portfolio, leaving bonds at just 25 percent. Although your wealth has increased, your risk exposure has altered significantly. Your portfolio is now much more volatile and exposed to equity pullbacks than your original plan intended."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Two methods for restoring target balance",
+            "paragraphs": [
+              "To return a 16,000 dollar portfolio to your target allocation of 60 percent stocks and 40 percent bonds, your target amounts should be 9,600 dollars in stocks and 6,400 dollars in bonds. Investors typically accomplish this through two straightforward methods:"
+            ],
+            "bullets": [
+              "Reallocating through sales and purchases: Sell 2,400 dollars worth of stocks and invest the proceeds into bonds.",
+              "Rebalancing with new capital: Direct fresh savings into underweighted assets until the target distribution is fully restored."
+            ]
+          },
+          {
+            "heading": "Setting a clear rebalancing schedule",
+            "paragraphs": [
+              "An effective rebalancing strategy relies on a disciplined framework rather than emotional impulse. Many investors follow a calendar-based approach, reviewing their allocations once or twice a year on a fixed date. Alternatively, others use percentage thresholds, triggering a rebalance whenever an asset class drifts by a predetermined amount, such as 5 percent from its baseline. Sticking to a systematic routine helps you stay disciplined and prevents emotional decision-making during volatile periods."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 388,
+        "html": "<h3>Understanding portfolio rebalancing and its purpose</h3><p>When designing an investment portfolio, your first step is setting an asset allocation that reflects your personal financial goals and risk tolerance. For instance, you might choose a balanced portfolio composed of 60 percent equities and 40 percent fixed income. Over time, however, financial markets move continuously, and different asset classes grow at varying rates.</p><p>As certain assets outperform others, their proportion within your portfolio expands beyond your original target. Portfolio rebalancing is the deliberate practice of restoring your investments to their initial target weights. It is not about timing the market or predicting short-term price movements, but rather about maintaining discipline and keeping your risk profile consistent.</p><h3>A simple numeric example of portfolio drift</h3><p>Imagine you start investing with a total capital of 10,000 dollars. Following your strategy, you allocate 6,000 dollars to stocks and 4,000 dollars to bonds. After a strong market period, your stock holdings appreciate to 12,000 dollars, while your bond holdings remain unchanged at 4,000 dollars. Your total portfolio value has now increased to 16,000 dollars.</p><p>Evaluating your updated proportions reveals that equities now account for 75 percent of your total portfolio, leaving bonds at just 25 percent. Although your wealth has increased, your risk exposure has altered significantly. Your portfolio is now much more volatile and exposed to equity pullbacks than your original plan intended.</p><h3>Two methods for restoring target balance</h3><p>To return a 16,000 dollar portfolio to your target allocation of 60 percent stocks and 40 percent bonds, your target amounts should be 9,600 dollars in stocks and 6,400 dollars in bonds. Investors typically accomplish this through two straightforward methods:</p><ul><li>Reallocating through sales and purchases: Sell 2,400 dollars worth of stocks and invest the proceeds into bonds.</li><li>Rebalancing with new capital: Direct fresh savings into underweighted assets until the target distribution is fully restored.</li></ul><h3>Setting a clear rebalancing schedule</h3><p>An effective rebalancing strategy relies on a disciplined framework rather than emotional impulse. Many investors follow a calendar-based approach, reviewing their allocations once or twice a year on a fixed date. Alternatively, others use percentage thresholds, triggering a rebalance whenever an asset class drifts by a predetermined amount, such as 5 percent from its baseline. Sticking to a systematic routine helps you stay disciplined and prevents emotional decision-making during volatile periods.</p><p><strong>Key takeaway:</strong> Systematic portfolio rebalancing preserves your target risk level without relying on market predictions or market timing.</p>"
+      }
+    },
     {
       "slug": "la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di",
       "date": "2026-12-09",
