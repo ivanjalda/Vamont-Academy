@@ -276,7 +276,10 @@ def hubs_tematicos(ctx):
                 if any(w in (gg.get("title", "") + gg.get("h1", "")).lower() for w in words):
                     rel_guias.append((gg["title"], "/%s/%s/" % ("learn" if lang == "en" else "aprende", gg["slug"])))
             rel_prods = [prods[i] for i in t["productos"] if i in prods]
-            cards = "".join('<li><a href="/p/%s/">%s</a> — %s</li>' % (p["id"], esc(p["title"].strip('"')), ("$%.2f" % p["price_usd"]) if p.get("price_usd") else ("Gratis" if lang == "es" else "Free")) for p in rel_prods)
+            # Primero los libros en el idioma de la página; los del otro idioma, después y marcados.
+            rel_prods.sort(key=lambda p: p.get("lang", lang) != lang)
+            otro_idioma = {"es": " <small>(en inglés)</small>", "en": " <small>(in Spanish)</small>"}[lang]
+            cards = "".join('<li><a href="/p/%s/">%s</a>%s — %s</li>' % (p["id"], esc(p["title"].strip('"')), otro_idioma if p.get("lang", lang) != lang and not any(w in p["title"].lower() for w in ({"es": ("inglés", "english"), "en": ("spanish",)}[lang])) else "", ("$%.2f" % p["price_usd"]) if p.get("price_usd") else ("Gratis" if lang == "es" else "Free")) for p in rel_prods)
             faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in L["faq"])
             ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]}
             url = "%s/%s/%s/" % (SITE, base_dir, t["id"])
