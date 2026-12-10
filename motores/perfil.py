@@ -8,7 +8,7 @@ DIRECCION_TXT = "RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Producto y 
 SITE = "https://valmontco.com"
 EMAIL = "info@valmontco.com"
 
-MODULOS = ["m_seo", "m_calidad", "m_ventas", "m_social", "m_esparta"]
+MODULOS = ["m_seo", "m_calidad", "m_ventas", "m_social", "m_esparta", "m_conversion", "m_captacion", "m_live", "m_confianza"]
 
 REGLAS_IA = ("Eres parte del equipo de Valmont & Co., academia de libros, guías y cursos de inversión en bolsa. "
              "Contenido solo educativo. PROHIBIDO: prometer o insinuar ganancias, rentabilidades, ingresos o resultados; garantías; "

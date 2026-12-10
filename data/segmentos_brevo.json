@@ -1,0 +1,50 @@
+{
+ "empezar-a-invertir": {
+  "nombre_es": "Cómo empezar a invertir desde cero",
+  "nombre_en": "How to start investing from scratch",
+  "atributo_brevo": "INTERES=empezar-a-invertir",
+  "regla": "se apuntó o hizo clic desde /temas/empezar-a-invertir/ o /topics/empezar-a-invertir/",
+  "producto_es": "el-abc-de-la-bolsa",
+  "producto_en": "the-abcs-of-the-digital-stock-market-english-version"
+ },
+ "etf-y-fondos": {
+  "nombre_es": "ETF y fondos indexados",
+  "nombre_en": "ETFs and index funds",
+  "atributo_brevo": "INTERES=etf-y-fondos",
+  "regla": "se apuntó o hizo clic desde /temas/etf-y-fondos/ o /topics/etf-y-fondos/",
+  "producto_es": "el-abc-de-la-bolsa",
+  "producto_en": "the-abcs-of-the-digital-stock-market-english-version"
+ },
+ "analisis-fundamental": {
+  "nombre_es": "Análisis fundamental paso a paso",
+  "nombre_en": "Fundamental analysis step by step",
+  "atributo_brevo": "INTERES=analisis-fundamental",
+  "regla": "se apuntó o hizo clic desde /temas/analisis-fundamental/ o /topics/analisis-fundamental/",
+  "producto_es": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+  "producto_en": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+ },
+ "trading-para-principiantes": {
+  "nombre_es": "Trading para principiantes",
+  "nombre_en": "Trading for beginners",
+  "atributo_brevo": "INTERES=trading-para-principiantes",
+  "regla": "se apuntó o hizo clic desde /temas/trading-para-principiantes/ o /topics/trading-para-principiantes/",
+  "producto_es": "complete-trading-guide-spanish-version",
+  "producto_en": "complete-trading-guide-english-version-digital"
+ },
+ "bienes-raices-en-bolsa": {
+  "nombre_es": "Bienes raíces en bolsa (REIT)",
+  "nombre_en": "Real estate in the stock market (REITs)",
+  "atributo_brevo": "INTERES=bienes-raices-en-bolsa",
+  "regla": "se apuntó o hizo clic desde /temas/bienes-raices-en-bolsa/ o /topics/bienes-raices-en-bolsa/",
+  "producto_es": "guide-to-real-estate-on-the-stock-market",
+  "producto_en": "real-estate-guide-to-the-stock-market-english-version-digital"
+ },
+ "inflacion-y-ahorro": {
+  "nombre_es": "Inflación y protección del ahorro",
+  "nombre_en": "Inflation and protecting your savings",
+  "atributo_brevo": "INTERES=inflacion-y-ahorro",
+  "regla": "se apuntó o hizo clic desde /temas/inflacion-y-ahorro/ o /topics/inflacion-y-ahorro/",
+  "producto_es": "protect-yourself-against-inflation-spanish-version",
+  "producto_en": "protect-yourself-from-inflation-english-version-digital-guide"
+ }
+}

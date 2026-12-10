@@ -1,0 +1,52 @@
+# Valmont & Co.
+
+> Academia digital de libros, guías y cursos de inversión en bolsa en español e inglés, de Community16 LLC (EE. UU.). Contenido educativo: no es asesoramiento financiero y invertir implica riesgo de pérdida.
+
+Idiomas: español e inglés. Contacto: info@valmontco.com. Aviso legal: https://valmontco.com/legal/
+
+## Guías gratis (español)
+- [Cómo empezar a invertir con poco dinero en Estados Unidos (guía en español)](https://valmontco.com/aprende/como-empezar-a-invertir-con-poco-dinero/)
+- [Cómo invertir en Estados Unidos siendo hispano: ITIN, brókers y primeros pasos](https://valmontco.com/aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/)
+- [Cómo invertir en la bolsa de Estados Unidos desde cero (en español)](https://valmontco.com/aprende/como-invertir-en-la-bolsa-de-estados-unidos-desde-cero/)
+- [Cómo leer el balance de una empresa (guía para principiantes)](https://valmontco.com/aprende/como-leer-un-balance-de-una-empresa/)
+- [Cómo proteger tus ahorros de la inflación: guía sencilla en español](https://valmontco.com/aprende/como-proteger-tus-ahorros-de-la-inflacion/)
+- [ETF o fondo indexado: cuál es la diferencia y cuál te conviene](https://valmontco.com/aprende/etf-o-fondo-indexado-diferencias/)
+- [Invertir en dividendos para principiantes: cómo funcionan de verdad](https://valmontco.com/aprende/invertir-en-dividendos-para-principiantes/)
+- [Qué es un REIT: cómo invertir en bienes raíces sin comprar una casa](https://valmontco.com/aprende/que-es-un-reit-invertir-en-bienes-raices-sin-comprar-casa/)
+- [Roth IRA, IRA tradicional y 401(k): las cuentas de jubilación de EE. UU. explicadas](https://valmontco.com/aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/)
+- [Trading para principiantes: tipos de órdenes, estilos y gestión del riesgo](https://valmontco.com/aprende/trading-para-principiantes-ordenes-y-gestion-del-riesgo/)
+
+## Free guides (English)
+- [Dividend Investing for Beginners: How Dividends Really Work](https://valmontco.com/learn/dividend-investing-for-beginners-how-dividends-work/)
+- [ETF vs Index Fund: What Is the Difference and Which One Fits You](https://valmontco.com/learn/etf-vs-index-funds-what-is-the-difference/)
+- [How to Protect Your Savings From Inflation: A Simple Guide](https://valmontco.com/learn/how-to-protect-your-savings-from-inflation/)
+- [How to Read a Balance Sheet (Beginner's Guide With the SEC Filings)](https://valmontco.com/learn/how-to-read-a-balance-sheet-for-beginners/)
+- [How to Start Investing With Little Money (Beginner's Guide for the U.S.)](https://valmontco.com/learn/how-to-start-investing-with-little-money/)
+- [Investing in the U.S. as an Immigrant: ITIN, Brokers and First Steps](https://valmontco.com/learn/investing-in-the-us-as-an-immigrant-itin-and-first-steps/)
+- [Roth IRA, Traditional IRA and 401(k): U.S. Retirement Accounts Explained](https://valmontco.com/learn/roth-ira-vs-401k-retirement-accounts-explained/)
+- [Stock Market for Beginners: How It Works, Step by Step](https://valmontco.com/learn/stock-market-for-beginners-how-it-works/)
+- [Trading for Beginners: Order Types, Trading Styles and Risk Management](https://valmontco.com/learn/trading-for-beginners-order-types-and-risk/)
+- [What Is a REIT? How to Invest in Real Estate Without Buying Property](https://valmontco.com/learn/what-is-a-reit-real-estate-investing-without-buying-property/)
+
+## Temas
+- [Análisis fundamental: balance, resultados, márgenes y valor intrínseco](https://valmontco.com/temas/analisis-fundamental/)
+- [Bienes raíces en bolsa: qué son los REIT y cómo funcionan](https://valmontco.com/temas/bienes-raices-en-bolsa/)
+- [Cómo empezar a invertir desde cero: guía para principiantes](https://valmontco.com/temas/empezar-a-invertir/)
+- [ETF y fondos indexados: qué son y en qué se diferencian](https://valmontco.com/temas/etf-y-fondos/)
+- [Inflación y ahorro: cómo afecta a tu dinero y qué opciones existen](https://valmontco.com/temas/inflacion-y-ahorro/)
+- [Trading para principiantes: órdenes, estilos y gestión del riesgo](https://valmontco.com/temas/trading-para-principiantes/)
+
+## Topics
+- [Fundamental analysis: balance sheet, income, margins and intrinsic value](https://valmontco.com/topics/analisis-fundamental/)
+- [Real estate in the stock market: what REITs are and how they work](https://valmontco.com/topics/bienes-raices-en-bolsa/)
+- [How to start investing from scratch: a beginner's guide](https://valmontco.com/topics/empezar-a-invertir/)
+- [ETFs and index funds: what they are and how they differ](https://valmontco.com/topics/etf-y-fondos/)
+- [Inflation and savings: how it affects your money and what options exist](https://valmontco.com/topics/inflacion-y-ahorro/)
+- [Trading for beginners: order types, styles and risk management](https://valmontco.com/topics/trading-para-principiantes/)
+
+## Más
+- [Glosario de bolsa](https://valmontco.com/glosario/)
+- [Glossary](https://valmontco.com/glossary/)
+- [Artículos](https://valmontco.com/articulos/)
+- [Feed de artículos](https://valmontco.com/feeds/articulos.xml)
+- [Mapa del sitio](https://valmontco.com/sitemap.xml)

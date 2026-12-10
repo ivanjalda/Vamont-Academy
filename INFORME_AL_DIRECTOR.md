@@ -1,105 +1,213 @@
-# INFORME AL DIRECTOR — Valmont & Co. · 2026-12-09
+# INFORME AL DIRECTOR — Valmont & Co. · 2026-12-10
 
 Equipo **Bóveda** → RIGEL (Ventas, Ecommerce y Monetización) y ALTAIR (Producto y Contenido). Firmado: — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda.
+**Motores reales del equipo: 156** (26 existentes + 130 nuevos) · de ventas y captación: 102.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 60 de 60 (ok 54 · avisos 6 · errores 0) en 1 s.
-- Total del equipo: 86 motores reales (26 existentes + 60 nuevos).
-- Cambios aplicados hoy en la web: 1 · propuestas listas: 26.
+- Motores nuevos ejecutados hoy: 130 de 130 (ok 107 · avisos 23 · errores 0) en 2 s.
+- Total del equipo: 156 motores reales (26 existentes + 130 nuevos).
+- Cambios aplicados hoy en la web: 11 · propuestas listas: 55.
 
 ## Ventas y captación de clientes
 - **afiliados_socios**: 7 tipos de socio objetivo con plantilla de contacto
 - **amazon_kdp**: 2 fichas KDP redactadas esta semana
+- **benchmark_semanal**: Señales propias 2/9 frente a 3.7 de media en 3 competidores; huecos: prueba_gratis, plan_anual, opiniones, cancela
 - **bundles_precios**: Paquetes propuestos por idioma (propuestas/bundles_precios.md); sin cambios de precio
 - **calendario_estacional**: Calendario de 7 campañas; próxima: Black Friday: solo si el dueño aprueba una oferta de entrada
+- **checkout_friccion**: 14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)
+- **colaboraciones_micro**: Kit de 20 colaboraciones listo (hoja de seguimiento vacía: no se inventan cuentas)
+- **comparativas_borradores**: Borrador de comparativa «Ahorrar vs invertir» listo (esquema)
 - **competencia_posicion**: 4 competidores · brechas frente a ellos: plan_anual, opiniones, prueba_gratis, cancela
 - **cross_sell**: Venta cruzada definida para 23 productos (data/cross_sell.json, la usan fichas y correos)
+- **cta_articulo_producto**: Llamada a la acción propia en 7 artículos ×2 idiomas · 3 páginas actualizadas
+- **cta_sobre_el_pliegue**: 23 fichas con botón tarde y 0 sin botón
 - **cta_variantes**: 3 fichas con variantes de CTA propuestas
+- **descargas_gratis_vivas**: 5 de 21 descargas gratis comprobadas hoy, todas responden
+- **ebook_distribuidores**: 2 libros con metadatos para distribuidores (0 con IA)
 - **email_bienvenida**: Secuencias de bienvenida ES/EN redactadas; se envían solo cuando el dueño las active en Brevo
+- **email_entregabilidad_dns**: Consulta DNS no disponible desde esta ejecución; se repite la semana próxima
 - **email_recuperacion**: 3 flujos de recuperación redactados (carrito, dudas, reactivación); no se envía nada sin aprobación
+- **emails_postcompra**: 2 pares de correos postcompra (0 con IA); no se envía nada sin aprobar
 - **embudo_gratis_pago**: Embudo mapeado: 17 productos de pago, huecos: cursos en inglés (subtítulos EN ya los prepara el motor de subtítulos)
+- **encuesta_baja**: Encuesta de baja de una pregunta lista (ES/EN)
 - **enlaces_internos**: Enlaces internos calculados para 23 productos (las fichas /p/ los muestran como «Sigue aprendiendo»)
 - **esparta_calendario**: 3 piezas de Zona Esparta propuestas para la semana (pasan por «No publicar»)
 - **esparta_cursos**: 3 cursos/guías con ficha de venta y propuesta de precio (en preparación, sin publicar)
 - **esparta_opiniones**: 0 opiniones reales válidas, 0 descartadas; no se publica ni se crea ninguna sin permiso
 - **esparta_web**: Zona Esparta publicada: 16 páginas ES/EN (0 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación
 - **faq_productos**: FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)
+- **feed_valores_validos**: Valores del feed válidos para Meta, Pinterest y Google
+- **formulario_salida**: Propuesta de mensaje de salida lista (plantilla)
 - **glosario_bolsa**: Glosario bilingüe publicado: 34 términos por idioma
 - **hispanos_eeuu**: 5 búsquedas hispanas objetivo (1 aún sin página)
+- **hitos_cliente**: Mensajes de hito (mes 1 y 3) redactados
+- **hora_optima**: Horas de publicación de partida (aún sin datos propios medidos)
 - **hubs_tematicos**: 14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos
+- **imagenes_dimensiones**: 7 imágenes por debajo de 800 px
+- **indexnow_cobertura**: 63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí
 - **instagram_carruseles**: 2 carruseles propuestos desde artículos
+- **intencion_comercial**: 2 búsquedas de comprador sin página propia de 14
+- **jsonld_cobertura**: Cada clase de página tiene su tipo de dato estructurado
+- **kit_prensa_pagina**: Kit de prensa ES/EN al día
 - **lead_magnets**: 3 imanes propuestos esta semana (propuestas/lead_magnets.md)
 - **linkedin_hilos**: 2 hilos redactados
-- **marketplaces_borradores**: 2 fichas de marketplace redactadas (Hotmart, Udemy)
+- **listados_comparadores**: 2 fichas para directorios de libros redactadas (0 con IA)
+- **llms_txt**: llms.txt al día (53 líneas)
+- **localizacion_ejemplos**: 1 ejemplos mal localizados en páginas EN
+- **marketplaces_borradores**: 2 fichas de marketplace redactadas (Gumroad, Skillshare)
 - **merchant_listo**: Feed con 17 artículos · campos que faltan: ninguno · políticas visibles: {'devoluciones': True, 'contacto': True, 'privacidad': True}
+- **moderacion_comunidad**: Reglas de comunidad preparadas; canal enlazado en la web: no
+- **nap_consistencia**: Dirección y correo coinciden en todas las páginas
 - **newsletter_semanal**: Boletín semanal listo con 3 artículos recientes
+- **objeciones_faq**: 2 fichas con dudas sin contestar (2 huecos en total)
+- **ofertas_de_entrada**: 6 ofertas de entrada diseñadas (0 con IA); cero cambios de precio
+- **opengraph_twitter**: 3 páginas con etiquetas de compartir incompletas
+- **pagina_404_recupera**: Página 404 de la marca al día
+- **pagina_gracias**: 3 textos de «gracias» redactados (0 con IA)
+- **pagina_links_bio**: Páginas /links/ ES y EN publicadas (enlaces con UTM por canal)
+- **paginas_huerfanas**: 5 páginas huérfanas (nadie enlaza a ellas)
+- **paginas_long_tail**: 2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)
 - **pinterest_pines**: 3 productos con pines propuestos (aprobación por «No publicar»)
+- **pinterest_tableros**: 12 tableros de Pinterest diseñados (ES/EN)
+- **pixels_medicion**: Medición activa: ninguna · sin instalar: 7
+- **precio_feed_vs_ficha**: Feed, catálogo y fichas coinciden en 17 artículos
 - **precios_coherencia**: 0 parejas ES/EN con precio distinto; informe en propuestas/precios_coherencia.md (ningún precio se modifica)
+- **preguntas_sin_respuesta**: 3 de 30 preguntas típicas sin respuesta en la web
 - **prensa_pitches**: Kit de prensa renovado (ángulos + nota base)
+- **programas_afiliados_nuevos**: 47 plataformas puntuadas; este mes abrir: Hotmart, Gumroad, Digistore24, Systeme.io, Smashwords Store (de Draft2Digital)
+- **prueba_titulares**: 5 pruebas de título preparadas esta semana
+- **reciclaje_contenido**: 2 artículos convertidos en 5 piezas cada uno
 - **reddit_quora**: 2 respuestas útiles redactadas; se publican solo a mano tras revisar las normas de cada foro
-- **redes_calidad**: Filtro de calidad activo (5 reglas) · 19 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles
+- **redes_calidad**: Filtro de calidad activo (5 reglas) · 20 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles
+- **referidos_alumnos**: Programa de recomendación redactado (plantilla); no se activa nada sin aprobación
+- **relacionados_articulo**: «Sigue leyendo» calculado para 7 artículos ×2 idiomas · 4 páginas actualizadas
 - **resenas_reales**: 0 opiniones reales válidas, 0 descartadas por falta de permiso/origen; nada se inventa
+- **rss_articulos**: Feed RSS con 14 entradas al día
+- **secuencia_reenganche**: Secuencia de reenganche ES/EN redactada (0 con IA); se activa solo cuando el dueño la apruebe
+- **segmentos_intereses**: 6 segmentos por interés definidos (data/segmentos_brevo.json)
 - **seo_brechas**: 4 búsquedas objetivo sin página propia (2 ES, 2 EN); lista priorizada en propuestas/seo_brechas.md
 - **stripe_enlaces**: 17 productos de pago · 0 sin enlace válido de Stripe
+- **suscripcion_valor**: 2 suscripciones auditadas; propuesta de estructura lista
 - **tiktok_ganchos**: 3 guiones listos
-- **youtube_guiones**: Guion de YouTube del tema «ETF y fondos indexados»
+- **titulos_producto_feed**: 10 títulos del feed por mejorar
+- **utm_enlaces**: 23 productos × 9 canales con UTM (sin cambios)
+- **velocidad_psi**: PSI móvil: sin respuesta de la API hoy (cuota o red)
+- **verificaciones_buscadores**: 2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)
+- **webinar_gratis_plan**: Clase gratuita del mes preparada: Análisis fundamental paso a paso
+- **youtube_guiones**: Guion de YouTube del tema «Análisis fundamental paso a paso»
 
 ## Top 5 acciones para la Dirección
 - afiliados_socios: Contactar 3 socios de la lista (envío manual del dueño o aprobado)
+- benchmark_semanal: Cerrar hueco frente a la competencia: prueba_gratis
 - calendario_estacional: Preparar contenido para: Black Friday: solo si el dueño aprueba una oferta de entrada
-- competencia_posicion: Cerrar brecha de venta: plan_anual
-- competencia_posicion: Cerrar brecha de venta: opiniones
-- email_bienvenida: Revisar y cargar la secuencia en Brevo (automatización «alta de suscriptor»)
+- checkout_friccion: Corregir: el-abc-de-la-bolsa: sin aviso de devolución cerca del botón
+- colaboraciones_micro: Buscar 5 cuentas reales con las búsquedas del kit
 
 ## Aplicado hoy en la web (pasó los controles de calidad)
 - `MOTORES.md`
+- `articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html`
+- `articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html`
+- `articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html`
+- `articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html`
+- `articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html`
+- `articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html`
+- `articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html`
+- `data/live_cta.json`
+- `links/en/index.html`
+- `links/index.html`
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/afiliados_socios.md`
 - `propuestas/amazon_kdp.md`
+- `propuestas/benchmark_semanal.md`
 - `propuestas/bundles_precios.md`
 - `propuestas/calendario_estacional.md`
+- `propuestas/colaboraciones_micro.md`
+- `propuestas/comparativas_borradores.md`
 - `propuestas/competencia_posicion.md`
 - `propuestas/cta_variantes.md`
+- `propuestas/ebook_distribuidores.md`
 - `propuestas/email_bienvenida.md`
 - `propuestas/email_recuperacion.md`
+- `propuestas/emails_postcompra.md`
 - `propuestas/embudo_gratis_pago.md`
+- `propuestas/encuesta_baja.md`
 - `propuestas/esparta_calendario.md`
 - `propuestas/esparta_cursos.md`
 - `propuestas/esparta_opiniones.md`
+- `propuestas/formulario_salida.md`
 - `propuestas/hispanos_eeuu.md`
+- `propuestas/hitos_cliente.md`
+- `propuestas/hora_optima.md`
 - `propuestas/instagram_carruseles.md`
+- `propuestas/intencion_comercial.md`
 - `propuestas/lead_magnets.md`
 - `propuestas/linkedin_hilos.md`
+- `propuestas/listados_comparadores.md`
 - `propuestas/marketplaces_borradores.md`
+- `propuestas/moderacion_comunidad.md`
 - `propuestas/newsletter_semanal.md`
+- `propuestas/objeciones_faq.md`
+- `propuestas/ofertas_de_entrada.md`
+- `propuestas/pagina_gracias.md`
+- `propuestas/paginas_long_tail.md`
 - `propuestas/pinterest_pines.md`
+- `propuestas/pinterest_tableros.md`
 - `propuestas/precios_coherencia.md`
+- `propuestas/preguntas_sin_respuesta.md`
 - `propuestas/prensa_pitches.md`
-- `propuestas/reddit_quora.md`
-- `propuestas/resenas_reales.md`
-- `propuestas/seo_brechas.md`
-- `propuestas/tiktok_ganchos.md`
-- `propuestas/youtube_guiones.md`
+- `propuestas/programas_afiliados_nuevos.md`
 
 ## Alertas
-- titulos_meta (aviso): 97 páginas revisadas · 78 avisos de longitud/vacíos · 0 títulos duplicados
-- encabezados (aviso): 31 páginas con problemas de encabezados de 97
-- contenido_delgado (aviso): 20 páginas con menos de 180 palabras (la más corta: p/the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction/index.html)
-- claims_cumplimiento (aviso): 101 archivos revisados · 2 con frases que parecen promesa de ganancias
-- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: index.html (13 KB)
-- actions_salud (aviso): 60 ejecuciones recientes · 2 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web), Motor de suscriptores (diario, en seco hasta tener almacén)
+- titulos_meta (aviso): 101 páginas revisadas · 80 avisos de longitud/vacíos · 0 títulos duplicados
+- encabezados (aviso): 31 páginas con problemas de encabezados de 101
+- peso_paginas (aviso): 127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/index.html (15 KB)
+- contenido_delgado (aviso): 13 páginas con menos de 180 palabras (la más corta: press/index.html)
+- checkout_friccion (aviso): 14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)
+- objeciones_faq (aviso): 2 fichas con dudas sin contestar (2 huecos en total)
+- cta_sobre_el_pliegue (aviso): 23 fichas con botón tarde y 0 sin botón
+- titulos_producto_feed (aviso): 10 títulos del feed por mejorar
+- imagenes_dimensiones (aviso): 7 imágenes por debajo de 800 px
+- hora_optima (aviso): Horas de publicación de partida (aún sin datos propios medidos)
+- moderacion_comunidad (aviso): Reglas de comunidad preparadas; canal enlazado en la web: no
+- preguntas_sin_respuesta (aviso): 3 de 30 preguntas típicas sin respuesta en la web
+- opengraph_twitter (aviso): 3 páginas con etiquetas de compartir incompletas
+- paginas_huerfanas (aviso): 5 páginas huérfanas (nadie enlaza a ellas)
+- profundidad_clics (aviso): 11 páginas a más de 3 clics o fuera del alcance de la portada
+- imagenes_lazy_dims (aviso): 8 páginas con imágenes sin tamaño o sin lazy (ver detalle)
+- pixels_medicion (aviso): Medición activa: ninguna · sin instalar: 7
+- verificaciones_buscadores (aviso): 2 de 5 verificaciones presentes; faltan: Pinterest (p:domain_verify), Meta (facebook-domain-verification), Bing (msvalidate.01)
+- localizacion_ejemplos (aviso): 1 ejemplos mal localizados en páginas EN
+- pruebas_de_humo (aviso): 4 fallos de la prueba de humo móvil
+- indexnow_cobertura (aviso): 63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí
+- actions_salud (aviso): 60 ejecuciones recientes · 1 fallidas en 24 h: Academia (copia de Shopify, cobros, ventas y web)
+- uptime_urls (aviso): 0/7 direcciones responden 200 · fallan: https://valmontco.com/, https://valmontco.com/sitemap.xml, https://valmontco.com/aprende/
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precios, paquetes y correos en `propuestas/` antes de cualquier uso; nada de eso se aplica solo.
 - Zona Esparta: si hay clientes reales que quieran dar su opinión, enviarla a info@valmontco.com con permiso por escrito; solo entonces se publica.
 - Cuentas gratuitas por abrir cuando quiera vender allí: Amazon KDP, Hotmart, Gumroad, Udemy (las fichas ya están en `propuestas/`).
-- Revisar y retirar frases con promesas de rentabilidad en: p/trading-group-subscription-1-month/index.html, data/catalog.json
+- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Decidir si se crean los packs propuestos (crear el producto en Stripe lo hace el dueño)
 - Crear la cuenta gratuita de Google Merchant Center y enviar feeds/catalogo.xml (el feed ya cumple los campos)
-- Aprobar en Brevo la secuencia de bienvenida (propuestas/email_bienvenida.md)
 - Abrir cuenta gratuita de Amazon KDP cuando quiera vender allí
-- Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)
 - Crear cuentas gratuitas en Hotmart/Gumroad/Payhip/Udemy cuando quiera vender allí
+- Decidir si se producen los cursos de Zona Esparta y aprobar precios (propuestas/esparta_cursos.md)
+- Elegir la oferta de entrada en propuestas/ofertas_de_entrada.md
+- Crear en Stripe el enlace de pago de las suscripciones (solo el dueño crea productos de cobro)
+- Pegar el texto de gracias en la confirmación de Stripe / Brevo cuando lo apruebes
+- Decidir el plan anual y el precio de las suscripciones (propuestas/suscripcion_valor.md)
+- Elegir fecha y plataforma gratuita (YouTube Live / Zoom gratis) para la clase del mes
+- Aprobar la secuencia de reenganche y cargarla en Brevo
+- Aprobar el mensaje de salida antes de instalarlo
+- Activar la encuesta en la página de baja de Brevo
+- Abrir las cuentas gratuitas de las 5 plataformas con más puntos (propuestas/programas_afiliados_nuevos.md)
+- Crear perfil de autor gratuito en Goodreads y Google Books Partner (fichas en propuestas/)
+- Abrir cuentas gratuitas de distribuidor (Kobo Writing Life, Google Play Books Partner, Apple Books)
+- Crear el atributo INTERES y los segmentos en Brevo (propuestas/segmentos_intereses.md)
+- Crear el canal público de Telegram de alumnos (gratis) para abrir la comunidad
+- Aprobar los mensajes de hito en Brevo
+- Crear las cuentas gratuitas de Pinterest Tag, Meta Pixel y Clarity para medir ventas por canal
+- Verificar valmontco.com en Pinterest y Meta Business (rich pins y catálogo)
 
 — Equipo Bóveda · Valmont & Co., Jefatura de Bóveda

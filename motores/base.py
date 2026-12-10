@@ -97,7 +97,7 @@ class Ctx:
                 out = {}
                 for f in glob.glob(self.ruta("**", "*.html"), recursive=True):
                     rel = os.path.relpath(f, self.root).replace(os.sep, "/")
-                    if rel.split("/")[0] in (".git", "node_modules", "estado", "propuestas", "tests", "kit") or rel.startswith(".github"):
+                    if rel.split("/")[0] in (".git", "node_modules", "estado", "propuestas", "tests", "kit") or rel.startswith(".github") or rel == "404.html":
                         continue
                     try:
                         out[rel] = open(f, encoding="utf-8", errors="ignore").read()

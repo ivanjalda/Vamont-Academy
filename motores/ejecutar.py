@@ -69,7 +69,8 @@ def escribir_documentos(ctx, res, segundos, solo_hoy):
     cab = ("# MOTORES — %s\n\nEquipo **%s** (%s). Total: **%d motores reales** (%d existentes que ya funcionaban + %d nuevos). "
            "Motores nuevos de ventas/captación: %d de %d (≥ la mitad). Todos trabajan solo dentro de este negocio.\n\n"
            "Los motores nuevos corren juntos en UNA pasada diaria (`motores/ejecutar.py`, workflow `motores.yml`, menos de 4 minutos); "
-           "los semanales y mensuales rotan solos por día. Los existentes mantienen sus propios workflows.\n\n"
+           "los semanales y mensuales rotan solos por día. Los existentes mantienen sus propios workflows. "
+           "Oleada 150 (10/12/2026): +70 motores (conversión, captación, contenido vivo y confianza técnica) sobre los 86 anteriores.\n\n"
            "Reglas: nada de precios, pagos, Stripe, códigos de descuento, correos a clientes ni publicaciones públicas sin aprobación "
            "(quedan como PROPUESTA en `propuestas/` o pasan por el aviso de Telegram «🚫 No publicar»). Sin secretos ni datos personales en el repo.\n\n"
            % (self_marca(), perfil.EQUIPO, perfil.DIRECCION_TXT, n, len(perfil.LEGACY), nuevos, ventas_n, nuevos))
@@ -85,7 +86,8 @@ def escribir_documentos(ctx, res, segundos, solo_hoy):
     avisos = [(i, x) for i, x in res.items() if x.get("estado") == "aviso"]
     errores = [(i, x) for i, x in res.items() if x.get("estado") == "error"]
     L = ["# INFORME AL DIRECTOR — %s · %s" % (self_marca(), HOY),
-         "", "Equipo **%s** → %s. Firmado: — %s, %s." % (perfil.EQUIPO, perfil.DIRECCION_TXT, perfil.EQUIPO_FIRMA, perfil.JEFE_EQUIPO), "",
+         "", "Equipo **%s** → %s. Firmado: — %s, %s." % (perfil.EQUIPO, perfil.DIRECCION_TXT, perfil.EQUIPO_FIRMA, perfil.JEFE_EQUIPO),
+         "**Motores reales del equipo: %d** (%d existentes + %d nuevos) · de ventas y captación: %d." % (n, len(perfil.LEGACY), nuevos, ventas_l + ventas_n), "",
          "## Resumen", "- Motores nuevos ejecutados hoy: %d de %d (ok %d · avisos %d · errores %d) en %.0f s." % (
              len(res), nuevos, len(ok), len(avisos), len(errores), segundos),
          "- Total del equipo: %d motores reales (%d existentes + %d nuevos)." % (n, len(perfil.LEGACY), nuevos),

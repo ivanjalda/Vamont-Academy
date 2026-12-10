@@ -341,6 +341,16 @@ def index_page(arts):
     return shell("es", t["listT"], t["listD"], url, {}, ld, inner)
 
 
+def _extras_live(h, slug, lang):
+    """Migas de pan, «sigue leyendo» y llamada a la acción que dejan los motores (scripts/extras_live.py). Si algo falla, la página sale igual."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import extras_live
+        return extras_live.inyectar(h, slug, lang)
+    except Exception:  # noqa: BLE001
+        return h
+
+
 def write_pages(arts):
     base = os.path.join(ROOT, "articulos")
     for a in arts:
@@ -348,7 +358,7 @@ def write_pages(arts):
             d = os.path.join(base, a["slug"], "en") if lang == "en" else os.path.join(base, a["slug"])
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
-                f.write(article_page(a, lang))
+                f.write(_extras_live(article_page(a, lang), a["slug"], lang))
     os.makedirs(base, exist_ok=True)
     with open(os.path.join(base, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_page(arts))

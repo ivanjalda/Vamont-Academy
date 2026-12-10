@@ -324,12 +324,30 @@ NAV = {"es": [("/", "Academia"), ("/aprende/", "Guías gratis"), ("/temas/", "Te
        "en": [("/?lang=en", "Academy"), ("/learn/", "Free guides"), ("/topics/", "Topics"), ("/glossary/", "Glossary"), ("/esparta/en/", "Sparta Zone")]}
 
 
+ETIQ_RUTA = {"temas": "Temas", "topics": "Topics", "glosario": "Glosario", "glossary": "Glossary", "esparta": "Zona Esparta", "en": "English", "links": "Links", "prensa": "Prensa", "press": "Press"}
+
+
+def _migas(lang, title, url):
+    """Migas de pan (BreadcrumbList) calculadas desde la dirección de la página."""
+    partes = [x for x in url[len(SITE):].split("/") if x]
+    items = [{"@type": "ListItem", "position": 1, "name": "Inicio" if lang == "es" else "Home", "item": SITE + "/"}]
+    ruta = ""
+    for i, seg in enumerate(partes):
+        ruta += "/" + seg
+        ultimo = i == len(partes) - 1
+        items.append({"@type": "ListItem", "position": i + 2, "name": title if ultimo else ETIQ_RUTA.get(seg, seg.replace("-", " ").title()), "item": SITE + ruta + "/"})
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+
+
 def pagina_base(lang, title, desc, url, otra, body, ld=(), og_type="website"):
     alt = ""
     if otra:
         o = "en" if lang == "es" else "es"
         alt = '<link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="x-default" href="%s">' % (
             lang, url, o, otra, url if lang == "es" else otra)
+    ld = list(ld)
+    if not any(isinstance(x, dict) and x.get("@type") == "BreadcrumbList" for x in ld):
+        ld.append(_migas(lang, title, url))
     lds = "".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False).replace("</", "<\\/") for x in ld)
     nav = "".join('<a href="%s">%s</a>' % (u, t) for u, t in NAV[lang])
     return ('<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
