@@ -99,7 +99,8 @@
   /* cursos en vídeo -> guía gratuita del mismo tema */
   var COURSE_GUIDE = { "trading-course-in-spanish": "complete-trading-guide-spanish-version", "learn-about-the-stock-market-course-in-spanish": "get-to-know-the-stock-market-spanish-version", "real-estate-courses-on-the-stock-market-in-spanish": "guide-to-real-estate-on-the-stock-market", "real-estate-guide-to-the-stock-market-english-version-digital": "real-estate-guide-to-the-stock-market-english-version-digital" };
   try { L = localStorage.getItem("vl_lang") || ((navigator.language || "es").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
-  if (/[?&]lang=en/.test(location.search)) L = "en";
+  var QL = (location.search.match(/[?&]lang=(en|es)\b/) || [])[1];
+  if (QL) { L = QL; try { localStorage.setItem("vl_lang", L); } catch (e) {} var cn = document.querySelector('link[rel="canonical"]'); if (cn && location.pathname === "/") cn.href = "https://valmontco.com/?lang=" + L; }
   function t(k) { return T[L][k]; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function $(id) { return document.getElementById(id); }
