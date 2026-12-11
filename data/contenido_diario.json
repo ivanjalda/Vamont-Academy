@@ -18,7 +18,8 @@
     "2026-12-09-20",
     "2026-12-10-13",
     "2026-12-10-20",
-    "2026-12-11-13"
+    "2026-12-11-13",
+    "2026-12-11-20"
   ],
   "lessons": [
     13,
@@ -28,7 +29,8 @@
     9,
     3,
     22,
-    25
+    25,
+    15
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -270,23 +272,39 @@
       "slot": "2026-12-11-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-11-13",
       "slot": "2026-12-11-13",
       "kind": "video",
-      "caption": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español) · El ABC del mercado de valores (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1796991604.4146595,
-      "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-course-in-spanish",
       "summary": "Vídeo del día",
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-11-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
+    }
+  ],
+  "pending": [
+    {
+      "id": "2026-12-11-20",
+      "slot": "2026-12-11-20",
+      "kind": "leccion",
+      "caption": "Mercado bajista · Las rebajas del inversor\nCuando todo cae, los buenos negocios se venden con descuento. El que tiene liquidez y método aprovecha.\n\nEN · The investor's sale season: When everything falls, good businesses go on sale. Those with cash and a method take advantage.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797033333.2166193,
+      "key": "leccion:15",
+      "summary": "Lección del día: Mercado bajista",
       "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-13-video.mp4"
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-20-leccion.mp4"
       },
       "preview_sent": true,
-      "preview_msg": 39,
-      "publish_at": 1796998810.0471103
+      "preview_msg": 43,
+      "publish_at": 1797040540.740574
     }
   ],
   "recent": [
@@ -337,6 +355,12 @@
       "ts": 1796991607.7206051,
       "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-course-in-spanish",
       "hash": "8942c7d179528209"
+    },
+    {
+      "id": "2026-12-11-20",
+      "ts": 1797033337.7585347,
+      "key": "leccion:15",
+      "hash": "796bf1053a93dfc9"
     }
   ]
 }
