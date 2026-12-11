@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-10T09:29:49+00:00",
+ "actualizado": "2026-12-11T05:48:15+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -83,62 +83,62 @@
  "ejecuciones": {
   "redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T09:04:46Z",
-   "fallos_recientes": 0
-  },
-  "publicar-web.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T06:21:11Z",
-   "fallos_recientes": 0
-  },
-  "academia.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T05:48:11Z",
-   "fallos_recientes": 1
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T05:20:40Z",
+   "fecha": "2026-12-11T05:45:12Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T04:59:03Z",
-   "fallos_recientes": 0
-  },
-  "asistente-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T03:07:26Z",
+   "fecha": "2026-12-11T02:56:00Z",
    "fallos_recientes": 0
   },
   "suscriptores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T22:44:07Z",
+   "fecha": "2026-12-11T00:36:52Z",
    "fallos_recientes": 1
   },
   "reunion-semanal.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T22:42:58Z",
+   "fecha": "2026-12-11T00:33:27Z",
+   "fallos_recientes": 0
+  },
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T23:00:58Z",
+   "fallos_recientes": 1
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T22:33:26Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T21:16:46Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T21:04:34Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T18:18:13Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T13:24:40Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T20:43:47Z",
+   "fecha": "2026-12-10T09:29:56Z",
    "fallos_recientes": 0
   },
   "aprendizaje.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T19:57:09Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T19:10:02Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:10:50Z",
    "fallos_recientes": 0
   }
  },
