@@ -1,21 +1,25 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "estado": "ok",
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "academia.yml",
+   "unidad": "mantenimiento.yml",
    "tipo": "workflow",
-   "score": 64,
-   "area": "Ventas y conversión",
+   "score": 65,
+   "area": "Fiabilidad y coste",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [
     {
-     "id": "ofertas_de_entrada",
-     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
     }
    ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
@@ -23,18 +27,18 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 48,
-  "Ventas y conversión": 48,
-  "Captación por email": 20,
-  "Redes sociales": 40,
-  "Marketplaces y afiliados": 10,
-  "Comunidad y soporte": 19,
-  "Datos y producto": 27,
-  "Calidad y cumplimiento": 54,
-  "Fiabilidad y coste": 108,
-  "Analítica y competencia": 14,
-  "Retención y recuperación": 3,
-  "Mercados e idiomas": 19
+  "SEO y páginas nuevas": 74,
+  "Ventas y conversión": 94,
+  "Captación por email": 35,
+  "Redes sociales": 55,
+  "Marketplaces y afiliados": 20,
+  "Comunidad y soporte": 26,
+  "Datos y producto": 44,
+  "Calidad y cumplimiento": 80,
+  "Fiabilidad y coste": 192,
+  "Analítica y competencia": 20,
+  "Retención y recuperación": 9,
+  "Mercados e idiomas": 28
  },
  "solo_propone": true
 }

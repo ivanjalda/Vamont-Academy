@@ -15,6 +15,14 @@
   "ofertas_de_entrada": {
    "fecha": "2026-12-09",
    "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
+  },
+  "presupuesto_minutos": {
+   "fecha": "2026-12-11",
+   "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+  },
+  "pruebas_de_humo": {
+   "fecha": "2026-12-11",
+   "idea": "Prueba de humo semanal de las páginas clave en móvil"
   }
  }
 }
