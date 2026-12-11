@@ -1,35 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "63 % del sitemap avisado a IndexNow (61 de 97) · archivo de clave: sí",
- "acciones": [
-  "Enviar a IndexNow las 36 páginas sin avisar"
- ],
- "detalle": [
-  "https://valmontco.com/esparta/",
-  "https://valmontco.com/esparta/disciplina-financiera/",
-  "https://valmontco.com/esparta/doce-cosas-que-todo-hombre-debe-saber/",
-  "https://valmontco.com/esparta/el-hombre-que-quieres-ser/",
-  "https://valmontco.com/esparta/en/",
-  "https://valmontco.com/esparta/en/7-day-challenge/",
-  "https://valmontco.com/esparta/en/financial-discipline/",
-  "https://valmontco.com/esparta/en/habits-that-do-not-depend-on-mood/",
-  "https://valmontco.com/esparta/en/morning-routine/",
-  "https://valmontco.com/esparta/en/spartan-mindset/",
-  "https://valmontco.com/esparta/en/the-man-you-want-to-be/",
-  "https://valmontco.com/esparta/en/twelve-things-every-man-should-know/",
-  "https://valmontco.com/esparta/habitos-que-no-dependen-del-animo/",
-  "https://valmontco.com/esparta/mentalidad-espartana/",
-  "https://valmontco.com/esparta/reto-7-dias/",
-  "https://valmontco.com/esparta/rutina-de-manana/",
-  "https://valmontco.com/glosario/",
-  "https://valmontco.com/glossary/",
-  "https://valmontco.com/legal/",
-  "https://valmontco.com/legal/en/"
- ],
+ "estado": "ok",
+ "resumen": "100 % del sitemap avisado a IndexNow (99 de 99) · archivo de clave: sí",
+ "acciones": [],
+ "detalle": [],
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "indexnow_cobertura",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

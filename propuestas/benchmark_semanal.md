@@ -1,6 +1,6 @@
 # Benchmark semanal frente a la competencia
 
-> analítica · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> analítica · Equipo Bóveda · Valmont & Co. · generado el 2026-12-11
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Competidores leídos hoy: 3. Señales propias: 2/9 (media de ellos: 3.7).

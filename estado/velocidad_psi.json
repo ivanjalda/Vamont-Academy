@@ -4,18 +4,21 @@
  "acciones": [],
  "detalle": [
   {
-   "url": "https://valmontco.com/articulos/",
+   "url": "https://valmontco.com/",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "url": "https://valmontco.com/p/trading-course-in-spanish/",
+   "url": "https://valmontco.com/aprende/",
    "error": "HTTP Error 429: Too Many Requests"
   }
+ ],
+ "dueno": [
+  "Crear una clave gratuita de PageSpeed Insights (Google Cloud) y guardarla como secreto PSI_API_KEY: sin ella Google limita las medidas"
  ],
  "segundos": 0.1,
  "ventas": true,
  "rol": "Ingeniería Web",
  "motor": "velocidad_psi",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

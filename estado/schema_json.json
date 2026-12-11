@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "182 bloques JSON-LD · 0 inválidos · tipos: {'FAQPage': 55, 'BreadcrumbList': 50, 'Article': 46, 'Product': 23, 'CollectionPage': 5, 'DefinedTermSet': 2}",
+ "resumen": "186 bloques JSON-LD · 0 inválidos · tipos: {'FAQPage': 55, 'BreadcrumbList': 52, 'Article': 48, 'Product': 23, 'CollectionPage': 5, 'DefinedTermSet': 2}",
  "acciones": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "schema_json",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

@@ -15,13 +15,13 @@
   "p/complete-trading-guide-english-version-digital/index.html: 5 imágenes por mejorar"
  ],
  "metricas": {
-  "imagenes": 205,
-  "paginas_afectadas": 98
+  "imagenes": 209,
+  "paginas_afectadas": 100
  },
  "segundos": 0.0,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "imagenes_lazy_dims",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

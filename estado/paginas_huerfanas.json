@@ -1,20 +1,17 @@
 {
  "estado": "aviso",
- "resumen": "5 páginas huérfanas (nadie enlaza a ellas)",
+ "resumen": "2 páginas huérfanas (nadie enlaza a ellas)",
  "acciones": [
-  "Enlazar desde un hub o la portada: press/index.html"
+  "Enlazar desde un hub o la portada: links/index.html"
  ],
  "detalle": [
-  "press/index.html",
-  "prensa/index.html",
-  "articulos/index.html",
   "links/index.html",
   "links/en/index.html"
  ],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "paginas_huerfanas",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

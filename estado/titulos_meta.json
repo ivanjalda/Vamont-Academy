@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "101 páginas revisadas · 80 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "103 páginas revisadas · 82 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

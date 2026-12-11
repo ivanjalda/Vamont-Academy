@@ -1,14 +1,14 @@
 {
- "resumen": "Zona Esparta publicada: 16 páginas ES/EN (0 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación",
+ "resumen": "Zona Esparta publicada: 16 páginas ES/EN (12 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación",
  "metricas": {
   "paginas": 16,
   "opiniones": 0
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Editor de Zona Esparta",
  "motor": "esparta_web",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Editor de Zona Esparta"
 }

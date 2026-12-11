@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "resumen": "2 fallos básicos en 101 páginas: {'sin lang': 1, 'sin viewport': 1, 'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}",
+ "resumen": "2 fallos básicos en 103 páginas: {'sin lang': 1, 'sin viewport': 1, 'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}",
  "metricas": {
   "sin lang": 1,
   "sin viewport": 1,
@@ -12,6 +12,6 @@
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "accesibilidad",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

@@ -2,12 +2,12 @@
  "adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos": {
   "en": [
    {
-    "t": "Real Estate in Your Portfolio: A Practical Guide to REITs",
-    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
-    "t": "Mastering Order Types: How to Control Every Trade",
-    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/"
+    "t": "Real Estate in Your Portfolio: A Practical Guide to REITs",
+    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -20,12 +20,12 @@
   ],
   "es": [
    {
-    "t": "Bienes raíces en tu cartera: la guía práctica sobre los REIT",
-    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/"
+    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
-    "t": "Leer el gráfico: cómo identificar soportes, resistencias y tendencias",
-    "url": "https://valmontco.com/articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/"
+    "t": "Bienes raíces en tu cartera: la guía práctica sobre los REIT",
+    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/"
    },
    {
     "t": "Análisis fundamental paso a paso",
@@ -58,12 +58,12 @@
   ],
   "es": [
    {
-    "t": "La ventaja del inversor particular: el método de Peter Lynch",
-    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
+    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
-    "t": "Dominar los tipos de orden: clave para ejecutar con precisión",
-    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/"
+    "t": "La ventaja del inversor particular: el método de Peter Lynch",
+    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
    },
    {
     "t": "Bienes raíces en bolsa (REIT)",
@@ -96,16 +96,54 @@
   ],
   "es": [
    {
+    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
+   },
+   {
     "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
     "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
    },
    {
-    "t": "La ventaja del inversor particular: el método de Peter Lynch",
-    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
-   },
-   {
     "t": "Trading para principiantes",
     "url": "https://valmontco.com/temas/trading-para-principiantes/"
+   },
+   {
+    "t": "Biblioteca gratuita de Valmont & Co.",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ]
+ },
+ "el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio": {
+  "en": [
+   {
+    "t": "Balancing Your Portfolio: Defensive vs. Cyclical Sectors",
+    "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/"
+   },
+   {
+    "t": "Reading the Chart: Understanding Supports, Resistances, and Trends",
+    "url": "https://valmontco.com/articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/"
+   },
+   {
+    "t": "Inflation and protecting your savings",
+    "url": "https://valmontco.com/topics/inflacion-y-ahorro/"
+   },
+   {
+    "t": "Valmont & Co. free library",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ],
+  "es": [
+   {
+    "t": "Adaptar tu cartera al ciclo: sectores defensivos vs. cíclicos",
+    "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/"
+   },
+   {
+    "t": "Dominar los tipos de orden: clave para ejecutar con precisión",
+    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/"
+   },
+   {
+    "t": "Análisis fundamental paso a paso",
+    "url": "https://valmontco.com/temas/analisis-fundamental/"
    },
    {
     "t": "Biblioteca gratuita de Valmont & Co.",
@@ -154,12 +192,12 @@
  "la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di": {
   "en": [
    {
-    "t": "Real Estate in Your Portfolio: A Practical Guide to REITs",
-    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
-    "t": "Demystifying company margins: gross, operating and net",
-    "url": "https://valmontco.com/articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/"
+    "t": "Real Estate in Your Portfolio: A Practical Guide to REITs",
+    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/"
    },
    {
     "t": "How to start investing from scratch",
@@ -188,12 +226,12 @@
  "la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch": {
   "en": [
    {
-    "t": "The Snowball Effect: How Compound Interest Multiplies Your Wealth",
-    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
-    "t": "Balancing Your Portfolio: Defensive vs. Cyclical Sectors",
-    "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/"
+    "t": "The Snowball Effect: How Compound Interest Multiplies Your Wealth",
+    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -226,12 +264,12 @@
  "leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias": {
   "en": [
    {
-    "t": "Mastering Order Types: How to Control Every Trade",
-    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
-    "t": "Real Estate in Your Portfolio: A Practical Guide to REITs",
-    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/"
+    "t": "Mastering Order Types: How to Control Every Trade",
+    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -244,12 +282,12 @@
   ],
   "es": [
    {
-    "t": "La ventaja del inversor particular: el método de Peter Lynch",
-    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
+    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
-    "t": "Adaptar tu cartera al ciclo: sectores defensivos vs. cíclicos",
-    "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/"
+    "t": "La ventaja del inversor particular: el método de Peter Lynch",
+    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
    },
    {
     "t": "Análisis fundamental paso a paso",
