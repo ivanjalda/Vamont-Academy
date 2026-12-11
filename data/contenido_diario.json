@@ -17,7 +17,8 @@
     "2026-12-09-13",
     "2026-12-09-20",
     "2026-12-10-13",
-    "2026-12-10-20"
+    "2026-12-10-20",
+    "2026-12-11-13"
   ],
   "lessons": [
     13,
@@ -49,7 +50,9 @@
     "the-abcs-of-the-digital-stock-market-english-version",
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
     "complete-trading-guide-english-version-digital",
-    "get-to-know-the-stock-market-spanish-version"
+    "get-to-know-the-stock-market-spanish-version",
+    "learn-about-the-stock-market-course-in-spanish",
+    "el-abc-de-la-bolsa"
   ],
   "log": [
     {
@@ -262,9 +265,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-11-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-11-13",
+      "slot": "2026-12-11-13",
+      "kind": "video",
+      "caption": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español) · El ABC del mercado de valores (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1796991604.4146595,
+      "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-course-in-spanish",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 39,
+      "publish_at": 1796998810.0471103
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -307,6 +331,12 @@
       "ts": 1796943592.9864473,
       "key": "leccion:25",
       "hash": "b1f83c5b564af963"
+    },
+    {
+      "id": "2026-12-11-13",
+      "ts": 1796991607.7206051,
+      "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-course-in-spanish",
+      "hash": "8942c7d179528209"
     }
   ]
 }
