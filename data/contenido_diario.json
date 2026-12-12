@@ -287,26 +287,19 @@
       "slot": "2026-12-11-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-11-20",
       "slot": "2026-12-11-20",
       "kind": "leccion",
-      "caption": "Mercado bajista · Las rebajas del inversor\nCuando todo cae, los buenos negocios se venden con descuento. El que tiene liquidez y método aprovecha.\n\nEN · The investor's sale season: When everything falls, good businesses go on sale. Those with cash and a method take advantage.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797033333.2166193,
-      "key": "leccion:15",
       "summary": "Lección del día: Mercado bajista",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-11-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 43,
-      "publish_at": 1797040540.740574
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
