@@ -1,14 +1,14 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "145 unidades vigiladas (131 motores + 14 workflows) · 7 puntuadas · 138 nuevas sin datos suficientes · puntuación media 85 · 10 % peor: mantenimiento.yml",
+ "resumen": "145 unidades vigiladas (131 motores + 14 workflows) · 9 puntuadas · 136 nuevas sin datos suficientes · puntuación media 88 · 10 % peor: mantenimiento.yml",
  "estado": "ok",
  "unidades": 145,
- "evaluadas": 7,
+ "evaluadas": 9,
  "nuevas": [
   "accesibilidad",
   "actions_salud",
@@ -143,18 +143,16 @@
   "youtube_guiones",
   "aprendizaje.yml",
   "asistente.yml",
-  "motores.yml",
   "prediccion-semanal.yml",
   "subtitulos.yml",
-  "suscriptores.yml",
   "viralidad.yml"
  ],
- "media": 85,
+ "media": 88,
  "bottom10": [
   {
    "id": "mantenimiento.yml",
    "tipo": "workflow",
-   "n": 23,
+   "n": 25,
    "score": 65,
    "fiab": 1.0,
    "prod": 0.0,
@@ -166,6 +164,19 @@
   }
  ],
  "ranking": [
+  {
+   "id": "motores.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 100,
+   "fiab": 1.0,
+   "prod": null,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "Motores del equipo Bóveda (una pasada diaria, ventas y calidad)",
+   "minutos_medios": 0.9
+  },
   {
    "id": "publicar-web.yml",
    "tipo": "workflow",
@@ -195,7 +206,7 @@
   {
    "id": "reunion-semanal.yml",
    "tipo": "workflow",
-   "n": 10,
+   "n": 11,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -208,7 +219,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -219,11 +230,24 @@
    "minutos_medios": 0.3
   },
   {
+   "id": "suscriptores.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 91,
+   "fiab": 0.8,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
+   "minutos_medios": 0.2
+  },
+  {
    "id": "asistente-telegram.yml",
    "tipo": "workflow",
-   "n": 24,
-   "score": 68,
-   "fiab": 0.5,
+   "n": 26,
+   "score": 69,
+   "fiab": 0.54,
    "prod": 1.0,
    "efic": 1.0,
    "valor": 0.0,
@@ -235,19 +259,19 @@
    "id": "academia.yml",
    "tipo": "workflow",
    "n": 30,
-   "score": 67,
-   "fiab": 0.93,
+   "score": 68,
+   "fiab": 0.97,
    "prod": 0.0,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "medio",
    "nombre": "Academia (copia de Shopify, cobros, ventas y web)",
-   "minutos_medios": 2.6
+   "minutos_medios": 3.1
   },
   {
    "id": "mantenimiento.yml",
    "tipo": "workflow",
-   "n": 23,
+   "n": 25,
    "score": 65,
    "fiab": 1.0,
    "prod": 0.0,
