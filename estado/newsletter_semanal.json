@@ -1,10 +1,10 @@
 {
  "resumen": "Boletín semanal listo con 3 artículos recientes",
  "estado": "ok",
- "segundos": 0.2,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "newsletter_semanal",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
 }

@@ -1,24 +1,21 @@
 {
- "fecha": "2026-12-11",
- "motores_hoy": 66,
+ "fecha": "2026-12-12",
+ "motores_hoy": 68,
  "ok": 55,
- "avisos": 11,
+ "avisos": 13,
  "errores": 0,
- "segundos": 3.4,
+ "segundos": 3.9,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
-  "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
   "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
-  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/en/index.html",
+  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
   "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
-  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
-  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
   "esparta/disciplina-financiera/index.html",
@@ -36,11 +33,12 @@
   "feeds/articulos.xml"
  ],
  "propuestas": [
-  "propuestas/benchmark_semanal.md",
-  "propuestas/colaboraciones_micro.md",
-  "propuestas/emails_postcompra.md",
-  "propuestas/lead_magnets.md",
-  "propuestas/precios_coherencia.md"
+  "propuestas/linkedin_hilos.md",
+  "propuestas/newsletter_semanal.md",
+  "propuestas/precios_coherencia.md",
+  "propuestas/prueba_titulares.md",
+  "propuestas/reddit_quora.md",
+  "propuestas/referidos_alumnos.md"
  ],
  "ia": {
   "claves_disponibles": 1,

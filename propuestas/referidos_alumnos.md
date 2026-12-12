@@ -1,6 +1,6 @@
 # Programa de recomendación entre lectores (propuesta)
 
-> propuesta · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> propuesta · Equipo Bóveda · Valmont & Co. · generado el 2026-12-12
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Programa

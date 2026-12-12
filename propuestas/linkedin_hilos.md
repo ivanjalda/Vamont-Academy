@@ -1,20 +1,20 @@
 # Hilos de LinkedIn/X
 
-> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-12
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
-## Real estate in the stock market (REITs)
+## Fundamental analysis step by step
 _(redacción: plantilla con datos reales)_
 
-**Hilo (EN):** Real estate in the stock market (REITs)
+**Hilo (EN):** Fundamental analysis step by step
 1/ Hook: la pregunta que responde la guía.
-2-5/ Cuatro ideas del hub https://valmontco.com/topics/bienes-raices-en-bolsa/.
+2-5/ Cuatro ideas del hub https://valmontco.com/topics/analisis-fundamental/.
 6/ Cierre con enlace y aviso: educational content, not advice.
 
-## Inflation and protecting your savings
+## Trading for beginners
 _(redacción: plantilla con datos reales)_
 
-**Hilo (EN):** Inflation and protecting your savings
+**Hilo (EN):** Trading for beginners
 1/ Hook: la pregunta que responde la guía.
-2-5/ Cuatro ideas del hub https://valmontco.com/topics/inflacion-y-ahorro/.
+2-5/ Cuatro ideas del hub https://valmontco.com/topics/trading-para-principiantes/.
 6/ Cierre con enlace y aviso: educational content, not advice.

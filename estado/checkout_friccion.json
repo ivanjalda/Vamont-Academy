@@ -23,10 +23,10 @@
  "dueno": [
   "Crear en Stripe el enlace de pago de las suscripciones (solo el dueño crea productos de cobro)"
  ],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "checkout_friccion",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
 }

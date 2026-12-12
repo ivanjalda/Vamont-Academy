@@ -10,12 +10,12 @@
   "legal/en/index.html: faltan og:title, og:description, og:image, og:url"
  ],
  "metricas": {
-  "sin_twitter_card": 98
+  "sin_twitter_card": 100
  },
  "segundos": 0.1,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "opengraph_twitter",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }
