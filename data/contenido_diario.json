@@ -19,7 +19,8 @@
     "2026-12-10-13",
     "2026-12-10-20",
     "2026-12-11-13",
-    "2026-12-11-20"
+    "2026-12-11-20",
+    "2026-12-12-13"
   ],
   "lessons": [
     13,
@@ -54,7 +55,9 @@
     "complete-trading-guide-english-version-digital",
     "get-to-know-the-stock-market-spanish-version",
     "learn-about-the-stock-market-course-in-spanish",
-    "el-abc-de-la-bolsa"
+    "el-abc-de-la-bolsa",
+    "protect-yourself-against-inflation-spanish-version",
+    "the-new-yoke-when-power-abandoned-the-people-english-version-digital"
   ],
   "log": [
     {
@@ -297,9 +300,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-12-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-12-13",
+      "slot": "2026-12-12-13",
+      "kind": "video",
+      "caption": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español) · The New Yoke: When Power Abandoned the People (English Edition, eBook)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797087893.8135467,
+      "key": "video:protect-yourself-against-inflation-spanish-version+the-new-yoke-when-power-abandoned-the-people-english-version-digital",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 48,
+      "publish_at": 1797095100.3032465
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -354,6 +378,12 @@
       "ts": 1797033337.7585347,
       "key": "leccion:15",
       "hash": "796bf1053a93dfc9"
+    },
+    {
+      "id": "2026-12-12-13",
+      "ts": 1797087896.2691638,
+      "key": "video:protect-yourself-against-inflation-spanish-version+the-new-yoke-when-power-abandoned-the-people-english-version-digital",
+      "hash": "a8fcf3122b169d83"
     }
   ]
 }
