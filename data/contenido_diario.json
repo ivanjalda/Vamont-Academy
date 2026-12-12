@@ -20,7 +20,8 @@
     "2026-12-10-20",
     "2026-12-11-13",
     "2026-12-11-20",
-    "2026-12-12-13"
+    "2026-12-12-13",
+    "2026-12-12-20"
   ],
   "lessons": [
     13,
@@ -31,7 +32,8 @@
     3,
     22,
     25,
-    15
+    15,
+    10
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -305,23 +307,39 @@
       "slot": "2026-12-12-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-12-13",
       "slot": "2026-12-12-13",
       "kind": "video",
-      "caption": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español) · The New Yoke: When Power Abandoned the People (English Edition, eBook)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797087893.8135467,
-      "key": "video:protect-yourself-against-inflation-spanish-version+the-new-yoke-when-power-abandoned-the-people-english-version-digital",
       "summary": "Vídeo del día",
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-12-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
+    }
+  ],
+  "pending": [
+    {
+      "id": "2026-12-12-20",
+      "slot": "2026-12-12-20",
+      "kind": "leccion",
+      "caption": "Stop-loss · Decide tu salida antes de entrar\nUna orden stop-loss cierra la operación si el precio cae a tu nivel. Protege tu capital de tus emociones.\n\nEN · Decide your exit before you enter: A stop-loss order closes the trade if the price drops to your level. It protects your capital from your emotions.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797114252.2549012,
+      "key": "leccion:10",
+      "summary": "Lección del día: Stop-loss",
       "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-13-video.mp4"
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-20-leccion.mp4"
       },
       "preview_sent": true,
-      "preview_msg": 48,
-      "publish_at": 1797095100.3032465
+      "preview_msg": 52,
+      "publish_at": 1797121459.5566988
     }
   ],
   "recent": [
@@ -384,6 +402,12 @@
       "ts": 1797087896.2691638,
       "key": "video:protect-yourself-against-inflation-spanish-version+the-new-yoke-when-power-abandoned-the-people-english-version-digital",
       "hash": "a8fcf3122b169d83"
+    },
+    {
+      "id": "2026-12-12-20",
+      "ts": 1797114257.1739645,
+      "key": "leccion:10",
+      "hash": "519e1aefd99afc88"
     }
   ]
 }
