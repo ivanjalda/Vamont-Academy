@@ -21,7 +21,9 @@
     "2026-12-11-13",
     "2026-12-11-20",
     "2026-12-12-13",
-    "2026-12-12-20"
+    "2026-12-12-20",
+    "2026-12-13-13",
+    "2026-12-13-20"
   ],
   "lessons": [
     13,
@@ -33,7 +35,8 @@
     22,
     25,
     15,
-    10
+    10,
+    19
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -59,7 +62,9 @@
     "learn-about-the-stock-market-course-in-spanish",
     "el-abc-de-la-bolsa",
     "protect-yourself-against-inflation-spanish-version",
-    "the-new-yoke-when-power-abandoned-the-people-english-version-digital"
+    "the-new-yoke-when-power-abandoned-the-people-english-version-digital",
+    "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
   ],
   "log": [
     {
@@ -332,9 +337,51 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-13-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
+    },
+    {
+      "slot": "2026-12-13-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-13-13",
+      "slot": "2026-12-13-13",
+      "kind": "video",
+      "caption": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital) · Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797200106.4467878,
+      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version+the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 56,
+      "publish_at": 1797207310.5812082
+    },
+    {
+      "id": "2026-12-13-20",
+      "slot": "2026-12-13-20",
+      "kind": "leccion",
+      "caption": "Ventaja competitiva · El foso que protege el castillo\nMarcas, patentes, costes bajos o redes. Buffett busca negocios que la competencia no puede copiar.\n\nEN · The moat that protects the castle: Brands, patents, low costs or networks. Buffett looks for businesses competitors can't copy.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797200117.7635968,
+      "key": "leccion:19",
+      "summary": "Lección del día: Ventaja competitiva",
+      "urls": {
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-20-leccion.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 58,
+      "publish_at": 1797207324.1205058
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -401,6 +448,18 @@
       "ts": 1797114257.1739645,
       "key": "leccion:10",
       "hash": "519e1aefd99afc88"
+    },
+    {
+      "id": "2026-12-13-13",
+      "ts": 1797200109.1891844,
+      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version+the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "hash": "3b56a4c2cfc05552"
+    },
+    {
+      "id": "2026-12-13-20",
+      "ts": 1797200122.0300372,
+      "key": "leccion:19",
+      "hash": "c83e441b0d47fc58"
     }
   ]
 }
