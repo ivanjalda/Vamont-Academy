@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-13T05:56:24+00:00",
+ "actualizado": "2026-12-13T21:22:23+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -81,14 +81,44 @@
   ]
  },
  "ejecuciones": {
-  "mantenimiento.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-13T05:46:48Z",
+   "fecha": "2026-12-13T20:17:03Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T20:06:46Z",
+   "fallos_recientes": 0
+  },
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T10:02:53Z",
    "fallos_recientes": 0
   },
   "redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-13T05:25:19Z",
+   "fecha": "2026-12-13T08:55:42Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T08:36:57Z",
+   "fallos_recientes": 0
+  },
+  "aprendizaje.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T05:57:58Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T05:56:31Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T05:46:48Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
@@ -104,36 +134,6 @@
   "reunion-semanal.yml": {
    "resultado": "success",
    "fecha": "2026-12-12T23:19:21Z",
-   "fallos_recientes": 0
-  },
-  "academia.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T22:24:48Z",
-   "fallos_recientes": 1
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T20:59:35Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T20:54:23Z",
-   "fallos_recientes": 0
-  },
-  "asistente-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T19:42:10Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T14:42:52Z",
-   "fallos_recientes": 0
-  },
-  "aprendizaje.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T07:43:41Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
