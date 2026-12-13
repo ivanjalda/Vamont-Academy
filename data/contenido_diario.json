@@ -322,26 +322,19 @@
       "slot": "2026-12-12-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-12-20",
       "slot": "2026-12-12-20",
       "kind": "leccion",
-      "caption": "Stop-loss · Decide tu salida antes de entrar\nUna orden stop-loss cierra la operación si el precio cae a tu nivel. Protege tu capital de tus emociones.\n\nEN · Decide your exit before you enter: A stop-loss order closes the trade if the price drops to your level. It protects your capital from your emotions.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797114252.2549012,
-      "key": "leccion:10",
       "summary": "Lección del día: Stop-loss",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-12-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 52,
-      "publish_at": 1797121459.5566988
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
