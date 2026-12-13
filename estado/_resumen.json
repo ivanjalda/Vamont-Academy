@@ -1,21 +1,20 @@
 {
- "fecha": "2026-12-12",
- "motores_hoy": 68,
- "ok": 55,
- "avisos": 13,
+ "fecha": "2026-12-13",
+ "motores_hoy": 74,
+ "ok": 59,
+ "avisos": 15,
  "errores": 0,
- "segundos": 3.9,
+ "segundos": 39.6,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
   "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
-  "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
-  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/en/index.html",
   "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
-  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
-  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
+  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
+  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
   "esparta/disciplina-financiera/index.html",
@@ -33,15 +32,17 @@
   "feeds/articulos.xml"
  ],
  "propuestas": [
-  "propuestas/linkedin_hilos.md",
-  "propuestas/newsletter_semanal.md",
+  "propuestas/cta_variantes.md",
+  "propuestas/objeciones_faq.md",
   "propuestas/precios_coherencia.md",
-  "propuestas/prueba_titulares.md",
-  "propuestas/reddit_quora.md",
-  "propuestas/referidos_alumnos.md"
+  "propuestas/preguntas_sin_respuesta.md",
+  "propuestas/refresco_contenido.md",
+  "propuestas/resenas_reales.md",
+  "propuestas/seo_brechas.md"
  ],
  "ia": {
   "claves_disponibles": 1,
-  "gemini_http_429": 6
+  "_gemini": 1,
+  "gemini_http_429": 2
  }
 }

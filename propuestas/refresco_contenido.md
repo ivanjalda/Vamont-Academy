@@ -1,6 +1,6 @@
 # Contenido por refrescar
 
-> contenido · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> contenido · Equipo Bóveda · Valmont & Co. · generado el 2026-12-13
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Artículos con más de 60 días

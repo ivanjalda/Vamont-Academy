@@ -1,13 +1,42 @@
 {
- "estado": "ok",
- "resumen": "109 archivos revisados · 0 con frases que parecen promesa de ganancias",
- "acciones": [],
- "detalle": [],
- "dueno": [],
- "segundos": 0.4,
+ "estado": "aviso",
+ "resumen": "111 archivos revisados · 3 con frases que parecen promesa de ganancias",
+ "acciones": [
+  "Reescribir sin promesas: articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html → ['garantizado', 'sin riesgo']"
+ ],
+ "detalle": [
+  [
+   "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
+   [
+    "garantizado",
+    "sin riesgo"
+   ]
+  ],
+  [
+   "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
+   [
+    "guaranteed",
+    "guarantees",
+    "risk-free"
+   ]
+  ],
+  [
+   "data/articulos.json",
+   [
+    "garantizado",
+    "guaranteed",
+    "guarantees",
+    "risk-free"
+   ]
+  ]
+ ],
+ "dueno": [
+  "Revisar y retirar frases con promesas de rentabilidad en: articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html, articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html, data/articulos.json"
+ ],
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "claims_cumplimiento",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Bóveda · Valmont & Co., Cumplimiento y Calidad"
 }
