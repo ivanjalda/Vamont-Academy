@@ -1,31 +1,31 @@
 # Pines de Pinterest de la semana
 
-> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> calendario de redes · Equipo Bóveda · Valmont & Co. · generado el 2026-12-14
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
-## El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro dig
+## La Ascendencia Valmont: Curso de trading en vídeo (en español)
 _(redacción: plantilla con datos reales)_
 
-**Pin:** La pregunta que todo principiante se hace antes de comprar su primera acción
-**Descripción:** "LA REVELACIÓN VALMONT: El Nuevo Yugo – Edición Digital Premier" La Arquitectura de la Inteligencia Estratégica En los niveles más altos del comercio Más en https://valmontco.com #bolsa #inversión
+**Pin:** 3 errores que cometí al leer un balance (y cómo evitarlos)
+**Descripción:** Maestría en la Ejecución: Donde la Estrategia se Encuentra con la Precisión En el mundo del Trading profesional, la diferencia entre el éxito y la oscuridad es Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
-**Enlace:** https://valmontco.com/p/the-new-yoke-when-power-abandoned-the-people-spanish-version-digital/
+**Enlace:** https://valmontco.com/p/trading-course-in-spanish/
 **Imagen: foto real o escena de estudio con el producto/lección, con el logo de Valmont & Co. visible; prohibido: render digital plano, recorte de fondo con borde feo, capturas pixeladas (ver data/redes_calidad.json).**
 
-## La Puerta Valmont: Guía para empezar en la bolsa (edición en español)
+## The Valmont Mastery: Curso en vídeo del mercado de valores (en español)
 _(redacción: plantilla con datos reales)_
 
-**Pin:** Qué es un ETF, en 30 segundos
-**Descripción:** Tu umbral hacia la soberanía financiera El camino hacia la libertad financiera comienza con una base inquebrantable. "The Valmont Gateway" es la guía Más en https://valmontco.com #bolsa #inversión
+**Pin:** Esto es lo que mide el PER (y lo que no)
+**Descripción:** El Plan Maestro para un Legado Financiero Transformador El mercado de valores no es solo una plataforma; es un paisaje de potencial sin explotar para aquellos Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
-**Enlace:** https://valmontco.com/p/get-to-know-the-stock-market-spanish-version/
+**Enlace:** https://valmontco.com/p/learn-about-the-stock-market-course-in-spanish/
 **Imagen: foto real o escena de estudio con el producto/lección, con el logo de Valmont & Co. visible; prohibido: render digital plano, recorte de fondo con borde feo, capturas pixeladas (ver data/redes_calidad.json).**
 
-## La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)
+## La Puerta Valmont: Protocolo de entrada al mercado global — Introducción gratis 
 _(redacción: plantilla con datos reales)_
 
-**Pin:** Cómo leer un gráfico sin complicarte: soportes y resistencias
-**Descripción:** El Dominio de la Ejecución en Sus Manos En el competitivo mundo del Trading , la diferencia entre el éxito y la pérdida reside en la calidad de su Más en https://valmontco.com #bolsa #inversión
+**Pin:** Lo primero que haría con 100 dólares: aprender (no apostar)
+**Descripción:** Una introducción estratégica y rigurosa al protocolo de entrada en los mercados financieros globales. Este manual gratuito sienta las bases conceptuales Más en https://valmontco.com #bolsa #inversión
 **Tablero:** Aprende a invertir
-**Enlace:** https://valmontco.com/p/complete-trading-guide-spanish-version/
+**Enlace:** https://valmontco.com/p/the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction/
 **Imagen: foto real o escena de estudio con el producto/lección, con el logo de Valmont & Co. visible; prohibido: render digital plano, recorte de fondo con borde feo, capturas pixeladas (ver data/redes_calidad.json).**

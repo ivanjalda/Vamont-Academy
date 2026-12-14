@@ -1,20 +1,22 @@
 {
- "fecha": "2026-12-13",
- "motores_hoy": 74,
- "ok": 59,
- "avisos": 15,
+ "fecha": "2026-12-14",
+ "motores_hoy": 68,
+ "ok": 55,
+ "avisos": 13,
  "errores": 0,
- "segundos": 39.6,
+ "segundos": 2.6,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
-  "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
-  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
-  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
-  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
+  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/en/index.html",
+  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
+  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
+  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
+  "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/index.html",
+  "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
   "esparta/disciplina-financiera/index.html",
@@ -32,17 +34,15 @@
   "feeds/articulos.xml"
  ],
  "propuestas": [
-  "propuestas/cta_variantes.md",
-  "propuestas/objeciones_faq.md",
-  "propuestas/precios_coherencia.md",
-  "propuestas/preguntas_sin_respuesta.md",
-  "propuestas/refresco_contenido.md",
-  "propuestas/resenas_reales.md",
-  "propuestas/seo_brechas.md"
+  "propuestas/competencia_posicion.md",
+  "propuestas/esparta_opiniones.md",
+  "propuestas/hora_optima.md",
+  "propuestas/instagram_carruseles.md",
+  "propuestas/pinterest_pines.md",
+  "propuestas/precios_coherencia.md"
  ],
  "ia": {
   "claves_disponibles": 1,
-  "_gemini": 1,
-  "gemini_http_429": 2
+  "gemini_http_429": 5
  }
 }
