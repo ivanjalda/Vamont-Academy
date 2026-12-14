@@ -347,41 +347,29 @@
       "slot": "2026-12-13-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-13-13",
       "slot": "2026-12-13-13",
       "kind": "video",
-      "caption": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital) · Beyond the ABCs: Advanced Strategies to Grow Your Capital (English Edition)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797200106.4467878,
-      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version+the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
       "summary": "Vídeo del día",
-      "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-13-video.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 56,
-      "publish_at": 1797207310.5812082
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     },
     {
       "id": "2026-12-13-20",
       "slot": "2026-12-13-20",
       "kind": "leccion",
-      "caption": "Ventaja competitiva · El foso que protege el castillo\nMarcas, patentes, costes bajos o redes. Buffett busca negocios que la competencia no puede copiar.\n\nEN · The moat that protects the castle: Brands, patents, low costs or networks. Buffett looks for businesses competitors can't copy.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797200117.7635968,
-      "key": "leccion:19",
       "summary": "Lección del día: Ventaja competitiva",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-13-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 58,
-      "publish_at": 1797207324.1205058
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
