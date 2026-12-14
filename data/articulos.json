@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "articulos": [
+    {
+      "slug": "carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza",
+      "date": "2026-12-14",
+      "topic": 46,
+      "es": {
+        "title": "Carrera de velocidad o maratón: dos caminos hacia la riqueza",
+        "summary": "Descubre las diferencias fundamentales entre el trading y la inversión a largo plazo para elegir la estrategia que mejor se adapte a tu perfil.",
+        "takeaway": "El éxito financiero depende de alinear tu estrategia con tu tiempo disponible, psicología y objetivos personales.",
+        "sections": [
+          {
+            "heading": "Dos filosofías para un mismo objetivo",
+            "paragraphs": [
+              "Para construir patrimonio en los mercados financieros existen distintos enfoques, pero dos de los más conocidos son el trading y la inversión a largo plazo. Aunque ambos buscan hacer crecer el capital, la forma en que abordan el factor tiempo y los activos es completamente diferente.",
+              "Comprender cómo funciona cada método permite tomar decisiones informadas y estructurar una gestión del dinero que responda a tus necesidades individuales."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "El trading: aprovechar la volatilidad a corto plazo",
+            "paragraphs": [
+              "El trader opera con horizontes temporales reducidos, que pueden ir desde unos pocos minutos hasta varias semanas. Su objetivo principal es beneficiarse de las oscilaciones de precio de los activos en el corto plazo.",
+              "Por ejemplo, un trader puede comprar una acción a 10 euros esperando venderla a 10,50 euros dos días después para obtener un beneficio rápido. Para tomar sus decisiones, suele utilizar el análisis técnico, evaluando gráficos de precios y patrones estadísticos."
+            ],
+            "bullets": [
+              "Requiere dedicación diaria y seguimiento constante de las cotizaciones.",
+              "Utiliza herramientas como el análisis técnico y la gestión estricta del riesgo.",
+              "Exige un control emocional riguroso ante la volatilidad constante."
+            ]
+          },
+          {
+            "heading": "La inversión a largo plazo: el poder del tiempo",
+            "paragraphs": [
+              "El inversor a largo plazo, en cambio, adquiere activos con la intención de mantenerlos durante años o décadas. En lugar de centrarse en las fluctuaciones diarias del mercado, centra su atención en los fundamentos de las empresas, su facturación y sus ventajas competitivas.",
+              "Si inviertes 1.000 euros en un negocio sólido, la idea es permitir que el crecimiento de la empresa y el interés compuesto hagan su trabajo a lo largo de los años, sin preocuparte por los altibajos temporales."
+            ],
+            "bullets": [
+              "Exige menor tiempo de gestión en el día a día tras realizar el análisis inicial.",
+              "Se apoya en el análisis fundamental de la salud financiera de las empresas.",
+              "Tolera las caídas temporales del mercado buscando el crecimiento a largo plazo."
+            ]
+          },
+          {
+            "heading": "Reflexión final: alinea tu perfil con tu estrategia",
+            "paragraphs": [
+              "Ningún método es intrínsecamente superior al otro; la clave reside en el autoconocimiento. El trading exige tiempo de pantalla, capacidad de reacción y una alta tolerancia al estrés diario.",
+              "Por su parte, la inversión a largo plazo requiere paciencia, visión estratégica y disciplina para ignorar el ruido diario del mercado. Evaluar tus recursos personales y tu temperamento es el primer paso para construir una estrategia sólida."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 375,
+        "html": "<h3>Dos filosofías para un mismo objetivo</h3><p>Para construir patrimonio en los mercados financieros existen distintos enfoques, pero dos de los más conocidos son el trading y la inversión a largo plazo. Aunque ambos buscan hacer crecer el capital, la forma en que abordan el factor tiempo y los activos es completamente diferente.</p><p>Comprender cómo funciona cada método permite tomar decisiones informadas y estructurar una gestión del dinero que responda a tus necesidades individuales.</p><h3>El trading: aprovechar la volatilidad a corto plazo</h3><p>El trader opera con horizontes temporales reducidos, que pueden ir desde unos pocos minutos hasta varias semanas. Su objetivo principal es beneficiarse de las oscilaciones de precio de los activos en el corto plazo.</p><p>Por ejemplo, un trader puede comprar una acción a 10 euros esperando venderla a 10,50 euros dos días después para obtener un beneficio rápido. Para tomar sus decisiones, suele utilizar el análisis técnico, evaluando gráficos de precios y patrones estadísticos.</p><ul><li>Requiere dedicación diaria y seguimiento constante de las cotizaciones.</li><li>Utiliza herramientas como el análisis técnico y la gestión estricta del riesgo.</li><li>Exige un control emocional riguroso ante la volatilidad constante.</li></ul><h3>La inversión a largo plazo: el poder del tiempo</h3><p>El inversor a largo plazo, en cambio, adquiere activos con la intención de mantenerlos durante años o décadas. En lugar de centrarse en las fluctuaciones diarias del mercado, centra su atención en los fundamentos de las empresas, su facturación y sus ventajas competitivas.</p><p>Si inviertes 1.000 euros en un negocio sólido, la idea es permitir que el crecimiento de la empresa y el interés compuesto hagan su trabajo a lo largo de los años, sin preocuparte por los altibajos temporales.</p><ul><li>Exige menor tiempo de gestión en el día a día tras realizar el análisis inicial.</li><li>Se apoya en el análisis fundamental de la salud financiera de las empresas.</li><li>Tolera las caídas temporales del mercado buscando el crecimiento a largo plazo.</li></ul><h3>Reflexión final: alinea tu perfil con tu estrategia</h3><p>Ningún método es intrínsecamente superior al otro; la clave reside en el autoconocimiento. El trading exige tiempo de pantalla, capacidad de reacción y una alta tolerancia al estrés diario.</p><p>Por su parte, la inversión a largo plazo requiere paciencia, visión estratégica y disciplina para ignorar el ruido diario del mercado. Evaluar tus recursos personales y tu temperamento es el primer paso para construir una estrategia sólida.</p><p><strong>Idea clave:</strong> El éxito financiero depende de alinear tu estrategia con tu tiempo disponible, psicología y objetivos personales.</p>"
+      },
+      "en": {
+        "title": "Sprint or Marathon: Choosing Your Financial Path",
+        "summary": "Explore the key differences between trading and long-term investing to determine which approach fits your personal goals and lifestyle.",
+        "takeaway": "Financial success comes from choosing a strategy aligned with your available time, temperament, and personal goals.",
+        "sections": [
+          {
+            "heading": "Two Philosophies, One Destination",
+            "paragraphs": [
+              "Building wealth in financial markets can be approached in various ways, but two primary methodologies dominate: short-term trading and long-term investing. While both seek to grow capital, their perspectives on time horizons and risk management are fundamentally different.",
+              "Understanding how each method operates empowers you to make informed decisions and build a personal money management framework that suits your life."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Trading: Capitalizing on Short-Term Volatility",
+            "paragraphs": [
+              "Traders operate within short timeframes, ranging from minutes to a few weeks. Their main focus is capturing quick price movements rather than holding assets indefinitely for business growth.",
+              "For instance, a trader might purchase a stock at 100 dollars aiming to sell it at 105 dollars within forty-eight hours to lock in a small gain. Decision-making relies heavily on technical analysis, price charts, and mathematical indicators."
+            ],
+            "bullets": [
+              "Demands significant daily time commitment and active price tracking.",
+              "Relies predominantly on technical analysis and strict stop-loss rules.",
+              "Requires exceptional emotional discipline to execute rapid decisions."
+            ]
+          },
+          {
+            "heading": "Long-Term Investing: The Power of Patience",
+            "paragraphs": [
+              "Long-term investors purchase assets with the intention of holding them for years or even decades. Rather than reacting to daily market fluctuations, they focus on fundamental analysis, evaluating earnings, competitive advantages, and financial health.",
+              "For example, investing 1,000 dollars in a well-managed company allows compound returns and broader economic growth to expand the initial capital over an extended period."
+            ],
+            "bullets": [
+              "Requires minimal daily management once the initial analysis is complete.",
+              "Focuses on fundamental business health and macro industry trends.",
+              "Withstands short-term market dips to capture multi-year growth."
+            ]
+          },
+          {
+            "heading": "Final Thoughts: Aligning Strategy with Profile",
+            "paragraphs": [
+              "Neither path is inherently superior; success depends entirely on personal alignment. Trading demands high screen time, quick execution, and comfort with continuous activity.",
+              "Conversely, long-term investing relies on patience, strategic vision, and the ability to tune out everyday market noise. Selecting the right path begins with evaluating your own time, capital, and temperament."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 318,
+        "html": "<h3>Two Philosophies, One Destination</h3><p>Building wealth in financial markets can be approached in various ways, but two primary methodologies dominate: short-term trading and long-term investing. While both seek to grow capital, their perspectives on time horizons and risk management are fundamentally different.</p><p>Understanding how each method operates empowers you to make informed decisions and build a personal money management framework that suits your life.</p><h3>Trading: Capitalizing on Short-Term Volatility</h3><p>Traders operate within short timeframes, ranging from minutes to a few weeks. Their main focus is capturing quick price movements rather than holding assets indefinitely for business growth.</p><p>For instance, a trader might purchase a stock at 100 dollars aiming to sell it at 105 dollars within forty-eight hours to lock in a small gain. Decision-making relies heavily on technical analysis, price charts, and mathematical indicators.</p><ul><li>Demands significant daily time commitment and active price tracking.</li><li>Relies predominantly on technical analysis and strict stop-loss rules.</li><li>Requires exceptional emotional discipline to execute rapid decisions.</li></ul><h3>Long-Term Investing: The Power of Patience</h3><p>Long-term investors purchase assets with the intention of holding them for years or even decades. Rather than reacting to daily market fluctuations, they focus on fundamental analysis, evaluating earnings, competitive advantages, and financial health.</p><p>For example, investing 1,000 dollars in a well-managed company allows compound returns and broader economic growth to expand the initial capital over an extended period.</p><ul><li>Requires minimal daily management once the initial analysis is complete.</li><li>Focuses on fundamental business health and macro industry trends.</li><li>Withstands short-term market dips to capture multi-year growth.</li></ul><h3>Final Thoughts: Aligning Strategy with Profile</h3><p>Neither path is inherently superior; success depends entirely on personal alignment. Trading demands high screen time, quick execution, and comfort with continuous activity.</p><p>Conversely, long-term investing relies on patience, strategic vision, and the ability to tune out everyday market noise. Selecting the right path begins with evaluating your own time, capital, and temperament.</p><p><strong>Key takeaway:</strong> Financial success comes from choosing a strategy aligned with your available time, temperament, and personal goals.</p>"
+      }
+    },
     {
       "slug": "mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo",
       "date": "2026-12-13",

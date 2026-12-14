@@ -657,9 +657,79 @@
       "status": "sugerido",
       "notes": "Idea de la IA, comprobar antes de nada. El agregador y directorio de cursos online más grande del mundo. Puedes dar de alta tus cursos en vídeo para ganar visibilidad y tráfico orgánico.",
       "added": "2026-12-07"
+    },
+    {
+      "name": "WarriorPlus",
+      "url": "https://warriorplus.com",
+      "type": "afiliados",
+      "cost": "comisión 4.9 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": true,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Red y marketplace muy popular para la venta de infoproductos y cursos sobre finanzas e inversión con afiliados activos.",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Lulu",
+      "url": "https://www.lulu.com",
+      "type": "ebooks",
+      "cost": "comisión 20 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": false,
+      "language": "es, en",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Permite autoeditar, publicar y vender libros digitales e impresos directamente en su tienda global sin cuotas fijas.",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Goodreads",
+      "url": "https://www.goodreads.com",
+      "type": "red social",
+      "cost": "gratis (verificar)",
+      "free_to_join": true,
+      "supports_affiliates": false,
+      "language": "es, en",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. La mayor red social de lectores; permite crear un perfil de autor gratuito para promocionar e-books y guías de bolsa.",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Pensight",
+      "url": "https://pensight.com",
+      "type": "tienda digital",
+      "cost": "comisión 3 % (verificar)",
+      "free_to_join": false,
+      "supports_affiliates": true,
+      "language": "en, es",
+      "markets": "Global",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Plataforma enfocada en creadores para vender cursos en vídeo, e-books y guías digitales con plan inicial gratuito.",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "BookBub",
+      "url": "https://www.bookbub.com",
+      "type": "directorio",
+      "cost": "gratis (verificar)",
+      "free_to_join": true,
+      "supports_affiliates": false,
+      "language": "en, es",
+      "markets": "EE. UU., Reino Unido, Internacional",
+      "priority": 3,
+      "status": "sugerido",
+      "notes": "Idea de la IA, comprobar antes de nada. Directorio masivo de recomendación de libros donde se puede dar de alta un perfil de autor y listar libros de inversión.",
+      "added": "2026-12-14"
     }
   ],
   "_nota": "Estados: pendiente · cuenta creada · publicado · sugerido (idea nueva, por revisar) · descartado. Nunca se crean cuentas solas: las das de alta tú cuando quieras.",
-  "last_week": "2026-W50",
-  "updated": "2026-12-07"
+  "last_week": "2026-W51",
+  "updated": "2026-12-14"
 }

@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
-  "title": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español)",
+  "date": "2026-12-14",
+  "id": "the-abcs-of-the-digital-stock-market-english-version",
+  "title": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition)",
   "history": [
     {
       "date": "2026-12-02",
@@ -46,6 +46,10 @@
     {
       "date": "2026-12-13",
       "id": "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "the-abcs-of-the-digital-stock-market-english-version"
     }
   ]
 }
