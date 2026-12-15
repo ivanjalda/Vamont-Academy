@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "time": "2026-12-15 01:29 UTC",
+  "time": "2026-12-15 05:25 UTC",
   "problems": [
-    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 7 h)",
+    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 11 h)",
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
@@ -15,11 +15,11 @@
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
     "motores de GitHub: 14 revisados",
-    "enlaces: 107 páginas y 183 direcciones internas comprobadas"
+    "enlaces: 109 páginas y 185 direcciones internas comprobadas"
   ],
   "notified": "2026-12-15",
   "notified_problems": [
-    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 7 h)",
+    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 11 h)",
     "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
