@@ -1,0 +1,80 @@
+{
+  "resumen": "Esta semana registramos cero euros de facturación al mantener la estrategia de ofrecer todo el catálogo de forma 100% gratuita para captar usuarios. El comité ajustó el plan de trabajo para conseguir que más alumnos usen Nexus Terminal y Equity Intrinsic sin gastar un solo euro en publicidad.",
+  "que_hacen_los_referentes": [
+    "Investopedia Academy conecta artículos cortos sobre conceptos básicos directamente con herramientas interactivas de práctica.",
+    "Rankia fomenta hilos de conversación y debates sencillos en comunidades abiertas para generar tráfico orgánico masivo.",
+    "Udemy utiliza diplomas digitales gratuitos descargables al finalizar un curso para que los alumnos los compartan en sus redes sociales."
+  ],
+  "decisiones": [
+    "Diseño: Diseñar en Canva 3 banners promocionales con estética premium para destacar el acceso gratuito a Nexus Terminal en el catálogo.",
+    "Estructura web: Colocar un enlace directo a la calculadora de Equity Intrinsic dentro de la ficha de lectura de cada libro.",
+    "Ventas: Enviar una secuencia automática de correos sin coste a los lectores de 'El ABC del mercado de valores' invitándolos a probar las señales gratuitas.",
+    "Redes sociales: Publicar un tutorial diario en vídeo corto explicando un libro del catálogo combinado con Nexus Terminal.",
+    "Servicio al alumno: Enviar una guía en formato imagen explicando cómo abrir los archivos PDF en cualquier dispositivo al momento de registrarse."
+  ],
+  "frases_disenos": {
+    "hombre": [
+      "Master The Market",
+      "Disciplined Trading Protocol",
+      "Silent Wealth Creation",
+      "Valmont Elite Investor"
+    ],
+    "mujer": [
+      "Independent Wealth Mindset",
+      "Smart Capital Growth",
+      "Market Mastery Queen",
+      "Valmont Sovereign Trader"
+    ]
+  },
+  "temas_redes": [
+    "Lunes: Cómo dar tus primeros pasos en bolsa gratis con el libro 'El ABC del mercado de valores'.",
+    "Martes: Aprende a calcular el valor real de cualquier empresa usando Equity Intrinsic.",
+    "Miércoles: Estrategias sencillas para proteger tu dinero explicadas en 'El Baluarte Valmont'.",
+    "Jueves: Cómo recibir e interpretar señales de inversión paso a paso con Nexus Terminal.",
+    "Viernes: Claves para entender el mercado inmobiliario a través de 'The Valmont Realty Blueprint'.",
+    "Sábado: Métodos prácticos para multiplicar tu capital usando 'Más allá del ABC'.",
+    "Domingo: Compilado semanal con acceso directo a la descarga gratuita de los 23 productos de Valmont."
+  ],
+  "servicio_cliente": [
+    "Crear un canal público en Telegram para resolver dudas de descarga de los libros digitales en tiempo real.",
+    "Redactar una plantilla de respuesta rápida con soluciones sencillas para los alumnos que no encuentren su material en el correo."
+  ],
+  "tareas_dueno": [
+    "Revisar y validar el acceso a las cuentas oficiales para la difusión de los contenidos gratuitos.",
+    "Dar el visto bueno a la plantilla del mensaje de bienvenida automático para los nuevos estudiantes."
+  ],
+  "fecha": "2026-12-15",
+  "datos": {
+    "productos": 23,
+    "con_pago": 0,
+    "catalogo": [
+      "\"THE VALMONT VANTAGE: Elite Trading Protocol (Free Intro Edition) (Spanish Version)\"",
+      "\"LA VENTAJA VALMONT: Protocolo de trading de élite (Edición introductoria gratuita) (Versión en inglés)\"",
+      "«THE VALMONT GATEWAY: Protocolo de entrada al mercado global (Edición digital en español)» (Introducción gratuita)",
+      "«LA PUERTA DE ENTRADA A VALMONT: Protocolo de acceso al mercado global (Edición digital en inglés)» (Introducción gratuita)",
+      "El Nuevo Yugo: Cuando el poder abandonó al pueblo (versión en inglés) (Edición digital Soberana)",
+      "The New Yoke: When Power Abandoned the People (versión en español) Edición Digital Premier",
+      "\"VALMONT EQUITY ESTATE: Una clase magistral en bienes raíces sintéticos (Edición digital en inglés)\"",
+      "\"LA INICIATIVA VALMONT: Fundamentos del Mercado Global (Edición Digital en Ingles)\"",
+      "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Inglés)\"",
+      "\"THE VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Inglés)\"",
+      "\"THE VALMONT MASTERY: La Iniciación al Mercado Global (Video Masterclass – Versión en Español)\"",
+      "\"EL PROTOCOLO VALMONT REALTY: Inversión Inmobiliaria Estratégica en los Mercados Globales (Masterclass – Edición Digital en Español)\"",
+      "\"LA ASCENDENCIA VALMONT: Protocolo de Trading de Alto Rendimiento (Video Masterclass – Edición en Español)\"",
+      "\"VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Español)\"",
+      "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Español)\"",
+      "\"VALMONT GATEWAY: Protocolo de Iniciación al Mercado Global (Edición digital en español)\"",
+      "\"THE VALMONT REALTY BLUEPRINT: El Protocolo Inmobiliario Líquido (Edición Digital en Español)\"",
+      "\"THE VALMONT INSIDER: Informe de Inteligencia de Mercado (Suscripción Mensual por Correo Electrónico)\"",
+      "\"EL PULSO DE VALMONT: Ejecución Táctica y Acción del Precio (Suscripción mensual por correo electrónico)\"",
+      "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Obra Maestra Digital)\" (Versión en Ingles)",
+      "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Versión Digital)\" (Versión en Español)",
+      "\"LOS ABC DEL MERCADO DE VALORES (Edición Digital en Inglés)\"",
+      "El ABC del mercado de valores (edición digital en español)"
+    ],
+    "ventas_stripe": {
+      "pedidos_7_dias": 0,
+      "importe_7_dias": 0.0
+    }
+  }
+}
