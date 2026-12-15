@@ -11,10 +11,10 @@
  "dueno": [
   "Añadir en Cloudflare los registros SPF/DKIM/DMARC de Brevo para valmontco.com: el SPF no incluye Brevo, sin DKIM de Brevo"
  ],
- "segundos": 0.4,
+ "segundos": 0.3,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "email_entregabilidad_dns",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Bóveda · Valmont & Co., Responsable de Email y Embudos"
 }

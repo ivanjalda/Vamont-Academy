@@ -24,8 +24,8 @@
     "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
-    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
-    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
+    "t": "El foso defensivo: cómo proteger los beneficios de un negocio",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/"
    },
    {
     "t": "Análisis fundamental paso a paso",
@@ -75,6 +75,44 @@
    }
   ]
  },
+ "carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza": {
+  "en": [
+   {
+    "t": "Emerging Markets: Balancing Growth and Risk",
+    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/"
+   },
+   {
+    "t": "The Everyday Investor Advantage: Peter Lynch's Strategy",
+    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/"
+   },
+   {
+    "t": "Trading for beginners",
+    "url": "https://valmontco.com/topics/trading-para-principiantes/"
+   },
+   {
+    "t": "Valmont & Co. free library",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ],
+  "es": [
+   {
+    "t": "Mercados emergentes: el equilibrio entre crecimiento y riesgo",
+    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/"
+   },
+   {
+    "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
+    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
+   },
+   {
+    "t": "Análisis fundamental paso a paso",
+    "url": "https://valmontco.com/temas/analisis-fundamental/"
+   },
+   {
+    "t": "Biblioteca gratuita de Valmont & Co.",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ]
+ },
  "desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion": {
   "en": [
    {
@@ -92,12 +130,12 @@
   ],
   "es": [
    {
-    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
-    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
+    "t": "Carrera de velocidad o maratón: dos caminos hacia la riqueza",
+    "url": "https://valmontco.com/articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/"
    },
    {
-    "t": "Bienes raíces en tu cartera: la guía práctica sobre los REIT",
-    "url": "https://valmontco.com/articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/"
+    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
+    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
    },
    {
     "t": "Biblioteca gratuita de Valmont & Co.",
@@ -130,8 +168,8 @@
     "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
-    "t": "Mercados emergentes: el equilibrio entre crecimiento y riesgo",
-    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/"
+    "t": "El foso defensivo: cómo proteger los beneficios de un negocio",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/"
    },
    {
     "t": "Trading para principiantes",
@@ -150,8 +188,8 @@
     "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/"
    },
    {
-    "t": "Emerging Markets: Balancing Growth and Risk",
-    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/"
+    "t": "Economic Moats: How Businesses Protect Their Long-Term Profits",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/"
    },
    {
     "t": "Inflation and protecting your savings",
@@ -181,15 +219,53 @@
    }
   ]
  },
- "entendiendo-los-margenes-bruto-operativo-y-neto": {
+ "el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio": {
   "en": [
    {
-    "t": "The Snowball Effect: How Compound Interest Multiplies Your Wealth",
-    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
     "t": "Balancing Your Portfolio: Defensive vs. Cyclical Sectors",
     "url": "https://valmontco.com/articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/"
+   },
+   {
+    "t": "Inflation and protecting your savings",
+    "url": "https://valmontco.com/topics/inflacion-y-ahorro/"
+   },
+   {
+    "t": "Valmont & Co. free library",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ],
+  "es": [
+   {
+    "t": "Carrera de velocidad o maratón: dos caminos hacia la riqueza",
+    "url": "https://valmontco.com/articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/"
+   },
+   {
+    "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
+    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
+   },
+   {
+    "t": "Análisis fundamental paso a paso",
+    "url": "https://valmontco.com/temas/analisis-fundamental/"
+   },
+   {
+    "t": "Biblioteca gratuita de Valmont & Co.",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ]
+ },
+ "entendiendo-los-margenes-bruto-operativo-y-neto": {
+  "en": [
+   {
+    "t": "Economic Moats: How Businesses Protect Their Long-Term Profits",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/"
+   },
+   {
+    "t": "The Snowball Effect: How Compound Interest Multiplies Your Wealth",
+    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -202,12 +278,12 @@
   ],
   "es": [
    {
-    "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
-    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
+    "t": "El foso defensivo: cómo proteger los beneficios de un negocio",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/"
    },
    {
-    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
-    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
+    "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
+    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
    },
    {
     "t": "Análisis fundamental paso a paso",
@@ -274,12 +350,12 @@
   ],
   "es": [
    {
-    "t": "Mercados emergentes: el equilibrio entre crecimiento y riesgo",
-    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/"
+    "t": "Carrera de velocidad o maratón: dos caminos hacia la riqueza",
+    "url": "https://valmontco.com/articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/"
    },
    {
-    "t": "Dominar los tipos de orden: clave para ejecutar con precisión",
-    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/"
+    "t": "El foso defensivo: cómo proteger los beneficios de un negocio",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/"
    },
    {
     "t": "Biblioteca gratuita de Valmont & Co.",
@@ -290,12 +366,12 @@
  "la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch": {
   "en": [
    {
-    "t": "Investment Red Flags: How to Spot and Avoid Financial Scams",
-    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/"
+    "t": "Economic Moats: How Businesses Protect Their Long-Term Profits",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/"
    },
    {
-    "t": "Emerging Markets: Balancing Growth and Risk",
-    "url": "https://valmontco.com/articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/"
+    "t": "Investment Red Flags: How to Spot and Avoid Financial Scams",
+    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -380,12 +456,12 @@
   ],
   "es": [
    {
-    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
-    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
+    "t": "Carrera de velocidad o maratón: dos caminos hacia la riqueza",
+    "url": "https://valmontco.com/articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/"
    },
    {
-    "t": "La bola de nieve financiera: cómo el interés compuesto multiplica tu dinero",
-    "url": "https://valmontco.com/articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/"
+    "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
    },
    {
     "t": "Análisis fundamental paso a paso",

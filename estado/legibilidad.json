@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "44 textos analizados · frase media 16.3 palabras · 0 demasiado densos (>26)",
+ "resumen": "48 textos analizados · frase media 16.4 palabras · 0 demasiado densos (>26)",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Editor jefe",
  "motor": "legibilidad",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Bóveda · Valmont & Co., Editor jefe"
 }

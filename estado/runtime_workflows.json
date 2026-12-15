@@ -1,22 +1,22 @@
 {
  "estado": "ok",
- "resumen": "13.6 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Redes de Valmont (contenido diario a las 5.1, Web diaria y mantenimiento (artículo del 3.9, Motores del equipo Bóveda (una pasada di 1.5",
+ "resumen": "14.8 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Web diaria y mantenimiento (artículo del 5.3, Redes de Valmont (contenido diario a las 3.8, Academia (copia de Shopify, cobros, vent 2.2",
  "acciones": [],
  "metricas": {
-  "minutos_24h": 13.6
+  "minutos_24h": 14.8
  },
  "detalle": [
-  "Redes de Valmont (contenido diario a las: 5.1 min",
-  "Web diaria y mantenimiento (artículo del: 3.9 min",
-  "Motores del equipo Bóveda (una pasada di: 1.5 min",
-  "Academia (copia de Shopify, cobros, vent: 0.8 min",
-  "Asistente de Valmont por Telegram (cada : 0.5 min",
-  "Director (informa a YARVIS): 0.5 min"
+  "Web diaria y mantenimiento (artículo del: 5.3 min",
+  "Redes de Valmont (contenido diario a las: 3.8 min",
+  "Academia (copia de Shopify, cobros, vent: 2.2 min",
+  "Motores del equipo Bóveda (una pasada di: 0.7 min",
+  "Reunión semanal e informe diario (ventas: 0.5 min",
+  "Asistente de Valmont por Telegram (cada : 0.5 min"
  ],
- "segundos": 1.7,
+ "segundos": 1.1,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "runtime_workflows",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

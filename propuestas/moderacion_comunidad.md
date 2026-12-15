@@ -1,6 +1,6 @@
 # Canal de Telegram: reglas y rutina semanal
 
-> comunidad · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> comunidad · Equipo Bóveda · Valmont & Co. · generado el 2026-12-15
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 **Estado:** la web todavía NO enlaza ningún canal de Telegram. Los competidores observados tienen comunidad.

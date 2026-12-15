@@ -1,21 +1,25 @@
 {
- "fecha": "2026-12-14",
- "motores_hoy": 68,
- "ok": 55,
- "avisos": 13,
+ "fecha": "2026-12-15",
+ "motores_hoy": 71,
+ "ok": 56,
+ "avisos": 15,
  "errores": 0,
- "segundos": 2.6,
+ "segundos": 2.8,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
-  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/en/index.html",
+  "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+  "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/en/index.html",
+  "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
+  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
   "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
-  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
-  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+  "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/index.html",
+  "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
+  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
+  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-  "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/index.html",
   "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
@@ -34,15 +38,16 @@
   "feeds/articulos.xml"
  ],
  "propuestas": [
-  "propuestas/competencia_posicion.md",
-  "propuestas/esparta_opiniones.md",
-  "propuestas/hora_optima.md",
-  "propuestas/instagram_carruseles.md",
-  "propuestas/pinterest_pines.md",
-  "propuestas/precios_coherencia.md"
+  "propuestas/amazon_kdp.md",
+  "propuestas/ebook_distribuidores.md",
+  "propuestas/moderacion_comunidad.md",
+  "propuestas/paginas_long_tail.md",
+  "propuestas/precios_coherencia.md",
+  "propuestas/reciclaje_contenido.md",
+  "propuestas/titulos_producto_feed.md"
  ],
  "ia": {
   "claves_disponibles": 1,
-  "gemini_http_429": 5
+  "gemini_http_429": 6
  }
 }
