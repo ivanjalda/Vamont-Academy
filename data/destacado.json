@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
-  "id": "the-abcs-of-the-digital-stock-market-english-version",
-  "title": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition)",
+  "date": "2026-12-15",
+  "id": "protect-yourself-against-inflation-spanish-version",
+  "title": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)",
   "history": [
     {
       "date": "2026-12-02",
@@ -50,6 +50,10 @@
     {
       "date": "2026-12-14",
       "id": "the-abcs-of-the-digital-stock-market-english-version"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "protect-yourself-against-inflation-spanish-version"
     }
   ]
 }
