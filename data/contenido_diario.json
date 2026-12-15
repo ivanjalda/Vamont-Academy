@@ -24,7 +24,8 @@
     "2026-12-12-20",
     "2026-12-13-13",
     "2026-12-13-20",
-    "2026-12-14-13"
+    "2026-12-14-13",
+    "2026-12-15-13"
   ],
   "lessons": [
     13,
@@ -67,7 +68,9 @@
     "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
     "real-estate-courses-on-the-stock-market-in-spanish",
-    "complete-trading-guide-spanish-version"
+    "complete-trading-guide-spanish-version",
+    "trading-course-in-spanish",
+    "guide-to-real-estate-on-the-stock-market"
   ],
   "log": [
     {
@@ -385,9 +388,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-15-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-15-13",
+      "slot": "2026-12-15-13",
+      "kind": "video",
+      "caption": "La Ascendencia Valmont: Curso de trading en vídeo (en español) · The Valmont Realty Blueprint: Rentas inmobiliarias sin hipoteca (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797343538.6573071,
+      "key": "video:guide-to-real-estate-on-the-stock-market+trading-course-in-spanish",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-15-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 72,
+      "publish_at": 1797350747.5482056
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -472,6 +496,12 @@
       "ts": 1797269843.4098291,
       "key": "video:complete-trading-guide-spanish-version+real-estate-courses-on-the-stock-market-in-spanish",
       "hash": "604b99baabb14c07"
+    },
+    {
+      "id": "2026-12-15-13",
+      "ts": 1797343541.5423822,
+      "key": "video:guide-to-real-estate-on-the-stock-market+trading-course-in-spanish",
+      "hash": "6a5317c67a24590b"
     }
   ]
 }
