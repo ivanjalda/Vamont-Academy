@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -47,6 +47,15 @@
     "h": "acceb06912",
     "v": 0,
     "r": "2 fallos básicos en 109 páginas: {'sin lang': 1, 'sin viewport': 1, 'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b694a93066",
+    "v": 0,
+    "r": "2 fallos básicos en 113 páginas: {'sin lang': 1, 'sin viewport': 1, 'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
    }
   ],
   "actions_salud": [
@@ -88,6 +97,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 1.3,
+    "a": 0,
+    "h": "d55c2f3845",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 1.3,
     "a": 0,
@@ -161,6 +179,15 @@
     "h": "263a7f8d91",
     "v": 0,
     "r": "0 imágenes sin alt arregladas en 0 páginas de contenido · quedan 0 en páginas generadas por otros motores"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "263a7f8d91",
+    "v": 0,
+    "r": "0 imágenes sin alt arregladas en 0 páginas de contenido · quedan 0 en páginas generadas por otros motores"
    }
   ],
   "amazon_kdp": [
@@ -178,6 +205,15 @@
     "e": "ok",
     "s": 0.2,
     "a": 0,
+    "h": "8a5fb21078",
+    "v": 1,
+    "r": "2 fichas KDP redactadas esta semana"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.9,
+    "a": 1,
     "h": "8a5fb21078",
     "v": 1,
     "r": "2 fichas KDP redactadas esta semana"
@@ -228,6 +264,15 @@
     "h": "0486dc6a25",
     "v": 0,
     "r": "11 artículos · el último hace 1 días · 0 con más de 90 días (a refrescar)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "460b013ca3",
+    "v": 0,
+    "r": "13 artículos · el último hace 0 días · 0 con más de 90 días (a refrescar)"
    }
   ],
   "articulos_pares": [
@@ -275,6 +320,15 @@
     "h": "52a9bb7e2c",
     "v": 0,
     "r": "11 artículos · 0 sin una de las dos versiones publicadas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "35c2de3a65",
+    "v": 0,
+    "r": "13 artículos · 0 sin una de las dos versiones publicadas"
    }
   ],
   "bundles_precios": [
@@ -362,6 +416,15 @@
     "h": "c77b5dc15e",
     "v": 0,
     "r": "Catálogo: 23 productos · 0 con precio/título/enlace cambiado · 0 nuevos · 0 desaparecidos"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "c77b5dc15e",
+    "v": 0,
+    "r": "Catálogo: 23 productos · 0 con precio/título/enlace cambiado · 0 nuevos · 0 desaparecidos"
    }
   ],
   "catalogo_salud": [
@@ -405,6 +468,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "8bb58280af",
+    "v": 0,
+    "r": "23 fichas revisadas · 0 con problemas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.2,
     "a": 0,
     "h": "8bb58280af",
     "v": 0,
@@ -456,6 +528,15 @@
     "h": "99c7c97171",
     "v": 0,
     "r": "113 archivos revisados · 3 con frases que parecen promesa de ganancias"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.4,
+    "a": 1,
+    "h": "32257911ff",
+    "v": 0,
+    "r": "117 archivos revisados · 3 con frases que parecen promesa de ganancias"
    }
   ],
   "cobertura_legal": [
@@ -503,6 +584,15 @@
     "h": "ddcf42be26",
     "v": 0,
     "r": "Páginas legales presentes · 0 páginas de contenido sin enlace legal en el pie"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ddcf42be26",
+    "v": 0,
+    "r": "Páginas legales presentes · 0 páginas de contenido sin enlace legal en el pie"
    }
   ],
   "competencia_posicion": [
@@ -528,7 +618,7 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
-    "a": 3,
+    "a": 2,
     "h": "51291767ec",
     "v": 1,
     "r": "4 competidores · brechas frente a ellos: plan_anual, opiniones, prueba_gratis, cancela"
@@ -575,6 +665,15 @@
     "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
+    "a": 1,
+    "h": "49755ff012",
+    "v": 0,
+    "r": "10 páginas con menos de 180 palabras (la más corta: topics/index.html)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
     "a": 1,
     "h": "49755ff012",
     "v": 0,
@@ -626,6 +725,15 @@
     "h": "ad02b25f00",
     "v": 0,
     "r": "23 fichas puntuadas · media 9.6/10 · peores: subscription-of-a-group-of-s, trading-group-subscription-1"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "ad02b25f00",
+    "v": 0,
+    "r": "23 fichas puntuadas · media 9.6/10 · peores: subscription-of-a-group-of-s, trading-group-subscription-1"
    }
   ],
   "cross_sell": [
@@ -642,6 +750,15 @@
     "f": "2026-12-10",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "c98b8e5989",
+    "v": 1,
+    "r": "Venta cruzada definida para 23 productos (data/cross_sell.json, la usan fichas y correos)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "c98b8e5989",
     "v": 1,
@@ -722,6 +839,15 @@
     "h": "6177d67a8a",
     "v": 0,
     "r": "0 páginas de contenido sin aviso legal de inversión"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "6177d67a8a",
+    "v": 0,
+    "r": "0 páginas de contenido sin aviso legal de inversión"
    }
   ],
   "email_bienvenida": [
@@ -789,6 +915,15 @@
     "h": "230aac11cd",
     "v": 0,
     "r": "Correos visibles: {'info@valmontco.com': 166, 'info@valmontco.com.': 2} · personales en páginas: 0 · config.json contact_email ok"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "ec8e970af2",
+    "v": 0,
+    "r": "Correos visibles: {'info@valmontco.com': 174, 'info@valmontco.com.': 2} · personales en páginas: 0 · config.json contact_email ok"
    }
   ],
   "email_recuperacion": [
@@ -876,6 +1011,15 @@
     "h": "041b0932f5",
     "v": 0,
     "r": "39 páginas con problemas de encabezados de 109"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "2c9ce3319e",
+    "v": 0,
+    "r": "43 páginas con problemas de encabezados de 113"
    }
   ],
   "enlaces_internos": [
@@ -919,6 +1063,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "28da26f437",
+    "v": 1,
+    "r": "Enlaces internos calculados para 23 productos (las fichas /p/ los muestran como «Sigue aprendiendo»)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "28da26f437",
     "v": 1,
@@ -970,6 +1123,15 @@
     "h": "87f7ae1335",
     "v": 0,
     "r": "1352 enlaces internos revisados · 0 destinos rotos"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "f895ce5f52",
+    "v": 0,
+    "r": "1397 enlaces internos revisados · 0 destinos rotos"
    }
   ],
   "esparta_calendario": [
@@ -1037,6 +1199,15 @@
     "h": "0dfebd6233",
     "v": 0,
     "r": "16 páginas de Zona Esparta revisadas · 0 problemas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "0dfebd6233",
+    "v": 0,
+    "r": "16 páginas de Zona Esparta revisadas · 0 problemas"
    }
   ],
   "esparta_cursos": [
@@ -1082,7 +1253,7 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "7ddf8e7725",
     "v": 1,
     "r": "0 opiniones reales válidas, 0 descartadas; no se publica ni se crea ninguna sin permiso"
@@ -1129,6 +1300,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "ace5ec8475",
+    "v": 1,
+    "r": "Zona Esparta publicada: 16 páginas ES/EN (12 nuevas o cambiadas), 0 opiniones reales mostradas, 3 cursos/guías en preparación"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "ace5ec8475",
     "v": 1,
@@ -1180,6 +1360,15 @@
     "h": "5cde581d35",
     "v": 1,
     "r": "FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "5cde581d35",
+    "v": 1,
+    "r": "FAQ verdaderas generadas para 23 fichas (se muestran en /p/ con datos estructurados FAQPage)"
    }
   ],
   "glosario_bolsa": [
@@ -1223,6 +1412,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "aa7ccc979f",
+    "v": 1,
+    "r": "Glosario bilingüe publicado: 34 términos por idioma"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.3,
     "a": 0,
     "h": "aa7ccc979f",
     "v": 1,
@@ -1294,6 +1492,15 @@
     "h": "ac8249f669",
     "v": 0,
     "r": "109 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "112a2d3806",
+    "v": 0,
+    "r": "113 páginas con hreflang · 0 destinos inexistentes · 0 sin recíproco"
    }
   ],
   "hubs_tematicos": [
@@ -1341,6 +1548,15 @@
     "h": "5d63c9f6fe",
     "v": 1,
     "r": "14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "5d63c9f6fe",
+    "v": 1,
+    "r": "14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos"
    }
   ],
   "instagram_carruseles": [
@@ -1366,7 +1582,7 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.3,
-    "a": 1,
+    "a": 0,
     "h": "ce64916c4a",
     "v": 1,
     "r": "2 carruseles propuestos desde artículos"
@@ -1437,6 +1653,15 @@
     "h": "c4d93295db",
     "v": 0,
     "r": "44 textos analizados · frase media 16.3 palabras · 0 demasiado densos (>26)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "b7019a78a6",
+    "v": 0,
+    "r": "48 textos analizados · frase media 16.4 palabras · 0 demasiado densos (>26)"
    }
   ],
   "linkedin_hilos": [
@@ -1533,6 +1758,15 @@
     "h": "7704963089",
     "v": 1,
     "r": "Feed con 17 artículos · campos que faltan: ninguno · políticas visibles: {'devoluciones': True, 'contacto': True, 'privacidad': True}"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7704963089",
+    "v": 1,
+    "r": "Feed con 17 artículos · campos que faltan: ninguno · políticas visibles: {'devoluciones': True, 'contacto': True, 'privacidad': True}"
    }
   ],
   "newsletter_semanal": [
@@ -1609,6 +1843,15 @@
     "h": "85552b58dd",
     "v": 0,
     "r": "3 obras de pago sin su edición pareja enlazada en el otro idioma (candidatas a traducir): 3 cursos/libros"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "85552b58dd",
+    "v": 0,
+    "r": "3 obras de pago sin su edición pareja enlazada en el otro idioma (candidatas a traducir): 3 cursos/libros"
    }
   ],
   "peso_paginas": [
@@ -1656,6 +1899,15 @@
     "h": "8a68e411eb",
     "v": 0,
     "r": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.6,
+    "a": 1,
+    "h": "8a68e411eb",
+    "v": 0,
+    "r": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: p/the-new-yoke-when-power-abandoned-the-people-spanish"
    }
   ],
   "pinterest_pines": [
@@ -1681,7 +1933,7 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.6,
-    "a": 1,
+    "a": 0,
     "h": "e7f4fc75c8",
     "v": 1,
     "r": "3 productos con pines propuestos (aprobación por «No publicar»)"
@@ -1728,6 +1980,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 1,
+    "h": "d49a1ad3c0",
+    "v": 1,
+    "r": "0 parejas ES/EN con precio distinto; informe en propuestas/precios_coherencia.md (ningún precio se modifica)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 1,
     "h": "d49a1ad3c0",
     "v": 1,
@@ -1828,6 +2089,15 @@
     "h": "a01109811f",
     "v": 1,
     "r": "Filtro de calidad activo (5 reglas) · 20 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "a01109811f",
+    "v": 1,
+    "r": "Filtro de calidad activo (5 reglas) · 20 piezas recientes revisadas · 0 marcadas · 5 archivos de logo disponibles"
    }
   ],
   "resenas_reales": [
@@ -1904,6 +2174,15 @@
     "h": "150da3fe28",
     "v": 0,
     "r": "198 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 58, 'FAQPage': 55, 'Article': 54, 'Product': 23, 'CollectionPage': 5, 'Defined"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "28e940b088",
+    "v": 0,
+    "r": "206 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 62, 'Article': 58, 'FAQPage': 55, 'Product': 23, 'CollectionPage': 5, 'Defined"
    }
   ],
   "secretos_pii": [
@@ -1947,6 +2226,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.6,
+    "a": 0,
+    "h": "f9599f8808",
+    "v": 0,
+    "r": "0 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 1.3,
     "a": 0,
     "h": "f9599f8808",
     "v": 0,
@@ -2027,6 +2315,15 @@
     "h": "feed18f26f",
     "v": 0,
     "r": "105 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "b0b5ce9e6c",
+    "v": 0,
+    "r": "109 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
    }
   ],
   "stripe_enlaces": [
@@ -2068,6 +2365,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ada450fe2b",
+    "v": 1,
+    "r": "17 productos de pago · 0 sin enlace válido de Stripe"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -2141,6 +2447,15 @@
     "h": "3d201f985b",
     "v": 0,
     "r": "109 páginas revisadas · 87 avisos de longitud/vacíos · 0 títulos duplicados"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "8b9f395002",
+    "v": 0,
+    "r": "113 páginas revisadas · 90 avisos de longitud/vacíos · 0 títulos duplicados"
    }
   ],
   "uptime_urls": [
@@ -2182,6 +2497,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.7,
+    "a": 0,
+    "h": "b12f65fb9c",
+    "v": 0,
+    "r": "7/7 direcciones responden 200"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0.7,
     "a": 0,
@@ -2246,6 +2570,15 @@
     "h": "e2cacb9ec2",
     "v": 0,
     "r": "Todas las páginas usan el ancho completo de la pantalla"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "e2cacb9ec2",
+    "v": 0,
+    "r": "Todas las páginas usan el ancho completo de la pantalla"
    }
   ],
   "auditoria_enlaces_afiliados": [
@@ -2280,6 +2613,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "8067b04e96",
+    "v": 0,
+    "r": "0 enlaces de afiliación revisados, todos con aviso"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "8067b04e96",
     "v": 0,
@@ -2333,6 +2675,15 @@
     "h": "fc09219ad0",
     "v": 0,
     "r": "Todos los artículos tienen migas de pan (0 páginas actualizadas hoy)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "fc09219ad0",
+    "v": 0,
+    "r": "Todos los artículos tienen migas de pan (0 páginas actualizadas hoy)"
    }
   ],
   "canonicales": [
@@ -2371,6 +2722,15 @@
     "h": "0a72fda23e",
     "v": 0,
     "r": "105 páginas con canonical correcto"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "af233fb9c5",
+    "v": 0,
+    "r": "109 páginas con canonical correcto"
    }
   ],
   "certificado_tls": [
@@ -2429,6 +2789,15 @@
     "h": "82506affc8",
     "v": 1,
     "r": "14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "82506affc8",
+    "v": 1,
+    "r": "14 puntos de fricción en el camino de compra (2 fichas de pago sin botón)"
    }
   ],
   "colaboraciones_micro": [
@@ -2462,6 +2831,15 @@
     "h": "8978350fbd",
     "v": 0,
     "r": "73 páginas sin duplicados internos"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "f6d128125c",
+    "v": 0,
+    "r": "85 páginas sin duplicados internos"
    }
   ],
   "contenido_mixto": [
@@ -2496,6 +2874,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "51bd27f8bf",
+    "v": 0,
+    "r": "Ningún recurso http:// en páginas https"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "51bd27f8bf",
     "v": 0,
@@ -2549,6 +2936,15 @@
     "h": "824da5069b",
     "v": 1,
     "r": "Llamada a la acción propia en 11 artículos ×2 idiomas · 2 páginas actualizadas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.6,
+    "a": 1,
+    "h": "a3a5327acc",
+    "v": 1,
+    "r": "Llamada a la acción propia en 13 artículos ×2 idiomas · 4 páginas actualizadas"
    }
   ],
   "cta_sobre_el_pliegue": [
@@ -2583,6 +2979,15 @@
     "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
+    "a": 1,
+    "h": "22c9615c8e",
+    "v": 1,
+    "r": "23 fichas con botón tarde y 0 sin botón"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
     "a": 1,
     "h": "22c9615c8e",
     "v": 1,
@@ -2625,6 +3030,15 @@
     "h": "acce02a296",
     "v": 0,
     "r": "145 archivos con fecha, ninguno viejo (31 sin campo de fecha)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "ba57614543",
+    "v": 0,
+    "r": "145 archivos con fecha, ninguno viejo (32 sin campo de fecha)"
    }
   ],
   "cuadro_mando_datos_tabla": [
@@ -2657,6 +3071,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0,
+    "a": 0,
+    "h": "d41d8cd98f",
+    "v": 0,
+    "r": ""
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0,
     "a": 0,
@@ -2701,6 +3124,15 @@
     "h": "ffff812706",
     "v": 1,
     "r": "5 de 21 descargas gratis comprobadas hoy, todas responden"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "ffff812706",
+    "v": 1,
+    "r": "5 de 21 descargas gratis comprobadas hoy, todas responden"
    }
   ],
   "ebook_distribuidores": [
@@ -2712,6 +3144,15 @@
     "h": "11472d8e8e",
     "v": 1,
     "r": "2 libros con metadatos para distribuidores (0 con IA)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.7,
+    "a": 1,
+    "h": "11472d8e8e",
+    "v": 1,
+    "r": "2 libros con metadatos para distribuidores (0 con IA)"
    }
   ],
   "email_entregabilidad_dns": [
@@ -2719,6 +3160,15 @@
     "f": "2026-12-10",
     "e": "aviso",
     "s": 0.4,
+    "a": 1,
+    "h": "7a2555f58c",
+    "v": 1,
+    "r": "2 ajustes de DNS de correo pendientes"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.3,
     "a": 1,
     "h": "7a2555f58c",
     "v": 1,
@@ -2783,6 +3233,15 @@
     "h": "cdf33f66aa",
     "v": 0,
     "r": "Todos los enlaces externos con pestaña nueva llevan noopener"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "cdf33f66aa",
+    "v": 0,
+    "r": "Todos los enlaces externos con pestaña nueva llevan noopener"
    }
   ],
   "feed_valores_validos": [
@@ -2815,6 +3274,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "9b9093ccd4",
+    "v": 1,
+    "r": "Valores del feed válidos para Meta, Pinterest y Google"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -2859,7 +3327,7 @@
     "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
-    "a": 2,
+    "a": 1,
     "h": "35296576c9",
     "v": 1,
     "r": "Horas de publicación de partida (aún sin datos propios medidos)"
@@ -2912,6 +3380,15 @@
     "h": "7288975da2",
     "v": 0,
     "r": "8 páginas con imágenes sin tamaño o sin lazy (ver detalle)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "7288975da2",
+    "v": 0,
+    "r": "8 páginas con imágenes sin tamaño o sin lazy (ver detalle)"
    }
   ],
   "indexnow_cobertura": [
@@ -2950,6 +3427,15 @@
     "h": "ef2279af86",
     "v": 1,
     "r": "100 % del sitemap avisado a IndexNow (105 de 105) · archivo de clave: sí"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "eed3d05920",
+    "v": 1,
+    "r": "100 % del sitemap avisado a IndexNow (109 de 109) · archivo de clave: sí"
    }
   ],
   "intencion_comercial": [
@@ -2995,6 +3481,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "38ea3edd3e",
+    "v": 1,
+    "r": "Cada clase de página tiene su tipo de dato estructurado"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
     "h": "38ea3edd3e",
     "v": 1,
@@ -3088,6 +3583,15 @@
     "h": "62b3deca9c",
     "v": 1,
     "r": "1 ejemplos mal localizados en páginas EN"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "62b3deca9c",
+    "v": 1,
+    "r": "1 ejemplos mal localizados en páginas EN"
    }
   ],
   "moderacion_comunidad": [
@@ -3096,6 +3600,15 @@
     "e": "aviso",
     "s": 0.0,
     "a": 1,
+    "h": "290ff201af",
+    "v": 1,
+    "r": "Reglas de comunidad preparadas; canal enlazado en la web: no"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.7,
+    "a": 2,
     "h": "290ff201af",
     "v": 1,
     "r": "Reglas de comunidad preparadas; canal enlazado en la web: no"
@@ -3151,6 +3664,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "f3c64a420c",
+    "v": 0,
+    "r": "Ninguna página importante tiene noindex"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -3226,6 +3748,15 @@
     "h": "7f91ab206a",
     "v": 1,
     "r": "3 páginas con etiquetas de compartir incompletas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "7f91ab206a",
+    "v": 1,
+    "r": "3 páginas con etiquetas de compartir incompletas"
    }
   ],
   "pagina_404_recupera": [
@@ -3258,6 +3789,15 @@
    },
    {
     "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "bf9b7e8b8b",
+    "v": 1,
+    "r": "Página 404 de la marca al día"
+   },
+   {
+    "f": "2026-12-15",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -3324,6 +3864,15 @@
     "h": "a1a0698e97",
     "v": 1,
     "r": "2 páginas huérfanas (nadie enlaza a ellas)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "a1a0698e97",
+    "v": 1,
+    "r": "2 páginas huérfanas (nadie enlaza a ellas)"
    }
   ],
   "paginas_long_tail": [
@@ -3332,6 +3881,15 @@
     "e": "ok",
     "s": 0.0,
     "a": 1,
+    "h": "edb287777a",
+    "v": 1,
+    "r": "2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.9,
+    "a": 2,
     "h": "edb287777a",
     "v": 1,
     "r": "2 borradores de página de cola larga (de 4 búsquedas sin página; 0 con IA)"
@@ -3369,6 +3927,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "9ba4e71a1e",
+    "v": 0,
+    "r": "16 pares ES/EN con contenido equilibrado"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "9ba4e71a1e",
     "v": 0,
@@ -3442,6 +4009,15 @@
     "h": "a738023945",
     "v": 1,
     "r": "Feed, catálogo y fichas coinciden en 17 artículos"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a738023945",
+    "v": 1,
+    "r": "Feed, catálogo y fichas coinciden en 17 artículos"
    }
   ],
   "preguntas_sin_respuesta": [
@@ -3496,6 +4072,15 @@
     "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
+    "a": 1,
+    "h": "3c22f2037b",
+    "v": 0,
+    "r": "2 páginas a más de 3 clics o fuera del alcance de la portada"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.1,
     "a": 1,
     "h": "3c22f2037b",
     "v": 0,
@@ -3559,6 +4144,15 @@
     "e": "ok",
     "s": 0.0,
     "a": 1,
+    "h": "40426e20f9",
+    "v": 1,
+    "r": "2 artículos convertidos en 5 piezas cada uno"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
     "h": "40426e20f9",
     "v": 1,
     "r": "2 artículos convertidos en 5 piezas cada uno"
@@ -3640,6 +4234,15 @@
     "h": "b4127f416a",
     "v": 1,
     "r": "«Sigue leyendo» calculado para 11 artículos ×2 idiomas · 9 páginas actualizadas"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "0c3d3bcdf4",
+    "v": 1,
+    "r": "«Sigue leyendo» calculado para 13 artículos ×2 idiomas · 13 páginas actualizadas"
    }
   ],
   "revision_claims_ia": [
@@ -3674,6 +4277,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "48af22bd6a",
+    "v": 0,
+    "r": "Ninguna propuesta contiene promesas ni cifras de clientes sin fuente"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "48af22bd6a",
     "v": 0,
@@ -3716,6 +4328,15 @@
     "h": "29fc0cf171",
     "v": 1,
     "r": "Feed RSS con 22 entradas actualizado"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "cffa1330b6",
+    "v": 1,
+    "r": "Feed RSS con 26 entradas actualizado"
    }
   ],
   "runtime_workflows": [
@@ -3754,6 +4375,15 @@
     "h": "5f1ebdb357",
     "v": 0,
     "r": "13.6 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Redes de Valmont (contenido diario a las 5.1, Web diaria y mant"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 1.1,
+    "a": 0,
+    "h": "448f77ebff",
+    "v": 0,
+    "r": "14.8 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Web diaria y mantenimiento (artículo del 5.3, Redes de Valmont "
    }
   ],
   "secuencia_reenganche": [
@@ -3818,6 +4448,15 @@
     "h": "e25ac57318",
     "v": 1,
     "r": "10 títulos del feed por mejorar"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 2,
+    "h": "e25ac57318",
+    "v": 1,
+    "r": "10 títulos del feed por mejorar"
    }
   ],
   "utm_enlaces": [
@@ -3863,6 +4502,15 @@
     "f": "2026-12-14",
     "e": "ok",
     "s": 0.2,
+    "a": 0,
+    "h": "d95e1db49b",
+    "v": 1,
+    "r": "PSI móvil: sin respuesta de la API hoy (cuota o red)"
+   },
+   {
+    "f": "2026-12-15",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "d95e1db49b",
     "v": 1,
