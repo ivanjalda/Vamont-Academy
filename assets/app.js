@@ -273,7 +273,25 @@
     return '<a class="back" href="#/">' + t("back") + '</a><article class="prod"><div class="gal">' + (gal || '<div class="ph big">V</div>') + '</div><div class="info">' +
       '<span class="flag">' + (p.kind === "course" ? "ES" : (p.lang || "es").toUpperCase()) + '</span><h1>' + esc(p.title) + '</h1>' +
       '<div class="price big">' + (p.price_usd > 0 ? money(p.price_usd) : t("get")) + '</div>' + act +
-      '<div class="body">' + (p.body || "") + '</div><p class="muted small">' + t("disc") + '</p></div></article>' + promo();
+      '<div class="body">' + (p.body || "") + '</div>' + nextStep(p) + '<p class="muted small">' + t("disc") + '</p></div></article>' + promo();
+  }
+  /* «Tu siguiente paso»: el mismo camino de 3 libros de «Empieza aquí» (portada), en cada ficha del camino.
+     Solo enlaza a fichas que ya existen, con su precio real del catálogo. */
+  var CAMINO = {
+    en: ["the-abcs-of-the-digital-stock-market-english-version", "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version", "complete-trading-guide-english-version-digital"],
+    es: ["el-abc-de-la-bolsa", "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version", "complete-trading-guide-spanish-version"]
+  };
+  function nextStep(p) {
+    var ed = CAMINO.en.indexOf(p.id) >= 0 ? "en" : (CAMINO.es.indexOf(p.id) >= 0 ? "es" : null);
+    if (!ed) return "";
+    var i = CAMINO[ed].indexOf(p.id), last = i === CAMINO[ed].length - 1, q = byId(CAMINO[ed][last ? 0 : i + 1]);
+    if (!q || !(q.price_usd > 0)) return "";
+    var en = L === "en";
+    var lab = (en ? "Step " : "Paso ") + (i + 1) + (en ? " of 3 in the Valmont method" : " de 3 del método Valmont");
+    var hd = last ? (en ? "New to the stock market? Start with step 1" : "¿Empiezas de cero? Empieza por el paso 1") : (en ? "Your next step" : "Tu siguiente paso");
+    var img = q.images && q.images[0] ? '<img loading="lazy" src="' + esc(q.images[0]) + '" alt="">' : "";
+    return '<aside class="next-step"><span class="ns-l">' + lab + '</span><b class="ns-h">' + hd + '</b>' +
+      '<a class="ns-c" href="#/p/' + esc(q.id) + '">' + img + '<span><span class="ns-t">' + esc(q.title) + '</span><span class="ns-p">' + money(q.price_usd) + ' · ' + (en ? "View →" : "Ver →") + '</span></span></a></aside>';
   }
   function legal(k) {
     var c = 'Valmont &amp; Co. — Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com';

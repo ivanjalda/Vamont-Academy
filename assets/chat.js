@@ -137,8 +137,8 @@
     css();
     var b = document.createElement("button"); b.id = "vm-chat-b"; b.type = "button"; b.innerHTML = "💬<span class=\"vmt\"> " + TX[lang()].open + "</span>"; b.setAttribute("aria-label", TX[lang()].open);
     $box = document.createElement("div"); $box.id = "vm-chat"; $box.setAttribute("role", "dialog");
-    $box.innerHTML = '<header><img src="/assets/brand/vc-seal-96.png" alt="V&amp;C"><b></b><button type="button" aria-label="Cerrar" data-vm-close="1">×</button></header><div id="vm-log"></div>' +
-      '<form id="vm-f"><input id="vm-in" autocomplete="off" maxlength="300"><button id="vm-send" type="submit" aria-label="Enviar">Enviar</button></form>';
+    $box.innerHTML = '<header><img src="/assets/brand/vc-seal-96.png" alt="V&amp;C"><b></b><button type="button" aria-label="' + (lang() === "en" ? "Close" : "Cerrar") + '" data-vm-close="1">×</button></header><div id="vm-log"></div>' +
+      '<form id="vm-f"><input id="vm-in" autocomplete="off" maxlength="300" aria-label="' + TX[lang()].ph + '"><button id="vm-send" type="submit">' + TX[lang()].send + '</button></form>';
     document.body.appendChild(b); document.body.appendChild($box);
     $log = document.getElementById("vm-log");
     b.addEventListener("click", function () { $box.classList.toggle("on"); if (!started || $box.getAttribute("data-l") !== lang()) { $box.setAttribute("data-l", lang()); start(); } });
