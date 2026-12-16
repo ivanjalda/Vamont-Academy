@@ -30,7 +30,7 @@ from common import NOW, TODAY, env, load_json, notify, save_json, gemini_models 
 
 FILE = "plataformas.json"
 TYPES = ("marketplace de cursos", "ebooks", "afiliados", "directorio", "red social", "buscador de compras", "tienda digital")
-MODELS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-1.5-flash")
+MODELS = ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-latest")  # solo referencia: se usa gemini_models()
 
 
 def log(m):

@@ -132,7 +132,8 @@ def notify(text):
 
 
 _GEMINI_CACHE = {}
-GEMINI_FALLBACK = ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.5-flash")
+# Respaldo comprobado en la documentación de Google (16/12/2026). GEMINI_MODELS (separados por comas) va siempre primero.
+GEMINI_FALLBACK = ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest")
 
 
 def gemini_models(key):
@@ -158,7 +159,8 @@ def gemini_models(key):
     def rank(n):
         v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
         return (-(float(v.group(1)) if v else 0), "preview" in n, "lite" in n, len(n))
-    models = sorted(set(found), key=rank)[:6]
+    models = [m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+    models += [m for m in sorted(set(found), key=rank)[:6] if m not in models]
     for f in GEMINI_FALLBACK:
         if f not in models:
             models.append(f)
