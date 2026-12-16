@@ -281,10 +281,14 @@ footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;paddi
 
 PAGE_TXT = {
     "es": {"buy": "Comprar", "free": "Descargar gratis", "soon": "Muy pronto", "see": "Ver en la academia",
-           "instant": "Descarga inmediata · Pago seguro con Stripe", "home": "Academia", "lib": "Biblioteca gratis", "arts": "Artículos",
+           "instant": "Descarga inmediata · Pago seguro con Stripe", "home": "Academia",
+           "refund": "¿El archivo no funciona o no te llega? Escríbenos en 14 días y lo solucionamos o te devolvemos el dinero.",
+           "refund_l": "Política de devoluciones", "refund_u": "/legal/#refunds", "lib": "Biblioteca gratis", "arts": "Artículos",
            "disc": "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida."},
     "en": {"buy": "Buy", "free": "Free download", "soon": "Coming soon", "see": "View in the academy",
-           "instant": "Instant download · Secure payment with Stripe", "home": "Academy", "lib": "Free library", "arts": "Articles",
+           "instant": "Instant download · Secure payment with Stripe", "home": "Academy",
+           "refund": "File not working or didn't arrive? Contact us within 14 days and we'll fix it or refund you.",
+           "refund_l": "Refund policy", "refund_u": "/legal/en/#refunds", "lib": "Free library", "arts": "Articles",
            "disc": "Educational content. Not personalised financial advice. Investing involves risk of loss."},
 }
 
@@ -353,6 +357,8 @@ def page_html(p):
     act += f'<a class="btn ghost" href="{acad}">{tx["see"]} →</a>'
     if paid:
         act += f'<p class="muted">{tx["instant"]}</p>'
+        if p.get("pay_url"):  # política real de /legal/ junto al botón de compra (motor checkout_friccion)
+            act += f'<p class="muted refund">{tx["refund"]} <a href="{tx["refund_u"]}">{tx["refund_l"]} →</a></p>'
     price = ""
     if p.get("price_usd", 0) > 0:
         old = f"<s>${p['compare_usd']:.2f}</s>" if p.get("compare_usd") else ""
