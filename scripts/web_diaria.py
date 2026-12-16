@@ -158,6 +158,25 @@ def words(text):
     return len(re.findall(r"\w+", text))
 
 
+def _usd(t):
+    """En inglés (público de EE. UU.) los ejemplos inventados van en dólares, no en euros."""
+    t = re.sub(r"€\s?(\d)", r"$\1", t)
+    t = re.sub(r"(\d[\d,.]*)\s?€", r"$\1", t)
+    t = re.sub(r"\bEuros\b", "Dollars", t)
+    # solo el plural de importes («ten euros»); «euro» suelto (zona euro, BCE) se deja tal cual
+    return re.sub(r"\beuros\b", "dollars", t)
+
+
+def en_dolares(v):
+    for k in ("title", "summary", "takeaway"):
+        v[k] = _usd(v.get(k) or "")
+    for s in v.get("sections") or []:
+        s["heading"] = _usd(s.get("heading") or "")
+        s["paragraphs"] = [_usd(x) for x in s.get("paragraphs") or []]
+        s["bullets"] = [_usd(x) for x in s.get("bullets") or []]
+    return v
+
+
 def check_lang(d):
     """Comprueba y limpia una versión (es o en). Devuelve dict limpio o lanza ValueError."""
     if not isinstance(d, dict):
@@ -217,6 +236,7 @@ Reglas obligatorias:
 - PROHIBIDO: predecir precios o mercados, recomendar comprar o vender valores concretos, prometer rentabilidades,
   dar asesoramiento financiero personal, citar noticias o datos de actualidad.
 - Español de España claro y cercano; inglés natural (no traducción literal palabra por palabra).
+- En la versión inglesa (público de EE. UU.) los ejemplos de dinero van en dólares (dollars, $), nunca en euros.
 - Cada versión entre 380 y 520 palabras, con 3 o 4 secciones con subtítulo.
 - Títulos atractivos de menos de 80 caracteres, distintos de estos ya publicados: {prev or "ninguno"}.
 - Sin markdown, sin HTML, sin emojis.
@@ -229,7 +249,7 @@ Responde SOLO con este JSON exacto:
     data, why = gemini_json(prompt)
     if data is None:
         raise RuntimeError(why)
-    es, en = check_lang(data.get("es")), check_lang(data.get("en"))
+    es, en = check_lang(data.get("es")), en_dolares(check_lang(data.get("en")))
     base = slug(es["title"])[:70].strip("-") or f"articulo-{TODAY}"
     taken = {a["slug"] for a in arts}
     s, n = base, 2

@@ -86,6 +86,7 @@ def _page(lang):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="{lang}" href="{url}"><link rel="alternate" hreflang="{other}" href="{SITE}/{t['other']}/">
 <link rel="icon" type="image/png" href="/assets/brand/vc-seal-96.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Valmont &amp; Co."><meta property="og:title" content="{t['title']} · Valmont &amp; Co."><meta property="og:description" content="{t['desc']}"><meta property="og:image" content="{SITE}/assets/og.jpg"><meta property="og:url" content="{url}"><meta property="og:locale" content="{'en_US' if lang == 'en' else 'es_ES'}"><meta name="twitter:card" content="summary_large_image">
 <style>{CSS}</style></head><body>
 <header><a class="brand" href="/{'?lang=en' if lang == 'en' else ''}"><img src="/assets/brand/vc-seal-96.png" alt="Valmont &amp; Co."><span>Valmont &amp; Co.</span></a>
 <nav><a href="/{'?lang=en' if lang == 'en' else ''}">{t['home']}</a><a href="/{t['other']}/" hreflang="{other}">{t['other_t']}</a></nav></header>

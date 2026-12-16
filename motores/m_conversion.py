@@ -121,8 +121,12 @@ def cta_sobre_el_pliegue(ctx):
         if not m:
             sin.append(p["id"][:40])
             continue
-        if m.start() / max(1, len(h)) > 0.40:
-            tarde.append("%s (%.0f %%)" % (p["id"][:40], 100 * m.start() / len(h)))
+        # se mide desde <body>: el CSS de <head> no lo ve el cliente y antes daba falsos avisos
+        b = h.find("<body")
+        b = b if 0 <= b < m.start() else 0
+        pos = (m.start() - b) / max(1, len(h) - b)
+        if pos > 0.40:
+            tarde.append("%s (%.0f %%)" % (p["id"][:40], 100 * pos))
     prob = tarde + sin
     return {"estado": "ok" if not prob else "aviso", "resumen": "%d fichas con botón tarde y %d sin botón" % (len(tarde), len(sin)),
             "acciones": ["Subir el botón en " + prob[0]] if prob else [], "detalle": prob}
