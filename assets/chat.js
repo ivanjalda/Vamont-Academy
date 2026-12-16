@@ -158,7 +158,7 @@
       e.preventDefault(); var i = document.getElementById("vm-in"), v = i.value.trim(); if (!v) return;
       add(esc(v), true); i.value = ""; answer(v);
     });
-    new MutationObserver(function () { b.innerHTML = "💬<span class=\"vmt\"> " + TX[lang()].open + "</span>"; b.setAttribute("aria-label", TX[lang()].open); if (started && $box.getAttribute("data-l") !== lang()) { $box.setAttribute("data-l", lang()); start(); } })
+    new MutationObserver(function () { b.innerHTML = "💬<span class=\"vmt\"> " + TX[lang()].open + "</span>"; b.setAttribute("aria-label", TX[lang()].open); var sd = document.getElementById("vm-send"), vi = document.getElementById("vm-in"), cl = $box.querySelector("[data-vm-close]"); if (sd) sd.textContent = TX[lang()].send; if (vi) { vi.setAttribute("aria-label", TX[lang()].ph); vi.setAttribute("placeholder", TX[lang()].ph); } if (cl) cl.setAttribute("aria-label", lang() === "en" ? "Close" : "Cerrar"); if (started && $box.getAttribute("data-l") !== lang()) { $box.setAttribute("data-l", lang()); start(); } })
       .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
     fetch("/data/catalog.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (c) { CAT = (c && c.products) || []; }).catch(function () {});
   }

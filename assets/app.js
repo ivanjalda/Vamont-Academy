@@ -334,6 +334,18 @@
     $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="' + (L === "en" ? "/legal/en/#" : "/legal/#") + k + '">' + t(k) + '</a>'; }).join(" · ") +
       '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p><a href="https://www.instagram.com/valmont.investments/" target="_blank" rel="noopener">Instagram @valmont.investments</a> · <a href="https://www.tiktok.com/@elmetodovalmont" target="_blank" rel="noopener">TikTok @elmetodovalmont</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
     document.documentElement.lang = L;
+    (function pageMeta() {  // pestaña y descripción en el idioma del visitante y con el nombre de lo que está viendo
+      var home = L === "en" ? "Valmont & Co. — Stock market & investing academy" : "Valmont & Co. — Academia de bolsa e inversión";
+      var desc = L === "en" ? "Digital books, illustrated guides and video courses on the stock market, in English and Spanish. Free excerpts before you buy, secure payment with Stripe and instant download."
+        : "Libros digitales, guías ilustradas y cursos en vídeo sobre bolsa e inversión, en español e inglés. Fragmentos gratis antes de comprar, pago seguro con Stripe y descarga inmediata.";
+      var h1 = h === "#/" ? null : (document.querySelector("#app h1") || document.querySelector("#app h2"));
+      var name = h1 ? String(h1.textContent || "").replace(/\s+/g, " ").trim() : "";
+      if (name.length > 70) name = name.replace(/\s*\([^()]*\)$/, "");
+      document.title = name ? name.slice(0, 90) + " · Valmont & Co." : home;
+      var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", desc);
+      var ot = document.querySelector('meta[property="og:title"]'); if (ot) ot.setAttribute("content", document.title);
+      var od = document.querySelector('meta[property="og:description"]'); if (od) od.setAttribute("content", desc);
+    })();
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });
     window.scrollTo(0, 0);
   }
