@@ -1,14 +1,14 @@
 # Fichas para marketplaces (borradores)
 
-> borrador de marketplace · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> borrador de marketplace · Equipo Bóveda · Valmont & Co. · generado el 2026-12-16
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Gumroad
 _(redacción: plantilla con datos reales)_
 
 **Plataforma:** Gumroad (página corta, portada cuadrada, enlace de descarga)
-**Título:** La Puerta Valmont: Guía para empezar en la bolsa (edición en español)
-**Descripción:** Tu umbral hacia la soberanía financiera El camino hacia la libertad financiera comienza con una base inquebrantable. "The Valmont Gateway" es la guía definitiva diseñada por Ivan J. Valmont para desmitificar el complejo mundo de las inversiones y otorgarte las llaves del mercado global. Esta no es una guía "básica" común; es un mapa estratégico creado para transformar tu curiosidad en una ventaja competitiva real. Bajo la filosofía Valmont & Co. , eliminamos la jerga innecesaria para ofrecer
+**Título:** The Valmont Initiative: Global Stock Market Fundamentals (English Edition)
+**Descripción:** The beginner's map to the stock market, without jargon. How the stock market works and who takes part. Stocks, bonds, funds and ETFs explained simply. The basic risks and how to manage them. The steps to open your first account and start investing. Digital guide in English. Instant download after secure payment with
 **Imagen:** portada con logo de Valmont & Co.
 **Precio:** a decidir por el dueño (propuesta en bundles_precios).
 
@@ -16,7 +16,7 @@ _(redacción: plantilla con datos reales)_
 _(redacción: plantilla con datos reales)_
 
 **Plataforma:** Skillshare (proyecto de clase y duración)
-**Título:** La Puerta Valmont: Guía para empezar en la bolsa (edición en español)
-**Descripción:** Tu umbral hacia la soberanía financiera El camino hacia la libertad financiera comienza con una base inquebrantable. "The Valmont Gateway" es la guía definitiva diseñada por Ivan J. Valmont para desmitificar el complejo mundo de las inversiones y otorgarte las llaves del mercado global. Esta no es una guía "básica" común; es un mapa estratégico creado para transformar tu curiosidad en una ventaja competitiva real. Bajo la filosofía Valmont & Co. , eliminamos la jerga innecesaria para ofrecer
+**Título:** The Valmont Initiative: Global Stock Market Fundamentals (English Edition)
+**Descripción:** The beginner's map to the stock market, without jargon. How the stock market works and who takes part. Stocks, bonds, funds and ETFs explained simply. The basic risks and how to manage them. The steps to open your first account and start investing. Digital guide in English. Instant download after secure payment with
 **Imagen:** portada con logo de Valmont & Co.
 **Precio:** a decidir por el dueño (propuesta en bundles_precios).

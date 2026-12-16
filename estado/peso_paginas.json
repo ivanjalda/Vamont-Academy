@@ -15,16 +15,16 @@
     "p/real-estate-courses-on-the-stock-market-in-spanish/index.html"
    ],
    [
+    15,
+    "articulos/index.html"
+   ],
+   [
     14,
     "p/trading-course-in-spanish/index.html"
    ],
    [
     14,
     "p/subscription-of-a-group-of-shares-on-the-stock-exchange/index.html"
-   ],
-   [
-    14,
-    "p/protect-yourself-against-inflation-spanish-version/index.html"
    ]
   ],
   "grandes": [
@@ -70,10 +70,10 @@
    ]
   ]
  },
- "segundos": 0.6,
+ "segundos": 0.3,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

@@ -1,16 +1,16 @@
 {
- "resumen": "Llamada a la acción propia en 13 artículos ×2 idiomas · 4 páginas actualizadas",
+ "resumen": "Llamada a la acción propia en 14 artículos ×2 idiomas · 0 páginas actualizadas",
  "metricas": {
-  "paginas_actualizadas": 4
+  "paginas_actualizadas": 0
  },
  "acciones": [
   "Medir clics con utm_medium=cta en la analítica propia"
  ],
  "estado": "ok",
- "segundos": 0.6,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Jefe de Ventas Directas",
  "motor": "cta_articulo_producto",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefe de Ventas Directas"
 }

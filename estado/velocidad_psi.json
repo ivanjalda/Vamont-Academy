@@ -4,11 +4,11 @@
  "acciones": [],
  "detalle": [
   {
-   "url": "https://valmontco.com/temas/",
+   "url": "https://valmontco.com/articulos/",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "url": "https://valmontco.com/glosario/",
+   "url": "https://valmontco.com/p/trading-course-in-spanish/",
    "error": "HTTP Error 429: Too Many Requests"
   }
  ],
@@ -19,6 +19,6 @@
  "ventas": true,
  "rol": "Ingeniería Web",
  "motor": "velocidad_psi",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }
