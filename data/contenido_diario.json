@@ -445,26 +445,19 @@
       "slot": "2026-12-16-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-16-20",
       "slot": "2026-12-16-20",
       "kind": "leccion",
-      "caption": "Horizonte temporal · ¿Para cuándo es ese dinero?\nLo que necesitas en un año no va a bolsa. Lo que no tocarás en diez, sí. Define el plazo antes que el producto.\n\nEN · When do you need that money?: What you need within a year doesn't go into stocks. What you won't touch for ten years can. Set the horizon before the product.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797454732.8546882,
-      "key": "leccion:21",
       "summary": "Lección del día: Horizonte temporal",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-16-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-16-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 84,
-      "publish_at": 1797461939.034595
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
