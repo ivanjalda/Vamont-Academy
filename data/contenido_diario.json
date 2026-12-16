@@ -410,26 +410,19 @@
       "slot": "2026-12-15-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-15-20",
       "slot": "2026-12-15-20",
       "kind": "leccion",
-      "caption": "Margen de seguridad · Compra por debajo de lo que vale\nGraham enseñó a comprar solo cuando el precio está claramente por debajo del valor del negocio. Ese margen te protege de tus propios errores.\n\nEN · Buy below what it's worth: Graham taught us to buy only when the price is clearly below the value of the business. That margin protects you from your own mistakes.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797393365.7017553,
-      "key": "leccion:0",
       "summary": "Lección del día: Margen de seguridad",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-15-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-15-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 78,
-      "publish_at": 1797400572.1188173
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
