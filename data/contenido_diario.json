@@ -26,7 +26,8 @@
     "2026-12-13-20",
     "2026-12-14-13",
     "2026-12-15-13",
-    "2026-12-15-20"
+    "2026-12-15-20",
+    "2026-12-16-13"
   ],
   "lessons": [
     13,
@@ -72,7 +73,9 @@
     "real-estate-courses-on-the-stock-market-in-spanish",
     "complete-trading-guide-spanish-version",
     "trading-course-in-spanish",
-    "guide-to-real-estate-on-the-stock-market"
+    "guide-to-real-estate-on-the-stock-market",
+    "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
+    "real-estate-guide-to-the-stock-market-english-version-digital"
   ],
   "log": [
     {
@@ -420,9 +423,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-16-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-16-13",
+      "slot": "2026-12-16-13",
+      "kind": "video",
+      "caption": "Más allá del ABC: Estrategias avanzadas para multiplicar tu capital (edición en español) · Valmont Equity Estate: Real Estate Investing Through the Stock Market (English Edition)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797435459.7740254,
+      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version+real-estate-guide-to-the-stock-market-english-version-digital",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-16-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 81,
+      "publish_at": 1797442666.0311494
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -519,6 +543,12 @@
       "ts": 1797393369.9281738,
       "key": "leccion:0",
       "hash": "4bc48fb14c620e1c"
+    },
+    {
+      "id": "2026-12-16-13",
+      "ts": 1797435463.5030534,
+      "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version+real-estate-guide-to-the-stock-market-english-version-digital",
+      "hash": "410f26cd25331708"
     }
   ]
 }
