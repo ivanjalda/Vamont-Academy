@@ -1,13 +1,13 @@
 {
  "motor": "aprendizaje",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "145 unidades vigiladas (131 motores + 14 workflows) · 75 puntuadas · 70 nuevas sin datos suficientes · puntuación media 85 · 10 % peor: alt_imagenes, cambios_catalogo, catalogo_salud, cobertura_legal, disclaimers, esparta_calidad",
+ "resumen": "146 unidades vigiladas (131 motores + 15 workflows) · 75 puntuadas · 71 nuevas sin datos suficientes · puntuación media 85 · 10 % peor: alt_imagenes, cambios_catalogo, catalogo_salud, cobertura_legal, disclaimers, esparta_calidad",
  "estado": "ok",
- "unidades": 145,
+ "unidades": 146,
  "evaluadas": 75,
  "nuevas": [
   "afiliados_socios",
@@ -78,6 +78,7 @@
   "verificaciones_buscadores",
   "webinar_gratis_plan",
   "youtube_guiones",
+  "c16-seo-diario.yml",
   "prediccion-semanal.yml",
   "subtitulos.yml"
  ],
@@ -86,10 +87,10 @@
   {
    "id": "alt_imagenes",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -97,10 +98,10 @@
   {
    "id": "cambios_catalogo",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -108,10 +109,10 @@
   {
    "id": "catalogo_salud",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -119,10 +120,10 @@
   {
    "id": "cobertura_legal",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -130,10 +131,10 @@
   {
    "id": "disclaimers",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -141,10 +142,10 @@
   {
    "id": "esparta_calidad",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -152,10 +153,10 @@
   {
    "id": "secretos_pii",
    "tipo": "motor",
-   "n": 6,
-   "score": 70,
+   "n": 7,
+   "score": 69,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -171,15 +172,15 @@
    "valor": 0.5,
    "nivel": "medio",
    "nombre": "Web diaria y mantenimiento (artículo del día, destacado, revisión y plataformas)",
-   "minutos_medios": 1.5
+   "minutos_medios": 1.4
   },
   {
    "id": "asistente-telegram.yml",
    "tipo": "workflow",
-   "n": 29,
+   "n": 30,
    "score": 65,
-   "fiab": 0.59,
-   "prod": 0.8,
+   "fiab": 0.63,
+   "prod": 0.71,
    "efic": 1.0,
    "valor": 0.0,
    "nivel": "medio",
@@ -191,7 +192,7 @@
   {
    "id": "checkout_friccion",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -202,7 +203,7 @@
   {
    "id": "cta_articulo_producto",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -213,7 +214,7 @@
   {
    "id": "cta_sobre_el_pliegue",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -224,7 +225,7 @@
   {
    "id": "indexnow_cobertura",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -235,7 +236,7 @@
   {
    "id": "localizacion_ejemplos",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -246,7 +247,7 @@
   {
    "id": "merchant_listo",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -257,7 +258,7 @@
   {
    "id": "opengraph_twitter",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -268,7 +269,7 @@
   {
    "id": "paginas_huerfanas",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -279,7 +280,7 @@
   {
    "id": "precios_coherencia",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -290,7 +291,7 @@
   {
    "id": "relacionados_articulo",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -301,7 +302,7 @@
   {
    "id": "rss_articulos",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -312,7 +313,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 9,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -351,10 +352,10 @@
   {
    "id": "reunion-semanal.yml",
    "tipo": "workflow",
-   "n": 14,
-   "score": 98,
+   "n": 15,
+   "score": 96,
    "fiab": 1.0,
-   "prod": 0.92,
+   "prod": 0.86,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto",
@@ -364,7 +365,7 @@
   {
    "id": "accesibilidad",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -375,7 +376,7 @@
   {
    "id": "articulos_frescura",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -386,7 +387,7 @@
   {
    "id": "articulos_pares",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -397,7 +398,7 @@
   {
    "id": "canonicales",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -408,7 +409,7 @@
   {
    "id": "claims_cumplimiento",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -419,7 +420,7 @@
   {
    "id": "contenido_delgado",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -430,7 +431,7 @@
   {
    "id": "cro_paginas",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -441,7 +442,7 @@
   {
    "id": "email_marca",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -452,7 +453,7 @@
   {
    "id": "encabezados",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -463,7 +464,7 @@
   {
    "id": "enlaces_rotos",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -474,7 +475,7 @@
   {
    "id": "hreflang_pares",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -485,7 +486,7 @@
   {
    "id": "imagenes_lazy_dims",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -496,7 +497,7 @@
   {
    "id": "legibilidad",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -507,7 +508,7 @@
   {
    "id": "pares_idioma",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -518,7 +519,7 @@
   {
    "id": "peso_paginas",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -529,7 +530,7 @@
   {
    "id": "profundidad_clics",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -540,7 +541,7 @@
   {
    "id": "runtime_workflows",
    "tipo": "motor",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -551,7 +552,7 @@
   {
    "id": "schema_json",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -562,7 +563,7 @@
   {
    "id": "sitemap_cobertura",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -573,7 +574,7 @@
   {
    "id": "titulos_meta",
    "tipo": "motor",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -584,7 +585,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -597,7 +598,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 15,
+   "n": 16,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -608,9 +609,22 @@
    "minutos_medios": 0.3
   },
   {
+   "id": "suscriptores.yml",
+   "tipo": "workflow",
+   "n": 9,
+   "score": 95,
+   "fiab": 0.89,
+   "prod": 1.0,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
+   "minutos_medios": 0.2
+  },
+  {
    "id": "viralidad.yml",
    "tipo": "workflow",
-   "n": 7,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -621,25 +635,12 @@
    "minutos_medios": 0.3
   },
   {
-   "id": "suscriptores.yml",
-   "tipo": "workflow",
-   "n": 8,
-   "score": 94,
-   "fiab": 0.88,
-   "prod": 1.0,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto",
-   "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
-   "minutos_medios": 0.2
-  },
-  {
    "id": "breadcrumbs_articulos",
    "tipo": "motor",
-   "n": 5,
-   "score": 83,
+   "n": 6,
+   "score": 85,
    "fiab": 1.0,
-   "prod": 0.6,
+   "prod": 0.67,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "alto"
@@ -647,142 +648,10 @@
   {
    "id": "esparta_web",
    "tipo": "motor",
-   "n": 6,
-   "score": 80,
+   "n": 7,
+   "score": 79,
    "fiab": 1.0,
-   "prod": 0.33,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "redes_calidad",
-   "tipo": "motor",
-   "n": 6,
-   "score": 80,
-   "fiab": 1.0,
-   "prod": 0.33,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "cuadro_mando_datos",
-   "tipo": "motor",
-   "n": 5,
-   "score": 77,
-   "fiab": 1.0,
-   "prod": 0.4,
-   "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "alto"
-  },
-  {
-   "id": "descargas_gratis_vivas",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "feed_valores_validos",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "jsonld_cobertura",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "pagina_404_recupera",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "precio_feed_vs_ficha",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "velocidad_psi",
-   "tipo": "motor",
-   "n": 5,
-   "score": 76,
-   "fiab": 1.0,
-   "prod": 0.2,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "actions_salud",
-   "tipo": "motor",
-   "n": 6,
-   "score": 75,
-   "fiab": 1.0,
-   "prod": 0.33,
-   "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "alto"
-  },
-  {
-   "id": "enlaces_internos",
-   "tipo": "motor",
-   "n": 6,
-   "score": 75,
-   "fiab": 1.0,
-   "prod": 0.17,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "faq_productos",
-   "tipo": "motor",
-   "n": 6,
-   "score": 75,
-   "fiab": 1.0,
-   "prod": 0.17,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto"
-  },
-  {
-   "id": "glosario_bolsa",
-   "tipo": "motor",
-   "n": 6,
-   "score": 75,
-   "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.29,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
@@ -790,6 +659,39 @@
   {
    "id": "hubs_tematicos",
    "tipo": "motor",
+   "n": 7,
+   "score": 79,
+   "fiab": 1.0,
+   "prod": 0.29,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "redes_calidad",
+   "tipo": "motor",
+   "n": 7,
+   "score": 79,
+   "fiab": 1.0,
+   "prod": 0.29,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "cuadro_mando_datos",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.33,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "alto"
+  },
+  {
+   "id": "descargas_gratis_vivas",
+   "tipo": "motor",
    "n": 6,
    "score": 75,
    "fiab": 1.0,
@@ -797,25 +699,124 @@
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
+  },
+  {
+   "id": "feed_valores_validos",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.17,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "jsonld_cobertura",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.17,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "pagina_404_recupera",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.17,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "precio_feed_vs_ficha",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.17,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "velocidad_psi",
+   "tipo": "motor",
+   "n": 6,
+   "score": 75,
+   "fiab": 1.0,
+   "prod": 0.17,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "alto"
+  },
+  {
+   "id": "actions_salud",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.29,
+   "efic": 1.0,
+   "valor": 0.5,
+   "nivel": "medio"
+  },
+  {
+   "id": "enlaces_internos",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "faq_productos",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "glosario_bolsa",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
   },
   {
    "id": "stripe_enlaces",
    "tipo": "motor",
-   "n": 6,
-   "score": 75,
+   "n": 7,
+   "score": 74,
    "fiab": 1.0,
-   "prod": 0.17,
+   "prod": 0.14,
    "efic": 1.0,
    "valor": 1.0,
-   "nivel": "alto"
+   "nivel": "medio"
   },
   {
    "id": "ancho_pantalla_completa",
    "tipo": "motor",
-   "n": 5,
-   "score": 71,
+   "n": 6,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 0.2,
+   "prod": 0.17,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -823,10 +824,10 @@
   {
    "id": "auditoria_enlaces_afiliados",
    "tipo": "motor",
-   "n": 5,
-   "score": 71,
+   "n": 6,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 0.2,
+   "prod": 0.17,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -834,10 +835,10 @@
   {
    "id": "contenido_mixto",
    "tipo": "motor",
-   "n": 5,
-   "score": 71,
+   "n": 6,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 0.2,
+   "prod": 0.17,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -845,10 +846,10 @@
   {
    "id": "cuadro_mando_datos_tabla",
    "tipo": "motor",
-   "n": 5,
-   "score": 71,
+   "n": 6,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 0.2,
+   "prod": 0.17,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
@@ -856,10 +857,10 @@
   {
    "id": "enlaces_rel_externos",
    "tipo": "motor",
-   "n": 5,
-   "score": 71,
+   "n": 6,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 0.2,
+   "prod": 0.17,
    "efic": 1.0,
    "valor": 0.5,
    "nivel": "medio"
