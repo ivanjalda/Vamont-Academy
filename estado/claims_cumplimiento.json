@@ -33,7 +33,7 @@
  "dueno": [
   "Revisar y retirar frases con promesas de rentabilidad en: articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html, articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html, data/articulos.json"
  ],
- "segundos": 0.7,
+ "segundos": 0.3,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "claims_cumplimiento",

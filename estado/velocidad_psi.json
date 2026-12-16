@@ -15,7 +15,7 @@
  "dueno": [
   "Crear una clave gratuita de PageSpeed Insights (Google Cloud) y guardarla como secreto PSI_API_KEY: sin ella Google limita las medidas"
  ],
- "segundos": 0.1,
+ "segundos": 0.4,
  "ventas": true,
  "rol": "Ingeniería Web",
  "motor": "velocidad_psi",

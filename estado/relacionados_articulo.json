@@ -1,10 +1,10 @@
 {
- "resumen": "«Sigue leyendo» calculado para 14 artículos ×2 idiomas · 3 páginas actualizadas",
+ "resumen": "«Sigue leyendo» calculado para 14 artículos ×2 idiomas · 0 páginas actualizadas",
  "metricas": {
-  "paginas_actualizadas": 3
+  "paginas_actualizadas": 0
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "relacionados_articulo",

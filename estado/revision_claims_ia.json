@@ -3,7 +3,7 @@
  "resumen": "Ninguna propuesta contiene promesas ni cifras de clientes sin fuente",
  "acciones": [],
  "detalle": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "revision_claims_ia",

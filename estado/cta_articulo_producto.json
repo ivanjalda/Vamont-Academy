@@ -7,7 +7,7 @@
   "Medir clics con utm_medium=cta en la analítica propia"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.3,
  "ventas": true,
  "rol": "Jefe de Ventas Directas",
  "motor": "cta_articulo_producto",

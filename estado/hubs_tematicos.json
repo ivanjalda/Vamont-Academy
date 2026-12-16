@@ -1,10 +1,10 @@
 {
- "resumen": "14 hubs temáticos ES/EN publicados (2 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos",
+ "resumen": "14 hubs temáticos ES/EN publicados (0 páginas nuevas o cambiadas); cada uno con FAQ, datos estructurados y enlaces a productos",
  "metricas": {
   "paginas": 14
  },
  "estado": "ok",
- "segundos": 0.8,
+ "segundos": 0.4,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "hubs_tematicos",

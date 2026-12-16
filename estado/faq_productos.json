@@ -4,7 +4,7 @@
   "fichas": 23
  },
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Responsable de Producto",
  "motor": "faq_productos",

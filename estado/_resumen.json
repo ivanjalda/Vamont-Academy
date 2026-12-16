@@ -1,39 +1,13 @@
 {
  "fecha": "2026-12-16",
  "motores_hoy": 68,
- "ok": 56,
- "avisos": 12,
+ "ok": 58,
+ "avisos": 10,
  "errores": 0,
- "segundos": 2.5,
+ "segundos": 3.0,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md",
-  "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
-  "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/index.html",
-  "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/index.html",
-  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
-  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
-  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
-  "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
-  "data/live_cta.json",
-  "data/live_relacionados.json",
-  "esparta/disciplina-financiera/index.html",
-  "esparta/doce-cosas-que-todo-hombre-debe-saber/index.html",
-  "esparta/el-hombre-que-quieres-ser/index.html",
-  "esparta/en/financial-discipline/index.html",
-  "esparta/en/habits-that-do-not-depend-on-mood/index.html",
-  "esparta/en/morning-routine/index.html",
-  "esparta/en/spartan-mindset/index.html",
-  "esparta/en/the-man-you-want-to-be/index.html",
-  "esparta/en/twelve-things-every-man-should-know/index.html",
-  "esparta/habitos-que-no-dependen-del-animo/index.html",
-  "esparta/mentalidad-espartana/index.html",
-  "esparta/rutina-de-manana/index.html",
-  "feeds/articulos.xml",
-  "temas/analisis-fundamental/index.html",
-  "topics/analisis-fundamental/index.html"
+  "MOTORES.md"
  ],
  "propuestas": [
   "propuestas/embudo_gratis_pago.md",
@@ -44,6 +18,6 @@
  ],
  "ia": {
   "claves_disponibles": 1,
-  "gemini_http_429": 6
+  "gemini_http_429": 30
  }
 }

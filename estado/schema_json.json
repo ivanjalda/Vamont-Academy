@@ -2,7 +2,7 @@
  "estado": "ok",
  "resumen": "210 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 64, 'Article': 60, 'FAQPage': 55, 'Product': 23, 'CollectionPage': 5, 'DefinedTermSet': 2}",
  "acciones": [],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "schema_json",

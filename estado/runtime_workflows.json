@@ -1,19 +1,21 @@
 {
- "estado": "ok",
- "resumen": "18.0 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Web diaria y mantenimiento (artículo del 5.6, Redes de Valmont (contenido diario a las 4.8, Publicar la web 2.0",
- "acciones": [],
+ "estado": "aviso",
+ "resumen": "32.0 min de Actions en las últimas 24 h (presupuesto 20 min); mayor consumo: Redes de Valmont (contenido diario a las 8.8, Web diaria y mantenimiento (artículo del 7.8, Academia (copia de Shopify, cobros, vent 4.1",
+ "acciones": [
+  "Espaciar o agrupar: Redes de Valmont (contenido diario a las"
+ ],
  "metricas": {
-  "minutos_24h": 18.0
+  "minutos_24h": 32.0
  },
  "detalle": [
-  "Web diaria y mantenimiento (artículo del: 5.6 min",
-  "Redes de Valmont (contenido diario a las: 4.8 min",
-  "Publicar la web: 2.0 min",
-  "Academia (copia de Shopify, cobros, vent: 1.8 min",
-  "Reunión semanal e informe diario (ventas: 0.8 min",
-  "Motores del equipo Bóveda (una pasada di: 0.7 min"
+  "Redes de Valmont (contenido diario a las: 8.8 min",
+  "Web diaria y mantenimiento (artículo del: 7.8 min",
+  "Academia (copia de Shopify, cobros, vent: 4.1 min",
+  "Publicar la web: 3.8 min",
+  "Motores del equipo Bóveda (una pasada di: 1.5 min",
+  "Capa de aprendizaje (puntúa motores y pr: 1.2 min"
  ],
- "segundos": 1.3,
+ "segundos": 1.7,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "runtime_workflows",

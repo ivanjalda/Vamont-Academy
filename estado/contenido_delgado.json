@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "10 páginas con menos de 180 palabras (la más corta: topics/index.html)",
+ "resumen": "8 páginas con menos de 180 palabras (la más corta: topics/index.html)",
  "acciones": [
   "Ampliar con FAQ y contexto: topics/index.html, temas/etf-y-fondos/index.html, temas/index.html"
  ],
@@ -32,14 +32,6 @@
   [
    167,
    "press/index.html"
-  ],
-  [
-   170,
-   "topics/analisis-fundamental/index.html"
-  ],
-  [
-   174,
-   "temas/analisis-fundamental/index.html"
   ],
   [
    175,

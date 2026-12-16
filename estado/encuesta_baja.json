@@ -4,7 +4,7 @@
   "Activar la encuesta en la página de baja de Brevo"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.9,
  "ventas": true,
  "rol": "Responsable de Email y Embudos",
  "motor": "encuesta_baja",

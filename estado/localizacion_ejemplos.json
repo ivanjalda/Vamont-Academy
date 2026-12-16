@@ -1,12 +1,8 @@
 {
- "estado": "aviso",
- "resumen": "1 ejemplos mal localizados en páginas EN",
- "acciones": [
-  "Cambiar a dólares/fecha de EE. UU.: articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html (EN) usa euros"
- ],
- "detalle": [
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html (EN) usa euros"
- ],
+ "estado": "ok",
+ "resumen": "Sin euros ni fechas europeas en páginas EN; 13 páginas ES con euros (decidir si usar dólares para EE. UU.)",
+ "acciones": [],
+ "detalle": [],
  "metricas": {
   "paginas_es_con_euros": 13
  },
