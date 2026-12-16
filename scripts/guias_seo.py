@@ -80,9 +80,19 @@ def _title(p, tx, lang):
     return t.get("title_" + lang) or p["title"]
 
 
+def _ligera(rel):
+    """En la tarjeta se enseña la WebP ligera (unos 80 KB) si existe junto a la portada PNG/JPG
+    (1-1,7 MB). La original se queda para Google Merchant y las redes. academy.webp_of la crea."""
+    if rel and rel.lower().endswith((".png", ".jpg", ".jpeg")):
+        w = rel.rsplit(".", 1)[0] + ".webp"
+        if os.path.exists(os.path.join(ROOT, w)):
+            return w
+    return rel
+
+
 def _card(p, tx, lang, site):
     t = TX[lang]
-    img = f'<img src="/{_e(p["images"][0])}" alt="{_e(_title(p, tx, lang))}" loading="lazy">' if p.get("images") else '<span></span>'
+    img = f'<img src="/{_e(_ligera(p["images"][0]))}" alt="{_e(_title(p, tx, lang))}" loading="lazy" decoding="async">' if p.get("images") else '<span></span>'
     page = f'{site}/p/{p["id"]}/'
     price = f'<div class="pr">${p["price_usd"]:.2f} USD</div>' if p.get("price_usd", 0) > 0 else ""
     if p.get("pay_url") and p.get("price_usd", 0) > 0:
