@@ -162,6 +162,19 @@
    "nivel": "medio"
   },
   {
+   "id": "asistente-telegram.yml",
+   "tipo": "workflow",
+   "n": 30,
+   "score": 63,
+   "fiab": 0.63,
+   "prod": 0.65,
+   "efic": 1.0,
+   "valor": 0.0,
+   "nivel": "medio",
+   "nombre": "Asistente de Valmont por Telegram (cada hora)",
+   "minutos_medios": 0.3
+  },
+  {
    "id": "mantenimiento.yml",
    "tipo": "workflow",
    "n": 30,
@@ -173,19 +186,6 @@
    "nivel": "medio",
    "nombre": "Web diaria y mantenimiento (artículo del día, destacado, revisión y plataformas)",
    "minutos_medios": 1.4
-  },
-  {
-   "id": "asistente-telegram.yml",
-   "tipo": "workflow",
-   "n": 30,
-   "score": 65,
-   "fiab": 0.63,
-   "prod": 0.71,
-   "efic": 1.0,
-   "valor": 0.0,
-   "nivel": "medio",
-   "nombre": "Asistente de Valmont por Telegram (cada hora)",
-   "minutos_medios": 0.3
   }
  ],
  "ranking": [
@@ -313,7 +313,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 9,
+   "n": 10,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -326,7 +326,7 @@
   {
    "id": "publicar-web.yml",
    "tipo": "workflow",
-   "n": 24,
+   "n": 25,
    "score": 100,
    "fiab": 1.0,
    "prod": null,
@@ -350,17 +350,17 @@
    "minutos_medios": 0.6
   },
   {
-   "id": "reunion-semanal.yml",
+   "id": "suscriptores.yml",
    "tipo": "workflow",
-   "n": 15,
+   "n": 10,
    "score": 96,
-   "fiab": 1.0,
-   "prod": 0.86,
+   "fiab": 0.9,
+   "prod": 1.0,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto",
-   "nombre": "Reunión semanal e informe diario (ventas y servicio al alumno)",
-   "minutos_medios": 0.5
+   "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
+   "minutos_medios": 0.2
   },
   {
    "id": "accesibilidad",
@@ -585,7 +585,7 @@
   {
    "id": "aprendizaje.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -598,7 +598,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 16,
+   "n": 17,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -609,22 +609,9 @@
    "minutos_medios": 0.3
   },
   {
-   "id": "suscriptores.yml",
-   "tipo": "workflow",
-   "n": 9,
-   "score": 95,
-   "fiab": 0.89,
-   "prod": 1.0,
-   "efic": 1.0,
-   "valor": 1.0,
-   "nivel": "alto",
-   "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
-   "minutos_medios": 0.2
-  },
-  {
    "id": "viralidad.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 9,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -635,36 +622,38 @@
    "minutos_medios": 0.3
   },
   {
-   "id": "breadcrumbs_articulos",
-   "tipo": "motor",
-   "n": 6,
-   "score": 85,
+   "id": "reunion-semanal.yml",
+   "tipo": "workflow",
+   "n": 16,
+   "score": 94,
    "fiab": 1.0,
-   "prod": 0.67,
+   "prod": 0.79,
    "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "alto"
+   "valor": 1.0,
+   "nivel": "alto",
+   "nombre": "Reunión semanal e informe diario (ventas y servicio al alumno)",
+   "minutos_medios": 0.5
   },
   {
    "id": "esparta_web",
    "tipo": "motor",
    "n": 7,
-   "score": 79,
+   "score": 83,
    "fiab": 1.0,
-   "prod": 0.29,
+   "prod": 0.43,
    "efic": 1.0,
    "valor": 1.0,
    "nivel": "alto"
   },
   {
-   "id": "hubs_tematicos",
+   "id": "breadcrumbs_articulos",
    "tipo": "motor",
-   "n": 7,
-   "score": 79,
+   "n": 6,
+   "score": 80,
    "fiab": 1.0,
-   "prod": 0.29,
+   "prod": 0.5,
    "efic": 1.0,
-   "valor": 1.0,
+   "valor": 0.5,
    "nivel": "alto"
   },
   {
@@ -790,6 +779,17 @@
   },
   {
    "id": "glosario_bolsa",
+   "tipo": "motor",
+   "n": 7,
+   "score": 74,
+   "fiab": 1.0,
+   "prod": 0.14,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio"
+  },
+  {
+   "id": "hubs_tematicos",
    "tipo": "motor",
    "n": 7,
    "score": 74,
