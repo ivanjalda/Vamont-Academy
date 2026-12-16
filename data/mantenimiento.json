@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-15",
-  "time": "2026-12-15 11:44 UTC",
+  "date": "2026-12-16",
+  "time": "2026-12-16 02:16 UTC",
   "problems": [
-    "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
-    "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704",
-    "Enlaces rotos: 1 en la web:\n   - /p/trading-group-subscription-1-month/ no abre (HTTP Error 503: Service Unavailable)"
+    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 12 h)",
+    "Redes: 2 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00, 2026-12-15 a las 20:00",
+    "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
     "catálogo: 23 productos revisados (fotos y botones)",
     "catálogo de Google: 17 productos",
-    "mapa del sitio: 109 direcciones",
+    "mapa del sitio: 111 direcciones",
     "portada: móvil y dirección principal",
     "publicaciones pendientes revisadas",
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
-    "motores de GitHub: 14 revisados",
-    "enlaces: 109 páginas y 180 direcciones internas comprobadas"
+    "motores de GitHub: 15 revisados",
+    "enlaces: 109 páginas y 185 direcciones internas comprobadas"
   ],
-  "notified": "2026-12-15",
+  "notified": "2026-12-16",
   "notified_problems": [
-    "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
-    "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704",
-    "Enlaces rotos: 1 en la web:\n   - /p/trading-group-subscription-1-month/ no abre (HTTP Error 503: Service Unavailable)"
+    "1 publicaciones esperan desde hace más de 6 h (deberían salir solas a las 2 h si no las frenas):\n   - Vídeo del día (hace 12 h)",
+    "Redes: 2 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00, 2026-12-15 a las 20:00",
+    "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }

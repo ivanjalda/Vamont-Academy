@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "id": "protect-yourself-against-inflation-spanish-version",
-  "title": "El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)",
+  "date": "2026-12-16",
+  "id": "complete-trading-guide-spanish-version",
+  "title": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)",
   "history": [
     {
       "date": "2026-12-02",
@@ -54,6 +54,10 @@
     {
       "date": "2026-12-15",
       "id": "protect-yourself-against-inflation-spanish-version"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "complete-trading-guide-spanish-version"
     }
   ]
 }
