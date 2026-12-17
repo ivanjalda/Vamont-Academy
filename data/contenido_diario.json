@@ -480,26 +480,19 @@
       "slot": "2026-12-17-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-17-20",
       "slot": "2026-12-17-20",
       "kind": "leccion",
-      "caption": "Análisis técnico · El precio deja huellas\nTendencias, soportes y resistencias ayudan a elegir cuándo entrar y salir. Úsalo con reglas, nunca con corazonadas.\n\nEN · Price leaves footprints: Trends, support and resistance help you choose when to enter and exit. Use it with rules, never with hunches.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797535100.0660753,
-      "key": "leccion:24",
       "summary": "Lección del día: Análisis técnico",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-17-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-17-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 92,
-      "publish_at": 1797542316.684823
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
