@@ -463,25 +463,19 @@
       "slot": "2026-12-17-13",
       "kind": "video",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-17-13",
       "slot": "2026-12-17-13",
       "kind": "video",
-      "caption": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition) · La Puerta Valmont: Guía para empezar en la bolsa (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797513693.864574,
-      "key": "video:get-to-know-the-stock-market-spanish-version+protect-yourself-from-inflation-english-version-digital-guide",
       "summary": "Vídeo del día",
-      "urls": {
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-17-13-video.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 88,
-      "publish_at": 1797521018.9836543
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
