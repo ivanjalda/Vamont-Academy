@@ -5,7 +5,7 @@
       "id": "start-investing",
       "en": {
         "slug": "how-to-start-investing-with-little-money",
-        "title": "How to Start Investing With Little Money (Beginner's Guide for the U.S.)",
+        "title": "How to Start Investing With Little Money (U.S.)",
         "desc": "A plain-English guide to start investing in the U.S. with a small budget: emergency fund, brokerage account, ETFs, fractional shares and the mistakes to avoid.",
         "h1": "How to start investing with little money",
         "intro": "You don't need thousands of dollars to start. What you need is a clear order of steps and the discipline to repeat them every month.",
@@ -53,7 +53,7 @@
       },
       "es": {
         "slug": "como-empezar-a-invertir-con-poco-dinero",
-        "title": "Cómo empezar a invertir con poco dinero en Estados Unidos (guía en español)",
+        "title": "Cómo empezar a invertir con poco dinero en EE. UU.",
         "desc": "Guía en español para empezar a invertir en EE. UU. con poco dinero: colchón de emergencia, cuenta de bolsa, ETF, fracciones de acciones y errores que debes evitar.",
         "h1": "Cómo empezar a invertir con poco dinero",
         "intro": "No hacen falta miles de dólares para empezar. Hace falta un orden claro de pasos y la constancia de repetirlos cada mes.",
@@ -104,7 +104,7 @@
       "id": "reits",
       "en": {
         "slug": "what-is-a-reit-real-estate-investing-without-buying-property",
-        "title": "What Is a REIT? How to Invest in Real Estate Without Buying Property",
+        "title": "What Is a REIT? Real Estate Without Buying Property",
         "desc": "Learn what REITs are, how they pay dividends, their types and risks, and how to invest in real estate through the stock market without a mortgage or tenants.",
         "h1": "What is a REIT and how to invest in real estate without buying a house",
         "intro": "A REIT lets you earn income from apartments, warehouses, offices or shopping centers without buying a property, taking a mortgage or dealing with tenants.",
@@ -147,7 +147,7 @@
       },
       "es": {
         "slug": "que-es-un-reit-invertir-en-bienes-raices-sin-comprar-casa",
-        "title": "Qué es un REIT: cómo invertir en bienes raíces sin comprar una casa",
+        "title": "Qué es un REIT: bienes raíces sin comprar casa",
         "desc": "Qué son los REIT, cómo pagan dividendos, sus tipos y riesgos, y cómo invertir en bienes raíces desde la bolsa sin hipoteca ni inquilinos.",
         "h1": "Qué es un REIT y cómo invertir en bienes raíces sin comprar una casa",
         "intro": "Un REIT te permite cobrar rentas de apartamentos, almacenes, oficinas o centros comerciales sin comprar un inmueble, sin hipoteca y sin inquilinos.",
@@ -194,7 +194,7 @@
       "id": "inflation",
       "en": {
         "slug": "how-to-protect-your-savings-from-inflation",
-        "title": "How to Protect Your Savings From Inflation: A Simple Guide",
+        "title": "How to Protect Your Savings From Inflation",
         "desc": "What inflation does to your savings and the main tools investors use to protect their buying power, with their pros and risks, explained simply.",
         "h1": "How to protect your savings from inflation",
         "intro": "When prices rise, money sitting still loses buying power every year. The goal is not to get rich fast, but to keep what you've earned working for you.",
@@ -237,7 +237,7 @@
       },
       "es": {
         "slug": "como-proteger-tus-ahorros-de-la-inflacion",
-        "title": "Cómo proteger tus ahorros de la inflación: guía sencilla en español",
+        "title": "Cómo proteger tus ahorros de la inflación",
         "desc": "Qué le hace la inflación a tus ahorros y las principales herramientas para proteger tu poder de compra, con sus ventajas y riesgos, explicadas con sencillez.",
         "h1": "Cómo proteger tus ahorros de la inflación",
         "intro": "Cuando los precios suben, el dinero quieto pierde poder de compra cada año. La meta no es hacerse rico rápido, sino que lo que has ganado siga trabajando para ti.",
@@ -283,7 +283,7 @@
       "id": "trading",
       "en": {
         "slug": "trading-for-beginners-order-types-and-risk",
-        "title": "Trading for Beginners: Order Types, Trading Styles and Risk Management",
+        "title": "Trading for Beginners: Order Types and Risk",
         "desc": "Trading basics explained: market, limit and stop orders, day trading vs swing trading, position sizing and the trader psychology that protects your account.",
         "h1": "Trading for beginners: orders, styles and risk",
         "intro": "Trading is not guessing. It's a plan with clear rules: where you enter, where you exit and how much you're willing to lose on each trade.",
@@ -326,7 +326,7 @@
       },
       "es": {
         "slug": "trading-para-principiantes-ordenes-y-gestion-del-riesgo",
-        "title": "Trading para principiantes: tipos de órdenes, estilos y gestión del riesgo",
+        "title": "Trading para principiantes: órdenes y riesgo",
         "desc": "Lo básico del trading en español: órdenes de mercado, límite y stop, day trading y swing trading, tamaño de posición y la psicología que protege tu cuenta.",
         "h1": "Trading para principiantes: órdenes, estilos y riesgo",
         "intro": "El trading no es adivinar. Es un plan con reglas claras: dónde entras, dónde sales y cuánto estás dispuesto a perder en cada operación.",
@@ -417,8 +417,8 @@
       },
       "es": {
         "slug": "como-invertir-en-la-bolsa-de-estados-unidos-desde-cero",
-        "title": "Cómo invertir en la bolsa de Estados Unidos desde cero (en español)",
-        "desc": "La bolsa de EE. UU. explicada en español paso a paso: acciones, bonos, fondos y ETF, por qué se mueven los precios, cómo se gana dinero y cómo dar tus primeros pasos.",
+        "title": "Invertir en la bolsa de EE. UU. desde cero",
+        "desc": "La bolsa de EE. UU. explicada en español paso a paso: acciones, bonos, fondos y ETF, por qué se mueven los precios y cómo dar tus primeros pasos.",
         "h1": "Cómo invertir en la bolsa de Estados Unidos desde cero",
         "intro": "La bolsa es simplemente el lugar donde compradores y vendedores intercambian trocitos de empresas. Cuando entiendes quién participa y por qué se mueven los precios, invertir da mucho menos miedo.",
         "sections": [
@@ -464,8 +464,8 @@
       "id": "retirement-accounts",
       "en": {
         "slug": "roth-ira-vs-401k-retirement-accounts-explained",
-        "title": "Roth IRA, Traditional IRA and 401(k): U.S. Retirement Accounts Explained",
-        "desc": "A plain-English guide to U.S. retirement accounts: how a Roth IRA, a Traditional IRA and a 401(k) differ, who can use each one, and where to check the current contribution limits.",
+        "title": "Roth IRA vs 401(k): Retirement Accounts Explained",
+        "desc": "A plain-English guide to U.S. retirement accounts: how a Roth IRA, a Traditional IRA and a 401(k) differ, who can use each and where to check the limits.",
         "h1": "Roth IRA, Traditional IRA and 401(k), explained simply",
         "intro": "A retirement account is not an investment by itself: it is a container with tax rules. Inside it you still choose what to buy. Understanding the container first saves you money later.",
         "sections": [
@@ -520,8 +520,8 @@
       },
       "es": {
         "slug": "roth-ira-y-cuentas-de-jubilacion-en-estados-unidos",
-        "title": "Roth IRA, IRA tradicional y 401(k): las cuentas de jubilación de EE. UU. explicadas",
-        "desc": "Guía en español sobre las cuentas de jubilación de Estados Unidos: en qué se diferencian la Roth IRA, la IRA tradicional y el 401(k), quién puede usarlas y dónde ver los límites vigentes.",
+        "title": "Roth IRA y 401(k): cuentas de jubilación en EE. UU.",
+        "desc": "Las cuentas de jubilación de EE. UU. en español: en qué se diferencian la Roth IRA, la IRA tradicional y el 401(k), quién puede usarlas y dónde ver los límites.",
         "h1": "Roth IRA, IRA tradicional y 401(k), explicadas en sencillo",
         "intro": "Una cuenta de jubilación no es una inversión: es un envase con ventajas fiscales. Dentro sigues eligiendo tú qué comprar. Entender el envase primero te ahorra dinero después.",
         "sections": [
@@ -579,8 +579,8 @@
       "id": "dividends",
       "en": {
         "slug": "dividend-investing-for-beginners-how-dividends-work",
-        "title": "Dividend Investing for Beginners: How Dividends Really Work",
-        "desc": "What a dividend is, how dividend yield and payout ratio are calculated, why a very high yield can be a warning sign, and how dividends are taxed in a regular U.S. brokerage account.",
+        "title": "Dividend Investing for Beginners",
+        "desc": "What a dividend is, how yield and payout ratio are calculated, why a very high yield can be a warning sign, and how dividends are taxed in the U.S.",
         "h1": "Dividend investing for beginners",
         "intro": "A dividend is a part of a company's profit paid out to its owners. It feels like a salary from your investments, but it is not free money and it is not guaranteed.",
         "sections": [
@@ -635,8 +635,8 @@
       },
       "es": {
         "slug": "invertir-en-dividendos-para-principiantes",
-        "title": "Invertir en dividendos para principiantes: cómo funcionan de verdad",
-        "desc": "Qué es un dividendo, cómo se calculan la rentabilidad por dividendo y el reparto sobre beneficios, por qué una rentabilidad muy alta puede ser una señal de alarma y cómo tributan en EE. UU.",
+        "title": "Invertir en dividendos para principiantes",
+        "desc": "Qué es un dividendo, cómo se calcula su rentabilidad, por qué una rentabilidad muy alta puede ser una señal de alarma y cómo tributan en EE. UU.",
         "h1": "Invertir en dividendos para principiantes",
         "intro": "Un dividendo es una parte del beneficio de la empresa que se reparte entre sus dueños. Parece un sueldo que pagan tus inversiones, pero no es dinero gratis ni está garantizado.",
         "sections": [
@@ -694,8 +694,8 @@
       "id": "etf-vs-index-funds",
       "en": {
         "slug": "etf-vs-index-funds-what-is-the-difference",
-        "title": "ETF vs Index Fund: What Is the Difference and Which One Fits You",
-        "desc": "ETFs and index mutual funds can track the same index. The real differences are how you buy them, minimum amounts, trading during the day and the tax treatment of a taxable account.",
+        "title": "ETF vs Index Fund: What Is the Difference?",
+        "desc": "ETFs and index funds can track the same index. The real differences: how you buy them, minimums, intraday trading and taxes in a taxable account.",
         "h1": "ETF or index fund: the real differences",
         "intro": "Both can follow the same index and own the same companies. The difference is not in what they hold but in how you buy and sell them.",
         "sections": [
@@ -750,8 +750,8 @@
       },
       "es": {
         "slug": "etf-o-fondo-indexado-diferencias",
-        "title": "ETF o fondo indexado: cuál es la diferencia y cuál te conviene",
-        "desc": "Un ETF y un fondo indexado pueden seguir el mismo índice. Las diferencias reales son cómo se compran, los mínimos, la compraventa durante el día y los impuestos en una cuenta normal.",
+        "title": "ETF o fondo indexado: diferencias y cuál elegir",
+        "desc": "Un ETF y un fondo indexado pueden seguir el mismo índice. Las diferencias reales: cómo se compran, los mínimos, la compraventa en el día y los impuestos.",
         "h1": "ETF o fondo indexado: las diferencias reales",
         "intro": "Los dos pueden seguir el mismo índice y tener las mismas empresas. La diferencia no está en lo que llevan dentro, sino en cómo se compran y se venden.",
         "sections": [
@@ -809,7 +809,7 @@
       "id": "read-a-balance-sheet",
       "en": {
         "slug": "how-to-read-a-balance-sheet-for-beginners",
-        "title": "How to Read a Balance Sheet (Beginner's Guide With the SEC Filings)",
+        "title": "How to Read a Balance Sheet (Beginner's Guide)",
         "desc": "Learn to read a company's balance sheet step by step: assets, liabilities, equity, debt, cash and the ratios that show whether a company can survive a bad year.",
         "h1": "How to read a balance sheet",
         "intro": "The income statement tells you what a company earned. The balance sheet tells you whether it can survive. It is one photo, taken on one day, of what the company owns and what it owes.",
@@ -865,7 +865,7 @@
       },
       "es": {
         "slug": "como-leer-un-balance-de-una-empresa",
-        "title": "Cómo leer el balance de una empresa (guía para principiantes)",
+        "title": "Cómo leer el balance de una empresa",
         "desc": "Aprende a leer el balance paso a paso: activo, pasivo, patrimonio, deuda, caja y las comprobaciones que dicen si una empresa puede aguantar un año malo.",
         "h1": "Cómo leer el balance de una empresa",
         "intro": "La cuenta de resultados dice cuánto ganó una empresa. El balance dice si puede sobrevivir. Es una foto, tomada en un solo día, de lo que tiene y de lo que debe.",
@@ -924,8 +924,8 @@
       "id": "hispanic-investor-us",
       "en": {
         "slug": "investing-in-the-us-as-an-immigrant-itin-and-first-steps",
-        "title": "Investing in the U.S. as an Immigrant: ITIN, Brokers and First Steps",
-        "desc": "What you need to open a brokerage account in the United States as a newcomer: tax identification, the forms brokers ask for, currency, and the first steps in plain language.",
+        "title": "Investing in the U.S. as an Immigrant (ITIN)",
+        "desc": "What you need to open a U.S. brokerage account as a newcomer: tax ID, the forms brokers ask for, currency and the first steps in plain language.",
         "h1": "Investing in the U.S. when you have just arrived",
         "intro": "You do not need to be a citizen to invest in the U.S. market. What you need is a tax identification the broker accepts, an address they can verify and a clear first step.",
         "sections": [
@@ -980,8 +980,8 @@
       },
       "es": {
         "slug": "como-invertir-en-estados-unidos-siendo-hispano-itin",
-        "title": "Cómo invertir en Estados Unidos siendo hispano: ITIN, brókers y primeros pasos",
-        "desc": "Lo que necesitas para abrir una cuenta de bolsa en Estados Unidos recién llegado: identificación fiscal, los formularios que piden los brókers, la moneda y los primeros pasos en sencillo.",
+        "title": "Invertir en EE. UU. siendo hispano: ITIN y brókers",
+        "desc": "Qué necesitas para abrir una cuenta de bolsa en EE. UU. recién llegado: identificación fiscal, formularios de los brókers, moneda y primeros pasos.",
         "h1": "Cómo invertir en Estados Unidos siendo hispano",
         "intro": "No hace falta ser ciudadano para invertir en el mercado de EE. UU. Hace falta una identificación fiscal que el bróker acepte, una dirección que pueda comprobar y un primer paso claro.",
         "sections": [
