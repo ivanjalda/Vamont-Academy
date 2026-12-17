@@ -10,7 +10,7 @@
    ],
    "es": {
     "h1": "Cómo empezar a invertir desde cero",
-    "title": "Cómo empezar a invertir desde cero: guía para principiantes",
+    "title": "Cómo empezar a invertir desde cero",
     "desc": "Pasos, conceptos y recursos gratuitos para dar tus primeros pasos en bolsa con una base sólida.",
     "claves": [
      "empez",
@@ -37,7 +37,7 @@
    },
    "en": {
     "h1": "How to start investing from scratch",
-    "title": "How to start investing from scratch: a beginner's guide",
+    "title": "How to Start Investing From Scratch",
     "desc": "Steps, concepts and free resources to take your first steps in the stock market on a solid base.",
     "claves": [
      "start",
@@ -71,7 +71,7 @@
    ],
    "es": {
     "h1": "ETF y fondos indexados",
-    "title": "ETF y fondos indexados: qué son y en qué se diferencian",
+    "title": "ETF y fondos indexados: qué son",
     "desc": "Explicación sencilla de qué es un ETF, cómo se diferencia de un fondo indexado y qué mirar antes de elegir.",
     "claves": [
      "etf",
@@ -97,7 +97,7 @@
    },
    "en": {
     "h1": "ETFs and index funds",
-    "title": "ETFs and index funds: what they are and how they differ",
+    "title": "ETFs and Index Funds: What They Are",
     "desc": "A simple explanation of what an ETF is, how it differs from an index fund and what to check before choosing.",
     "claves": [
      "etf",
@@ -129,7 +129,7 @@
    ],
    "es": {
     "h1": "Análisis fundamental paso a paso",
-    "title": "Análisis fundamental: balance, resultados, márgenes y valor intrínseco",
+    "title": "Análisis fundamental: del balance al valor",
     "desc": "Cómo leer los estados financieros de una empresa y estimar su valor con método.",
     "claves": [
      "balance",
@@ -157,7 +157,7 @@
    },
    "en": {
     "h1": "Fundamental analysis step by step",
-    "title": "Fundamental analysis: balance sheet, income, margins and intrinsic value",
+    "title": "Fundamental Analysis: From Balance Sheet to Value",
     "desc": "How to read a company's financial statements and estimate its value with a method.",
     "claves": [
      "balance sheet",
@@ -193,7 +193,7 @@
    ],
    "es": {
     "h1": "Trading para principiantes",
-    "title": "Trading para principiantes: órdenes, estilos y gestión del riesgo",
+    "title": "Trading para principiantes: guías y cursos",
     "desc": "Tipos de órdenes, estilos de trading y gestión del riesgo explicados paso a paso, sin promesas.",
     "claves": [
      "trading",
@@ -220,7 +220,7 @@
    },
    "en": {
     "h1": "Trading for beginners",
-    "title": "Trading for beginners: order types, styles and risk management",
+    "title": "Trading for Beginners: Guides and Courses",
     "desc": "Order types, trading styles and risk management explained step by step, with no promises.",
     "claves": [
      "trading",
@@ -254,7 +254,7 @@
    ],
    "es": {
     "h1": "Bienes raíces en bolsa (REIT)",
-    "title": "Bienes raíces en bolsa: qué son los REIT y cómo funcionan",
+    "title": "Bienes raíces en bolsa: qué son los REIT",
     "desc": "Cómo invertir en el sector inmobiliario sin comprar una propiedad: REIT, dividendos y riesgos.",
     "claves": [
      "reit",
@@ -280,7 +280,7 @@
    },
    "en": {
     "h1": "Real estate in the stock market (REITs)",
-    "title": "Real estate in the stock market: what REITs are and how they work",
+    "title": "Real Estate in the Stock Market: REITs Explained",
     "desc": "How to get exposure to real estate without buying property: REITs, dividends and risks.",
     "claves": [
      "reit",
@@ -311,7 +311,7 @@
    ],
    "es": {
     "h1": "Inflación y protección del ahorro",
-    "title": "Inflación y ahorro: cómo afecta a tu dinero y qué opciones existen",
+    "title": "Inflación y ahorro: cómo proteger tu dinero",
     "desc": "Qué es la inflación, cómo erosiona el poder adquisitivo y qué conceptos conviene conocer para proteger el ahorro.",
     "claves": [
      "inflación",
@@ -338,7 +338,7 @@
    },
    "en": {
     "h1": "Inflation and protecting your savings",
-    "title": "Inflation and savings: how it affects your money and what options exist",
+    "title": "Inflation and Savings: Protect Your Money",
     "desc": "What inflation is, how it erodes purchasing power and which concepts help protect savings.",
     "claves": [
      "inflation",
