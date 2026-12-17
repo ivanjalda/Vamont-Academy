@@ -325,6 +325,25 @@ def extras_motores(p, lang):
     return out_html, out_ld
 
 
+def meta_desc(body, limit=155):
+    """Descripción para Google de una ficha /p/: el texto real del producto, sin cortar palabras.
+    Los títulos y puntos de lista que no acaban en punto llevan uno, para que no se peguen a la frase
+    siguiente; se corta en la última frase completa que quepa en `limit` si deja al menos 100 caracteres (si no, en una palabra, con «…»)."""
+    t = re.sub(r"</(?:h[1-6]|p|li|div|ul|ol|blockquote)>|<br\s*/?>", " \x00 ", body or "", flags=re.I)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    parts = [re.sub(r"\s+", " ", x).strip() for x in t.split("\x00")]
+    parts = [x if x[-1] in ".!?:;…" else x + "." for x in parts if x]
+    text = re.sub(r"\s+([,.;:!?])", r"\1", " ".join(parts)).strip()
+    if len(text) <= limit:
+        return text
+    head = text[:limit + 1]
+    ends = [m.end() for m in re.finditer(r"[.!?…](?=\s)", head)]
+    if ends and ends[-1] >= 100:
+        return head[:ends[-1]].strip()
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:—–-(«\"")
+    return cut + "…"
+
+
 def page_html(p):
     """Página real de producto (para Google y Merchant Center): foto, precio, descripción y botón de compra."""
     e = lambda x: html.escape(str(x or ""), quote=True)
@@ -336,7 +355,7 @@ def page_html(p):
     corto = ((load_json("titulos_fichas.json", {}) or {}).get("titulos") or {}).get(p["id"])
     title_tag = (e(corto) + (" · Valmont &amp; Co." if len(corto) + 16 <= 65 else "")) if corto else f"{title} · Valmont &amp; Co."
     plain_body = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p.get("body", "")))).strip()
-    desc = e(plain_body[:155])
+    desc = e(meta_desc(p.get("body", "")))
     img = f"{SITE}/{p['images'][0]}" if p.get("images") else f"{SITE}/assets/og.jpg"
     url = f"{SITE}/p/{p['id']}/"
     acad = f"{SITE}/#/p/{p['id']}"
