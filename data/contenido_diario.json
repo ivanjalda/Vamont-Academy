@@ -28,7 +28,8 @@
     "2026-12-15-13",
     "2026-12-15-20",
     "2026-12-16-13",
-    "2026-12-16-20"
+    "2026-12-16-20",
+    "2026-12-17-13"
   ],
   "lessons": [
     13,
@@ -77,7 +78,9 @@
     "trading-course-in-spanish",
     "guide-to-real-estate-on-the-stock-market",
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
-    "real-estate-guide-to-the-stock-market-english-version-digital"
+    "real-estate-guide-to-the-stock-market-english-version-digital",
+    "protect-yourself-from-inflation-english-version-digital-guide",
+    "get-to-know-the-stock-market-spanish-version"
   ],
   "log": [
     {
@@ -455,9 +458,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-17-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-17-13",
+      "slot": "2026-12-17-13",
+      "kind": "video",
+      "caption": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition) · La Puerta Valmont: Guía para empezar en la bolsa (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797513693.864574,
+      "key": "video:get-to-know-the-stock-market-spanish-version+protect-yourself-from-inflation-english-version-digital-guide",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-17-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 88,
+      "publish_at": 1797521018.9836543
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -566,6 +590,12 @@
       "ts": 1797454736.9691563,
       "key": "leccion:21",
       "hash": "c400d639ac4f7a48"
+    },
+    {
+      "id": "2026-12-17-13",
+      "ts": 1797513697.4986172,
+      "key": "video:get-to-know-the-stock-market-spanish-version+protect-yourself-from-inflation-english-version-digital-guide",
+      "hash": "ddca21a8e7bb0f57"
     }
   ]
 }
