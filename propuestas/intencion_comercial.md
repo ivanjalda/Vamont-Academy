@@ -1,6 +1,6 @@
 # Búsquedas de comprador y páginas que faltan
 
-> SEO comercial · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> SEO comercial · Equipo Bóveda · Valmont & Co. · generado el 2026-12-17
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Cada búsqueda sin página se resuelve con una comparativa corta y honesta que enlace al producto más adecuado.

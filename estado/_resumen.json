@@ -1,23 +1,49 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "motores_hoy": 68,
- "ok": 58,
- "avisos": 10,
+ "ok": 57,
+ "avisos": 11,
  "errores": 0,
- "segundos": 3.0,
+ "segundos": 3.4,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md"
+  "MOTORES.md",
+  "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+  "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
+  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
+  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
+  "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/en/index.html",
+  "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/index.html",
+  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
+  "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+  "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/index.html",
+  "data/live_cta.json",
+  "data/live_relacionados.json",
+  "esparta/disciplina-financiera/index.html",
+  "esparta/doce-cosas-que-todo-hombre-debe-saber/index.html",
+  "esparta/el-hombre-que-quieres-ser/index.html",
+  "esparta/en/financial-discipline/index.html",
+  "esparta/en/habits-that-do-not-depend-on-mood/index.html",
+  "esparta/en/morning-routine/index.html",
+  "esparta/en/spartan-mindset/index.html",
+  "esparta/en/the-man-you-want-to-be/index.html",
+  "esparta/en/twelve-things-every-man-should-know/index.html",
+  "esparta/habitos-que-no-dependen-del-animo/index.html",
+  "esparta/mentalidad-espartana/index.html",
+  "esparta/rutina-de-manana/index.html",
+  "feeds/articulos.xml"
  ],
  "propuestas": [
-  "propuestas/embudo_gratis_pago.md",
-  "propuestas/encuesta_baja.md",
-  "propuestas/esparta_calendario.md",
-  "propuestas/marketplaces_borradores.md",
-  "propuestas/precios_coherencia.md"
+  "propuestas/calendario_estacional.md",
+  "propuestas/comparativas_borradores.md",
+  "propuestas/intencion_comercial.md",
+  "propuestas/precios_coherencia.md",
+  "propuestas/tiktok_ganchos.md",
+  "propuestas/utm_enlaces.md"
  ],
  "ia": {
   "claves_disponibles": 1,
-  "gemini_http_429": 30
+  "gemini_http_429": 24,
+  "gemini_http_503": 1
  }
 }

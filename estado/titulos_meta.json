@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "115 páginas revisadas · 92 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "117 páginas revisadas · 34 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
@@ -33,96 +33,96 @@
     "título largo (71)"
    ],
    [
-    "topics/analisis-fundamental/index.html",
-    "título largo (88)"
-   ],
-   [
-    "topics/trading-para-principiantes/index.html",
-    "título largo (78)"
-   ],
-   [
-    "topics/etf-y-fondos/index.html",
-    "título largo (71)"
-   ],
-   [
-    "topics/inflacion-y-ahorro/index.html",
-    "título largo (87)"
-   ],
-   [
-    "topics/bienes-raices-en-bolsa/index.html",
-    "título largo (81)"
-   ],
-   [
-    "topics/empezar-a-invertir/index.html",
-    "título largo (71)"
-   ],
-   [
-    "temas/analisis-fundamental/index.html",
-    "título largo (86)"
-   ],
-   [
-    "temas/trading-para-principiantes/index.html",
-    "título largo (81)"
-   ],
-   [
-    "temas/etf-y-fondos/index.html",
-    "título largo (71)"
-   ],
-   [
-    "temas/inflacion-y-ahorro/index.html",
-    "título largo (82)"
-   ],
-   [
-    "temas/bienes-raices-en-bolsa/index.html",
-    "título largo (73)"
-   ],
-   [
-    "temas/empezar-a-invertir/index.html",
-    "título largo (75)"
-   ],
-   [
-    "aprende/como-leer-un-balance-de-una-empresa/index.html",
+    "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
     "título largo (77)"
    ],
    [
-    "aprende/trading-para-principiantes-ordenes-y-gestion-del-riesgo/index.html",
-    "título largo (90)"
+    "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
+    "título largo (76)"
    ],
    [
-    "aprende/etf-o-fondo-indexado-diferencias/index.html",
+    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
+    "título largo (85)"
+   ],
+   [
+    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
+    "título largo (82)"
+   ],
+   [
+    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
+    "título largo (77)"
+   ],
+   [
+    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/index.html",
     "título largo (78)"
    ],
    [
-    "aprende/etf-o-fondo-indexado-diferencias/index.html",
-    "descripción fuera de 40-175 (182)"
+    "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
+    "título largo (91)"
    ],
    [
-    "aprende/invertir-en-dividendos-para-principiantes/index.html",
-    "título largo (83)"
+    "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
+    "título largo (81)"
    ],
    [
-    "aprende/invertir-en-dividendos-para-principiantes/index.html",
-    "descripción fuera de 40-175 (189)"
+    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
+    "título largo (76)"
    ],
    [
-    "aprende/como-invertir-en-la-bolsa-de-estados-unidos-desde-cero/index.html",
-    "título largo (83)"
+    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
+    "título largo (71)"
    ],
    [
-    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
-    "título largo (99)"
+    "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/index.html",
+    "título largo (77)"
    ],
    [
-    "aprende/roth-ira-y-cuentas-de-jubilacion-en-estados-unidos/index.html",
-    "descripción fuera de 40-175 (187)"
+    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
+    "título largo (78)"
    ],
    [
-    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
-    "título largo (94)"
+    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
+    "título largo (76)"
    ],
    [
-    "aprende/como-invertir-en-estados-unidos-siendo-hispano-itin/index.html",
-    "descripción fuera de 40-175 (187)"
+    "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
+    "título largo (76)"
+   ],
+   [
+    "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/index.html",
+    "título largo (73)"
+   ],
+   [
+    "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
+    "título largo (84)"
+   ],
+   [
+    "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
+    "título largo (75)"
+   ],
+   [
+    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/index.html",
+    "título largo (79)"
+   ],
+   [
+    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/index.html",
+    "título largo (86)"
+   ],
+   [
+    "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
+    "título largo (78)"
+   ],
+   [
+    "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/en/index.html",
+    "título largo (75)"
+   ],
+   [
+    "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/index.html",
+    "título largo (72)"
+   ],
+   [
+    "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/en/index.html",
+    "título largo (72)"
    ]
   ],
   "duplicados": []
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

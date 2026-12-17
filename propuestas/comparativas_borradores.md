@@ -1,12 +1,12 @@
-# Borrador de comparativa: Ahorrar vs invertir
+# Borrador de comparativa: Acciones vs ETF
 
-> propuesta · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> propuesta · Equipo Bóveda · Valmont & Co. · generado el 2026-12-17
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
-## ES: Ahorrar vs invertir
+## ES: Acciones vs ETF
 _(redacción: plantilla con datos reales)_
 
-# Ahorrar vs invertir
+# Acciones vs ETF
 
 | Criterio | Opción A | Opción B |
 |---|---|---|
@@ -26,10 +26,10 @@ Enlace al recurso gratis y al producto más adecuado: https://valmontco.com/p/be
 
 Contenido educativo, no es asesoramiento financiero. Invertir implica riesgo de pérdida.
 
-## EN: Saving vs investing
+## EN: Stocks vs ETFs
 _(redacción: plantilla con datos reales)_
 
-# Saving vs investing
+# Stocks vs ETFs
 
 | Criterio | Opción A | Opción B |
 |---|---|---|

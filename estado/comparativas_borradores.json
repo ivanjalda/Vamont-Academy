@@ -1,13 +1,13 @@
 {
- "resumen": "Borrador de comparativa «Ahorrar vs invertir» listo (esquema)",
+ "resumen": "Borrador de comparativa «Acciones vs ETF» listo (esquema)",
  "acciones": [
-  "Revisar y publicar la comparativa «Ahorrar vs invertir»"
+  "Revisar y publicar la comparativa «Acciones vs ETF»"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 1.5,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "comparativas_borradores",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }
