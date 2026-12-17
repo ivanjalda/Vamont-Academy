@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "id": "complete-trading-guide-spanish-version",
-  "title": "La Ventaja Valmont: Protocolo de Trading de Élite (edición en español)",
+  "date": "2026-12-17",
+  "id": "protect-yourself-from-inflation-english-version-digital-guide",
+  "title": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition)",
   "history": [
     {
       "date": "2026-12-02",
@@ -58,6 +58,10 @@
     {
       "date": "2026-12-16",
       "id": "complete-trading-guide-spanish-version"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "protect-yourself-from-inflation-english-version-digital-guide"
     }
   ]
 }

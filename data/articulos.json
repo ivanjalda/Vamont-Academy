@@ -1,6 +1,85 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "articulos": [
+    {
+      "slug": "el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera",
+      "date": "2026-12-17",
+      "topic": 59,
+      "es": {
+        "title": "El riesgo de divisa: la variable invisible de tu cartera",
+        "summary": "Descubre cómo el tipo de cambio influye en tus inversiones internacionales y aprende a valorar su impacto con total sencillez.",
+        "takeaway": "Invertir a escala internacional implica asumir dos fuerzas simultáneas: el rendimiento del activo y la fluctuación de su divisa.",
+        "sections": [
+          {
+            "heading": "Más allá del precio de la acción",
+            "paragraphs": [
+              "Cuando un inversor decide traspasar las fronteras de su propio país para comprar activos en el extranjero, a menudo se fija únicamente en la calidad del negocio o en su potencial de crecimiento. Sin embargo, existe una fuerza silenciosa que acompaña a cada operación realizada en otra moneda: el tipo de cambio.",
+              "Al adquirir un valor denominado en una moneda distinta a la que utilizas para pagar tus facturas cotidianas, estás realizando dos operaciones en una sola. Por un lado, compras una participación en ese negocio; por otro, adquieres la divisa en la que cotiza. La rentabilidad final que obtengas al repatriar tu capital dependerá tanto del comportamiento de la empresa como de la evolución de esa moneda extranjera respecto al euro."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Un ejemplo práctico con números redondos",
+            "paragraphs": [
+              "Imaginemos que dispones de 1.000 euros y decides invertirlos en una compañía extranjera. En el momento de la compra, el tipo de cambio se sitúa a la par: 1 euro equivale exactamente a 1 dólar. Con tus 1.000 euros adquieres acciones por un valor total de 1.000 dólares.",
+              "Un año más tarde, la empresa ha obtenido buenos resultados y tus acciones valen 1.200 dólares, lo que representa una subida del 20%. Decides vender para consolidar la ganancia. No obstante, durante ese mismo periodo el euro se ha fortalecido y ahora 1 euro equivale a 1,20 dólares. Al convertir esos 1.200 dólares a tu moneda local, recibes exactamente 1.000 euros. A pesar de haber acertado con el negocio, el movimiento de la divisa ha neutralizado toda la revalorización acumulada.",
+              "Este efecto también puede funcionar en sentido contrario. Si la moneda extranjera se revaloriza frente al euro, tus ganancias se verán impulsadas por un viento de cola adicional."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Estrategias para gestionar el tipo de cambio",
+            "paragraphs": [
+              "El riesgo de divisa no debe verse como un obstáculo insuperable, sino como un factor que exige criterio y coherencia con tus objetivos temporales.",
+              "En los mercados financieros existen diversas alternativas para afrontar esta circunstancia:",
+              "Diversificación natural: a largo plazo, las oscilaciones de las monedas tienden a equilibrarse entre sí dentro de una cartera global bien repartida.",
+              "Fondos con cobertura: son vehículos que utilizan contratos financieros para neutralizar el impacto del tipo de cambio, asegurando que tu rendimiento dependa solo del activo subyacente.",
+              "Coste de la protección: cubrir la divisa no es gratuito; conlleva costes recurrentes que pueden restar rentabilidad si el horizonte temporal es muy dilatado."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 411,
+        "html": "<h3>Más allá del precio de la acción</h3><p>Cuando un inversor decide traspasar las fronteras de su propio país para comprar activos en el extranjero, a menudo se fija únicamente en la calidad del negocio o en su potencial de crecimiento. Sin embargo, existe una fuerza silenciosa que acompaña a cada operación realizada en otra moneda: el tipo de cambio.</p><p>Al adquirir un valor denominado en una moneda distinta a la que utilizas para pagar tus facturas cotidianas, estás realizando dos operaciones en una sola. Por un lado, compras una participación en ese negocio; por otro, adquieres la divisa en la que cotiza. La rentabilidad final que obtengas al repatriar tu capital dependerá tanto del comportamiento de la empresa como de la evolución de esa moneda extranjera respecto al euro.</p><h3>Un ejemplo práctico con números redondos</h3><p>Imaginemos que dispones de 1.000 euros y decides invertirlos en una compañía extranjera. En el momento de la compra, el tipo de cambio se sitúa a la par: 1 euro equivale exactamente a 1 dólar. Con tus 1.000 euros adquieres acciones por un valor total de 1.000 dólares.</p><p>Un año más tarde, la empresa ha obtenido buenos resultados y tus acciones valen 1.200 dólares, lo que representa una subida del 20%. Decides vender para consolidar la ganancia. No obstante, durante ese mismo periodo el euro se ha fortalecido y ahora 1 euro equivale a 1,20 dólares. Al convertir esos 1.200 dólares a tu moneda local, recibes exactamente 1.000 euros. A pesar de haber acertado con el negocio, el movimiento de la divisa ha neutralizado toda la revalorización acumulada.</p><p>Este efecto también puede funcionar en sentido contrario. Si la moneda extranjera se revaloriza frente al euro, tus ganancias se verán impulsadas por un viento de cola adicional.</p><h3>Estrategias para gestionar el tipo de cambio</h3><p>El riesgo de divisa no debe verse como un obstáculo insuperable, sino como un factor que exige criterio y coherencia con tus objetivos temporales.</p><p>En los mercados financieros existen diversas alternativas para afrontar esta circunstancia:</p><p>Diversificación natural: a largo plazo, las oscilaciones de las monedas tienden a equilibrarse entre sí dentro de una cartera global bien repartida.</p><p>Fondos con cobertura: son vehículos que utilizan contratos financieros para neutralizar el impacto del tipo de cambio, asegurando que tu rendimiento dependa solo del activo subyacente.</p><p>Coste de la protección: cubrir la divisa no es gratuito; conlleva costes recurrentes que pueden restar rentabilidad si el horizonte temporal es muy dilatado.</p><p><strong>Idea clave:</strong> Invertir a escala internacional implica asumir dos fuerzas simultáneas: el rendimiento del activo y la fluctuación de su divisa.</p>"
+      },
+      "en": {
+        "title": "Currency Risk: The Invisible Factor in Global Portfolios",
+        "summary": "Discover how foreign exchange swings can alter your international investment returns and explore simple ways to navigate currency exposure.",
+        "takeaway": "Every international investment carries a dual outcome: the performance of the asset itself and the movement of the foreign currency.",
+        "sections": [
+          {
+            "heading": "Looking Beyond the Asset Price",
+            "paragraphs": [
+              "When investors look past domestic borders to acquire assets in foreign markets, they often focus exclusively on business fundamentals, revenue growth, or competitive strength. Yet an invisible force quietly accompanies every international transaction: exchange rate movement.",
+              "Whenever you buy an asset denominated in a currency different from the one you spend in daily life, you are essentially making two financial decisions at once. First, you invest in the business itself. Second, you take on exposure to that foreign currency. The ultimate return you realize when converting your funds back home depends equally on asset performance and currency fluctuations."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "A Straightforward Example with Round Figures",
+            "paragraphs": [
+              "Consider an American investor who allocates $1,000 to purchase shares in an overseas firm. At the time of purchase, assume an even exchange rate where $1.00 buys exactly 1 unit of foreign currency. The initial investment therefore purchases 1,000 units of that foreign asset.",
+              "One year later, the company performs well, and the asset value rises by 20% to 1,200 foreign units. The investor decides to sell and bring the proceeds back home. However, during that same year, the US dollar strengthened: it now takes 1.20 foreign units to buy $1.00. Converting the 1,200 foreign units back into dollars yields exactly $1,000. Despite a solid 20% gain in local terms, the net return in dollars is zero.",
+              "This dynamic also works in reverse. When the foreign currency strengthens against the dollar, international holdings receive an added boost that enhances overall portfolio performance."
+            ],
+            "bullets": []
+          },
+          {
+            "heading": "Practical Ways to Navigate Currency Fluctuations",
+            "paragraphs": [
+              "Currency exposure is not necessarily a threat to avoid, but rather a permanent structural characteristic of global investing that requires clear thinking.",
+              "Investors generally encounter three main paths to manage this dynamic:",
+              "Natural diversification: over extended periods, currency variations across multiple countries often offset one another within a balanced global portfolio.",
+              "Currency-hedged funds: these vehicles use contractual agreements to neutralize foreign exchange moves, tracking the local return of the underlying assets.",
+              "Hedging expenses: protecting against currency swings carries built-in costs that can gradually erode net returns across multi-decade investment horizons."
+            ],
+            "bullets": []
+          }
+        ],
+        "words": 361,
+        "html": "<h3>Looking Beyond the Asset Price</h3><p>When investors look past domestic borders to acquire assets in foreign markets, they often focus exclusively on business fundamentals, revenue growth, or competitive strength. Yet an invisible force quietly accompanies every international transaction: exchange rate movement.</p><p>Whenever you buy an asset denominated in a currency different from the one you spend in daily life, you are essentially making two financial decisions at once. First, you invest in the business itself. Second, you take on exposure to that foreign currency. The ultimate return you realize when converting your funds back home depends equally on asset performance and currency fluctuations.</p><h3>A Straightforward Example with Round Figures</h3><p>Consider an American investor who allocates $1,000 to purchase shares in an overseas firm. At the time of purchase, assume an even exchange rate where $1.00 buys exactly 1 unit of foreign currency. The initial investment therefore purchases 1,000 units of that foreign asset.</p><p>One year later, the company performs well, and the asset value rises by 20% to 1,200 foreign units. The investor decides to sell and bring the proceeds back home. However, during that same year, the US dollar strengthened: it now takes 1.20 foreign units to buy $1.00. Converting the 1,200 foreign units back into dollars yields exactly $1,000. Despite a solid 20% gain in local terms, the net return in dollars is zero.</p><p>This dynamic also works in reverse. When the foreign currency strengthens against the dollar, international holdings receive an added boost that enhances overall portfolio performance.</p><h3>Practical Ways to Navigate Currency Fluctuations</h3><p>Currency exposure is not necessarily a threat to avoid, but rather a permanent structural characteristic of global investing that requires clear thinking.</p><p>Investors generally encounter three main paths to manage this dynamic:</p><p>Natural diversification: over extended periods, currency variations across multiple countries often offset one another within a balanced global portfolio.</p><p>Currency-hedged funds: these vehicles use contractual agreements to neutralize foreign exchange moves, tracking the local return of the underlying assets.</p><p>Hedging expenses: protecting against currency swings carries built-in costs that can gradually erode net returns across multi-decade investment horizons.</p><p><strong>Key takeaway:</strong> Every international investment carries a dual outcome: the performance of the asset itself and the movement of the foreign currency.</p>"
+      }
+    },
     {
       "slug": "desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa",
       "date": "2026-12-16",
