@@ -331,6 +331,10 @@ def page_html(p):
     lang = p["lang"] if p.get("lang") in ("es", "en") else "es"
     tx = PAGE_TXT[lang]
     title = e(p["title"])
+    # Título corto solo para Google (data/titulos_fichas.json): el nombre del producto, el h1, og:title,
+    # los datos de producto y el feed de Merchant siguen igual. Con la marca detrás si cabe en 65 caracteres.
+    corto = ((load_json("titulos_fichas.json", {}) or {}).get("titulos") or {}).get(p["id"])
+    title_tag = (e(corto) + (" · Valmont &amp; Co." if len(corto) + 16 <= 65 else "")) if corto else f"{title} · Valmont &amp; Co."
     plain_body = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p.get("body", "")))).strip()
     desc = e(plain_body[:155])
     img = f"{SITE}/{p['images'][0]}" if p.get("images") else f"{SITE}/assets/og.jpg"
@@ -376,7 +380,7 @@ def page_html(p):
         act += f'<p><a href="{SITE}/p/{other}/" hreflang="{o_lang}">{"Read it in Spanish →" if lang == "en" else "Léelo en inglés →"}</a></p>'
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} · Valmont &amp; Co.</title><meta name="description" content="{desc}">
+<title>{title_tag}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{e(img)}">
 <meta property="og:type" content="product"><meta property="og:url" content="{url}">
