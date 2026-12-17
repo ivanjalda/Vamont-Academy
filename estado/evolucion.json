@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "estado": "ok",
  "resumen": "9 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -76,22 +76,22 @@
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
-   "unidad": "asistente-telegram.yml",
-   "tipo": "workflow",
-   "score": 63,
-   "area": "Comunidad y soporte",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
-   "sustitutos": [],
-   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
-  },
-  {
    "unidad": "mantenimiento.yml",
    "tipo": "workflow",
    "score": 65,
    "area": "Fiabilidad y coste",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "asistente-telegram.yml",
+   "tipo": "workflow",
+   "score": 65,
+   "area": "Comunidad y soporte",
+   "punto_flojo": "fiab",
+   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
    "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
@@ -104,7 +104,7 @@
   "Redes sociales": 56,
   "Marketplaces y afiliados": 20,
   "Comunidad y soporte": 26,
-  "Datos y producto": 44,
+  "Datos y producto": 43,
   "Calidad y cumplimiento": 80,
   "Fiabilidad y coste": 191,
   "Analítica y competencia": 20,
