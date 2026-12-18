@@ -54,7 +54,7 @@
       "es": {
         "slug": "como-empezar-a-invertir-con-poco-dinero",
         "title": "Cómo empezar a invertir con poco dinero en EE. UU.",
-        "desc": "Guía en español para empezar a invertir en EE. UU. con poco dinero: colchón de emergencia, cuenta de bolsa, ETF, fracciones de acciones y errores que debes evitar.",
+        "desc": "Guía en español para empezar a invertir en EE. UU. con poco dinero: colchón de emergencia, cuenta de bolsa, ETF, fracciones de acciones y errores a evitar.",
         "h1": "Cómo empezar a invertir con poco dinero",
         "intro": "No hacen falta miles de dólares para empezar. Hace falta un orden claro de pasos y la constancia de repetirlos cada mes.",
         "sections": [
@@ -1031,6 +1031,139 @@
         "products": [
           "get-to-know-the-stock-market-spanish-version",
           "el-abc-de-la-bolsa"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
+    },
+    {
+      "id": "best-books",
+      "en": {
+        "slug": "best-books-to-learn-investing",
+        "title": "Best Books to Learn Investing in the U.S. for Beginners",
+        "desc": "The classic books to learn investing in the U.S. (Bogle, Malkiel, Graham, Lynch, Housel): what each one teaches, who it suits and the order to read them.",
+        "h1": "The best books to learn investing (and the order to read them)",
+        "intro": "A good book saves you years of expensive mistakes. These are the classics most U.S. investors start with, what each one teaches and which one fits you best, plus where our short practical guides fit in.",
+        "sections": [
+          {
+            "h": "Start with one book, not ten",
+            "p": "Pick the book that matches your goal: a simple long-term plan, understanding how the market works, or learning to analyze companies. Read it, apply one idea, and then move on to the next. Reading ten books without acting teaches less than reading one and opening your first account."
+          },
+          {
+            "h": "1. The Little Book of Common Sense Investing — John C. Bogle",
+            "p": "Written by the founder of Vanguard, it makes the case for owning the whole market through low-cost index funds and keeping costs down. It is short and clear: a very good first book if you want a simple plan you can follow for decades."
+          },
+          {
+            "h": "2. A Random Walk Down Wall Street — Burton G. Malkiel",
+            "p": "First published in 1973 and updated many times since, it explains how stocks, bonds and funds work, why beating the market consistently is so hard and how to build a diversified portfolio. Ideal if you want to understand the whole picture before you invest."
+          },
+          {
+            "h": "3. The Intelligent Investor — Benjamin Graham",
+            "p": "Published in 1949, it is the book Warren Buffett credits for his investing philosophy. It introduces the margin of safety and the idea of Mr. Market, the moody partner you don't have to listen to. It is denser than the others, so many readers choose the edition with Jason Zweig's modern commentary."
+          },
+          {
+            "h": "4. One Up On Wall Street — Peter Lynch",
+            "p": "The former manager of Fidelity's Magellan Fund explains how to find companies you already understand from everyday life and how to check whether they are good businesses. Useful once you want to pick individual stocks."
+          },
+          {
+            "h": "5. The Psychology of Money — Morgan Housel",
+            "p": "Published in 2020, it is not a book about stocks but about behavior: patience, risk, envy and why knowing what to do is easier than doing it. It helps you stick to your plan when the market falls."
+          },
+          {
+            "h": "Where Valmont's guides fit",
+            "p": "The classics explain the ideas; our guides are short and practical, written for beginners in the U.S. in English and Spanish: how the market works, how to open an account and how to take your first steps with a clear order. They do not replace the classics; they help you put them into practice. You can start with the free introduction."
+          },
+          {
+            "h": "Be careful with books that promise easy money",
+            "p": "Distrust any book or course that promises guaranteed returns, quick profits or a secret system. Investing involves the risk of losing money, and the good books say so clearly."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is the best investing book for a complete beginner?",
+            "a": "Many beginners start with The Little Book of Common Sense Investing by John C. Bogle, because it is short and gives a simple long-term plan. If you prefer to understand how the whole market works first, A Random Walk Down Wall Street is a good alternative."
+          },
+          {
+            "q": "Should I read The Intelligent Investor first?",
+            "a": "It is a classic, but it is dense. Many readers enjoy it more after a simpler book, and the edition with Jason Zweig's commentary makes it easier to follow."
+          },
+          {
+            "q": "Are these books available in Spanish?",
+            "a": "Yes. Most have Spanish translations, such as El inversor inteligente, Un paseo aleatorio por Wall Street and La psicología del dinero."
+          },
+          {
+            "q": "Is reading a book enough to start investing?",
+            "a": "A book gives you the ideas, but you learn by applying them carefully: an emergency fund first, then a brokerage account and small regular investments in diversified funds. This is educational content, not personalized financial advice."
+          }
+        ],
+        "products": [
+          "the-abcs-of-the-digital-stock-market-english-version",
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "mejores-libros-para-aprender-a-invertir",
+        "title": "Mejores libros para aprender a invertir (EE. UU.)",
+        "desc": "Los libros clásicos para aprender a invertir (Bogle, Malkiel, Graham, Lynch, Housel): qué enseña cada uno, para quién es y en qué orden leerlos.",
+        "h1": "Los mejores libros para aprender a invertir (y en qué orden leerlos)",
+        "intro": "Un buen libro te ahorra años de errores caros. Estos son los clásicos con los que empiezan muchos inversores en Estados Unidos, qué enseña cada uno y cuál te encaja mejor, además de dónde encajan nuestras guías prácticas.",
+        "sections": [
+          {
+            "h": "Empieza por un libro, no por diez",
+            "p": "Elige el libro según tu objetivo: un plan sencillo a largo plazo, entender cómo funciona la bolsa o aprender a analizar empresas. Léelo, aplica una idea y pasa al siguiente. Leer diez libros sin actuar enseña menos que leer uno y abrir tu primera cuenta."
+          },
+          {
+            "h": "1. El pequeño libro para invertir con sentido común — John C. Bogle",
+            "p": "Lo escribió el fundador de Vanguard y defiende tener todo el mercado con fondos indexados baratos y vigilar los costes. Es corto y claro: un muy buen primer libro si quieres un plan sencillo para seguir durante décadas."
+          },
+          {
+            "h": "2. Un paseo aleatorio por Wall Street — Burton G. Malkiel",
+            "p": "Publicado por primera vez en 1973 y actualizado muchas veces, explica cómo funcionan las acciones, los bonos y los fondos, por qué es tan difícil ganar al mercado de forma constante y cómo montar una cartera diversificada. Ideal si quieres entender el conjunto antes de invertir."
+          },
+          {
+            "h": "3. El inversor inteligente — Benjamin Graham",
+            "p": "Publicado en 1949, es el libro al que Warren Buffett atribuye su forma de invertir. Presenta el margen de seguridad y la idea del señor Mercado, ese socio de humor cambiante al que no tienes por qué hacer caso. Es más denso que los demás, por eso muchos lectores eligen la edición con los comentarios actuales de Jason Zweig."
+          },
+          {
+            "h": "4. Un paso por delante de Wall Street — Peter Lynch",
+            "p": "El antiguo gestor del fondo Magellan de Fidelity explica cómo encontrar empresas que ya conoces por tu día a día y cómo comprobar si son buenos negocios. Útil cuando quieras elegir acciones concretas."
+          },
+          {
+            "h": "5. La psicología del dinero — Morgan Housel",
+            "p": "Publicado en 2020, no habla de acciones sino de comportamiento: paciencia, riesgo, envidia y por qué saber qué hacer es más fácil que hacerlo. Te ayuda a mantener tu plan cuando la bolsa cae."
+          },
+          {
+            "h": "Dónde encajan las guías de Valmont",
+            "p": "Los clásicos explican las ideas; nuestras guías son cortas y prácticas, escritas en español e inglés para quien empieza en EE. UU.: cómo funciona la bolsa, cómo abrir una cuenta y cómo dar los primeros pasos con un orden claro. No sustituyen a los clásicos; te ayudan a ponerlos en práctica. Puedes empezar por la introducción gratis."
+          },
+          {
+            "h": "Cuidado con los libros que prometen dinero fácil",
+            "p": "Desconfía de cualquier libro o curso que prometa ganancias garantizadas, beneficios rápidos o un sistema secreto. Invertir conlleva riesgo de perder dinero, y los buenos libros lo dicen con claridad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Cuál es el mejor libro de inversión para empezar desde cero?",
+            "a": "Muchos principiantes empiezan con El pequeño libro para invertir con sentido común, de John C. Bogle, porque es corto y da un plan sencillo a largo plazo. Si prefieres entender antes cómo funciona todo el mercado, Un paseo aleatorio por Wall Street es una buena alternativa."
+          },
+          {
+            "q": "¿Debo leer primero El inversor inteligente?",
+            "a": "Es un clásico, pero es denso. Muchos lectores lo disfrutan más después de un libro sencillo, y la edición con los comentarios de Jason Zweig lo hace más fácil de seguir."
+          },
+          {
+            "q": "¿Estos libros están en español?",
+            "a": "Sí. La mayoría tiene traducción al español, como El inversor inteligente, Un paseo aleatorio por Wall Street y La psicología del dinero."
+          },
+          {
+            "q": "¿Basta con leer un libro para empezar a invertir?",
+            "a": "Un libro te da las ideas, pero se aprende aplicándolas con prudencia: primero un fondo de emergencia, luego una cuenta en un bróker y aportaciones pequeñas y regulares a fondos diversificados. Es contenido educativo, no asesoramiento financiero personalizado."
+          }
+        ],
+        "products": [
+          "el-abc-de-la-bolsa",
+          "get-to-know-the-stock-market-spanish-version",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
         ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
