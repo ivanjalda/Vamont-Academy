@@ -1,7 +1,8 @@
 {
   "date": "2026-12-18",
-  "time": "2026-12-18 12:36 UTC",
+  "time": "2026-12-18 19:19 UTC",
   "problems": [
+    "Redes: Facebook e Instagram (la llave de Meta no vale) falló en 6 de las últimas 6 publicaciones:\n   - 2026-12-15-20: no encuentro la página de Facebook «Valmont & Co.» con esa llave\n   - 2026-12-16-13: no encuentro la página de Facebook «Valmont & Co.» con esa llave\n   - 2026-12-16-20: no encuentro la página de Facebook «Valmont & Co.» con esa llave",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
@@ -13,10 +14,11 @@
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
     "motores de GitHub: 15 revisados",
-    "enlaces: 117 páginas y 178 direcciones internas comprobadas"
+    "enlaces: 119 páginas y 182 direcciones internas comprobadas"
   ],
   "notified": "2026-12-18",
   "notified_problems": [
+    "Redes: Facebook e Instagram (la llave de Meta no vale) falló en 6 de las últimas 6 publicaciones:\n   - 2026-12-15-20: no encuentro la página de Facebook «Valmont & Co.» con esa llave\n   - 2026-12-16-13: no encuentro la página de Facebook «Valmont & Co.» con esa llave\n   - 2026-12-16-20: no encuentro la página de Facebook «Valmont & Co.» con esa llave",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }
