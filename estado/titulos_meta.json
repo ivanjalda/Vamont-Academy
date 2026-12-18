@@ -1,24 +1,32 @@
 {
  "estado": "aviso",
- "resumen": "117 páginas revisadas · 34 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "123 páginas revisadas · 35 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
+   [
+    "links/index.html",
+    "descripción fuera de 40-175 (24)"
+   ],
+   [
+    "links/en/index.html",
+    "descripción fuera de 40-175 (19)"
+   ],
    [
     "esparta/index.html",
     "título largo (91)"
    ],
    [
-    "esparta/mentalidad-espartana/index.html",
-    "título largo (72)"
+    "esparta/el-hombre-que-quieres-ser/index.html",
+    "título largo (71)"
    ],
    [
     "esparta/rutina-de-manana/index.html",
     "título largo (78)"
    ],
    [
-    "esparta/el-hombre-que-quieres-ser/index.html",
-    "título largo (71)"
+    "esparta/mentalidad-espartana/index.html",
+    "título largo (72)"
    ],
    [
     "esparta/en/index.html",
@@ -33,28 +41,8 @@
     "título largo (71)"
    ],
    [
-    "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
-    "título largo (77)"
-   ],
-   [
-    "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
-    "título largo (76)"
-   ],
-   [
-    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
-    "título largo (85)"
-   ],
-   [
-    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
-    "título largo (82)"
-   ],
-   [
-    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
-    "título largo (77)"
-   ],
-   [
-    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/index.html",
-    "título largo (78)"
+    "learn/best-books-to-learn-investing/index.html",
+    "título largo (71)"
    ],
    [
     "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
@@ -65,24 +53,12 @@
     "título largo (81)"
    ],
    [
-    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
-    "título largo (76)"
+    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
+    "título largo (85)"
    ],
    [
-    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-    "título largo (71)"
-   ],
-   [
-    "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/index.html",
-    "título largo (77)"
-   ],
-   [
-    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
-    "título largo (78)"
-   ],
-   [
-    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
-    "título largo (76)"
+    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
+    "título largo (82)"
    ],
    [
     "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
@@ -93,20 +69,24 @@
     "título largo (73)"
    ],
    [
-    "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
-    "título largo (84)"
+    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
+    "título largo (76)"
    ],
    [
-    "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html",
-    "título largo (75)"
+    "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
+    "título largo (71)"
    ],
    [
-    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/index.html",
-    "título largo (79)"
+    "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/index.html",
+    "título largo (77)"
    ],
    [
-    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/index.html",
-    "título largo (86)"
+    "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
+    "título largo (72)"
+   ],
+   [
+    "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
+    "título largo (76)"
    ],
    [
     "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
@@ -117,12 +97,32 @@
     "título largo (75)"
    ],
    [
-    "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/index.html",
-    "título largo (72)"
+    "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/index.html",
+    "título largo (77)"
    ],
    [
-    "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/en/index.html",
-    "título largo (72)"
+    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/index.html",
+    "título largo (79)"
+   ],
+   [
+    "articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/index.html",
+    "título largo (86)"
+   ],
+   [
+    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
+    "título largo (78)"
+   ],
+   [
+    "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
+    "título largo (76)"
+   ],
+   [
+    "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+    "título largo (77)"
+   ],
+   [
+    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
+    "título largo (77)"
    ]
   ],
   "duplicados": []
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

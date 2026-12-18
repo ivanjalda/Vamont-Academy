@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "121 archivos revisados · 4 con frases que parecen promesa de ganancias",
+ "resumen": "127 archivos revisados · 7 con frases que parecen promesa de ganancias",
  "acciones": [
   "Reescribir sin promesas: index.html → ['100% seguro']"
  ],
@@ -9,6 +9,18 @@
    "index.html",
    [
     "100% seguro"
+   ]
+  ],
+  [
+   "learn/inflation-protection-guide-for-savers/index.html",
+   [
+    "guaranteed"
+   ]
+  ],
+  [
+   "aprende/guia-proteger-ahorros-de-la-inflacion-para-ahorradores/index.html",
+   [
+    "garantizadas"
    ]
   ],
   [
@@ -34,15 +46,22 @@
     "guarantees",
     "risk-free"
    ]
+  ],
+  [
+   "data/guias_seo.json",
+   [
+    "garantizadas",
+    "guaranteed"
+   ]
   ]
  ],
  "dueno": [
-  "Revisar y retirar frases con promesas de rentabilidad en: index.html, articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html, articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/en/index.html"
+  "Revisar y retirar frases con promesas de rentabilidad en: index.html, learn/inflation-protection-guide-for-savers/index.html, aprende/guia-proteger-ahorros-de-la-inflacion-para-ahorradores/index.html"
  ],
- "segundos": 0.2,
+ "segundos": 1.3,
  "ventas": false,
  "rol": "Cumplimiento y Calidad",
  "motor": "claims_cumplimiento",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Cumplimiento y Calidad"
 }

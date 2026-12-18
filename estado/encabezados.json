@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "47 páginas con problemas de encabezados de 117",
+ "resumen": "49 páginas con problemas de encabezados de 123",
  "detalle": [
   [
    "googleca7daaefe3656615.html",
@@ -11,11 +11,11 @@
    "H1=0"
   ],
   [
-   "aprende/index.html",
+   "glossary/index.html",
    "salto de nivel"
   ],
   [
-   "p/learn-about-the-stock-market-course-in-spanish/index.html",
+   "p/trading-course-in-spanish/index.html",
    "salto de nivel"
   ],
   [
@@ -27,23 +27,11 @@
    "salto de nivel"
   ],
   [
+   "p/guide-to-real-estate-on-the-stock-market/index.html",
+   "salto de nivel"
+  ],
+  [
    "p/get-to-know-the-stock-market-spanish-version/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/protect-yourself-against-inflation-spanish-version/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/real-estate-courses-on-the-stock-market-in-spanish/index.html",
-   "salto de nivel"
-  ],
-  [
-   "p/trading-course-in-spanish/index.html",
    "salto de nivel"
   ],
   [
@@ -51,11 +39,27 @@
    "salto de nivel"
   ],
   [
+   "p/real-estate-courses-on-the-stock-market-in-spanish/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/protect-yourself-against-inflation-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
    "p/complete-trading-guide-spanish-version/index.html",
    "salto de nivel"
   ],
   [
-   "p/guide-to-real-estate-on-the-stock-market/index.html",
+   "p/learn-about-the-stock-market-course-in-spanish/index.html",
+   "salto de nivel"
+  ],
+  [
+   "p/beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version/index.html",
+   "salto de nivel"
+  ],
+  [
+   "learn/index.html",
    "salto de nivel"
   ],
   [
@@ -63,19 +67,15 @@
    "salto de nivel"
   ],
   [
-   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+   "aprende/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/index.html",
+   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
-   "salto de nivel"
-  ],
-  [
-   "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/en/index.html",
+   "articulos/la-bola-de-nieve-financiera-como-el-interes-compuesto-multiplica-tu-di/en/index.html",
    "salto de nivel"
   ],
   [
@@ -87,19 +87,19 @@
    "salto de nivel"
   ],
   [
-   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
+   "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
+   "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
+   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
    "salto de nivel"
   ],
   [
-   "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/index.html",
+   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
    "salto de nivel"
   ]
  ],
@@ -110,6 +110,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "encabezados",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

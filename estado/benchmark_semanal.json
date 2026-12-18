@@ -13,6 +13,11 @@
    "fecha": "2026-12-11",
    "propias": 2,
    "media_competidores": 3.7
+  },
+  {
+   "fecha": "2026-12-18",
+   "propias": 2,
+   "media_competidores": 3.7
   }
  ],
  "estado": "ok",
@@ -20,6 +25,6 @@
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "benchmark_semanal",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Analista de Conversión"
 }

@@ -12,8 +12,8 @@
   "distribucion": {
    "0": 1,
    "1": 33,
-   "2": 49,
-   "3": 30
+   "2": 53,
+   "3": 32
   },
   "inalcanzables": 2
  },
@@ -21,6 +21,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "profundidad_clics",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

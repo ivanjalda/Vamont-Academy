@@ -1,15 +1,15 @@
 {
  "estado": "ok",
- "resumen": "Sin euros ni fechas europeas en páginas EN; 14 páginas ES con euros (decidir si usar dólares para EE. UU.)",
+ "resumen": "Sin euros ni fechas europeas en páginas EN; 15 páginas ES con euros (decidir si usar dólares para EE. UU.)",
  "acciones": [],
  "detalle": [],
  "metricas": {
-  "paginas_es_con_euros": 14
+  "paginas_es_con_euros": 15
  },
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": true,
  "rol": "Editor jefe",
  "motor": "localizacion_ejemplos",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Editor jefe"
 }

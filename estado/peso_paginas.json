@@ -1,11 +1,19 @@
 {
  "estado": "aviso",
- "resumen": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: articulos/index.html (16 KB)",
+ "resumen": "127 imágenes · 54 de más de 600 KB · 1 PNG pesados sin WebP · página HTML más pesada: aprende/guia-proteger-ahorros-de-la-inflacion-para-ahorradores/index.html (17 KB)",
  "acciones": [
   "Convertir a WebP: assets/brand/vc-seal.png"
  ],
  "detalle": {
   "paginas": [
+   [
+    17,
+    "aprende/guia-proteger-ahorros-de-la-inflacion-para-ahorradores/index.html"
+   ],
+   [
+    16,
+    "learn/inflation-protection-guide-for-savers/index.html"
+   ],
    [
     16,
     "articulos/index.html"
@@ -17,14 +25,6 @@
    [
     15,
     "p/real-estate-courses-on-the-stock-market-in-spanish/index.html"
-   ],
-   [
-    15,
-    "p/guide-to-real-estate-on-the-stock-market/index.html"
-   ],
-   [
-    14,
-    "p/trading-course-in-spanish/index.html"
    ]
   ],
   "grandes": [
@@ -70,10 +70,10 @@
    ]
   ]
  },
- "segundos": 0.3,
+ "segundos": 0.5,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co., Ingeniería Web"
 }

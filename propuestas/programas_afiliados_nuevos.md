@@ -1,6 +1,6 @@
 # Plataformas y programas a abrir este mes
 
-> marketplaces · Equipo Bóveda · Valmont & Co. · generado el 2026-12-10
+> marketplaces · Equipo Bóveda · Valmont & Co. · generado el 2026-12-18
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 Puntuación: gratis (3) + afiliados (2) + inglés (2) + EE. UU. (1) + aún sin abrir (1). Verificar siempre condiciones y comisiones en la web oficial antes de abrir cuenta.
