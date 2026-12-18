@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T19:42:09+00:00",
+ "actualizado": "2026-12-18T00:28:37+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -84,24 +84,39 @@
   ]
  },
  "ejecuciones": {
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T19:25:52Z",
-   "fallos_recientes": 0
-  },
   "redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T19:18:46Z",
+   "fecha": "2026-12-17T23:56:12Z",
    "fallos_recientes": 0
   },
   "academia.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T18:31:11Z",
+   "fecha": "2026-12-17T22:52:49Z",
    "fallos_recientes": 0
   },
   "asistente-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T18:28:12Z",
+   "fecha": "2026-12-17T22:49:38Z",
+   "fallos_recientes": 0
+  },
+  "publicar-web.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T20:18:33Z",
+   "fallos_recientes": 0
+  },
+  "aprendizaje.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:45:20Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:42:17Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:25:52Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
@@ -124,16 +139,6 @@
    "fecha": "2026-12-17T14:34:06Z",
    "fallos_recientes": 0
   },
-  "publicar-web.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T13:20:49Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:53:02Z",
-   "fallos_recientes": 0
-  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T11:53:18Z",
@@ -142,16 +147,6 @@
   "viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T11:48:15Z",
-   "fallos_recientes": 0
-  },
-  "aprendizaje.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T22:38:45Z",
-   "fallos_recientes": 0
-  },
-  "prediccion-semanal.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T05:02:57Z",
    "fallos_recientes": 0
   }
  },
