@@ -219,13 +219,16 @@ def check_social(problems, ok):
     log_items = [x for x in (st.get("log", []) or []) if x.get("decision") not in (None, "", "cancelada")][-6:]
     fails = {}
     for x in log_items:
+        if x.get("meta_error"):          # la llave de Meta no vale: no sale ni en Facebook ni en Instagram
+            fails.setdefault("meta", []).append(f"{x.get('slot')}: {str(x['meta_error'])[:90]}")
         for net in ("instagram", "facebook", "threads", "tiktok"):
             err = x.get(f"{net}_error")
             if err:
                 fails.setdefault(net, []).append(f"{x.get('slot')}: {str(err)[:90]}")
     for net, errs in fails.items():
         if len(errs) >= 2:
-            problems.append(f"Redes: {net.capitalize()} falló en {len(errs)} de las últimas {len(log_items)} publicaciones:\n   - "
+            name = "Facebook e Instagram (la llave de Meta no vale)" if net == "meta" else net.capitalize()
+            problems.append(f"Redes: {name} falló en {len(errs)} de las últimas {len(log_items)} publicaciones:\n   - "
                             + "\n   - ".join(errs[:3]))
     ok.append(f"redes: turnos de 3 días y últimas {len(log_items)} publicaciones revisadas")
 
