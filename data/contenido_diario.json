@@ -30,7 +30,8 @@
     "2026-12-16-13",
     "2026-12-16-20",
     "2026-12-17-13",
-    "2026-12-17-20"
+    "2026-12-17-20",
+    "2026-12-18-13"
   ],
   "lessons": [
     13,
@@ -82,7 +83,9 @@
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version",
     "real-estate-guide-to-the-stock-market-english-version-digital",
     "protect-yourself-from-inflation-english-version-digital-guide",
-    "get-to-know-the-stock-market-spanish-version"
+    "get-to-know-the-stock-market-spanish-version",
+    "learn-about-the-stock-market-english-version-digital-guide",
+    "el-abc-de-la-bolsa"
   ],
   "log": [
     {
@@ -490,9 +493,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-18-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-18-13",
+      "slot": "2026-12-18-13",
+      "kind": "video",
+      "caption": "The Valmont Initiative: Global Stock Market Fundamentals (English Edition) · El ABC del mercado de valores (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797600036.8750463,
+      "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-english-version-digital-guide",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-18-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 96,
+      "publish_at": 1797607242.6181235
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -613,6 +637,12 @@
       "ts": 1797535103.906444,
       "key": "leccion:24",
       "hash": "859c211d6133b612"
+    },
+    {
+      "id": "2026-12-18-13",
+      "ts": 1797600040.4273658,
+      "key": "video:el-abc-de-la-bolsa+learn-about-the-stock-market-english-version-digital-guide",
+      "hash": "6a619dea45a4f4e6"
     }
   ]
 }
