@@ -277,7 +277,10 @@
           "protect-yourself-against-inflation-spanish-version"
         ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
-      }
+      },
+      "related": [
+        "inflation-guide"
+      ]
     },
     {
       "id": "trading",
@@ -1331,7 +1334,10 @@
           "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
         ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
-      }
+      },
+      "related": [
+        "inflation"
+      ]
     }
   ]
 }
