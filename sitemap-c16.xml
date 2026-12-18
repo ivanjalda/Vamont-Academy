@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap extra de Valmont & Co.: lo amplía solo scripts/c16_seo.py si encuentra páginas fuera de sitemap.xml. El mapa principal es /sitemap.xml -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://valmontco.com/</loc><lastmod>2026-12-18</lastmod></url>
+</urlset>
