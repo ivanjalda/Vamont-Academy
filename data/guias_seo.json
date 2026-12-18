@@ -1167,6 +1167,171 @@
         ],
         "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
       }
+    },
+    {
+      "id": "inflation-guide",
+      "en": {
+        "slug": "inflation-protection-guide-for-savers",
+        "title": "Inflation Protection Guide for Savers",
+        "desc": "Plain guide for U.S. savers: what inflation does to cash and the real tools to fight it (high-yield savings, T-bills, TIPS, I Bonds, index funds). With sources.",
+        "h1": "Inflation protection guide for savers: the real tools, without the hype",
+        "intro": "Prices rise, and money that sits still buys less each year. This guide explains how inflation is measured and the real tools U.S. savers use to protect their buying power, with their limits and risks, and what to avoid.",
+        "sections": [
+          {
+            "h": "What inflation does to cash",
+            "p": "If your savings earn less than inflation, your money loses buying power even though the balance does not drop. The Bureau of Labor Statistics reported that the Consumer Price Index (CPI-U) rose 3.7% over the 12 months ending November 2026 (release of December 10, 2026). If an account paid less than that, the saver fell behind prices over that period."
+          },
+          {
+            "h": "CPI basics: how inflation is measured",
+            "p": "The CPI tracks the average change in prices that urban consumers pay for a basket of goods and services such as housing, food, transport and medical care. The headline figure is the 12-month percentage change. Your personal inflation can differ from the national number depending on where you live and what you buy."
+          },
+          {
+            "h": "Step 1: keep emergency cash where it earns something",
+            "p": "Money you may need soon belongs in safe, liquid places: a high-yield savings account or a money market account at a federally insured bank or credit union. Rates are variable and can fall, and they do not always beat inflation, but they reduce the gap and keep your emergency fund available. Check the insurance coverage rules of your institution."
+          },
+          {
+            "h": "Step 2: Treasury bills for money with a date",
+            "p": "Treasury bills are short-term U.S. government securities that you can hold for weeks or months. They pay a fixed amount at maturity, so they suit money you will need on a known date. A fixed return still can be below inflation, and interest is taxed at the federal level but not at the state level."
+          },
+          {
+            "h": "Step 3: TIPS, bonds that adjust with inflation",
+            "p": "Treasury Inflation-Protected Securities (TIPS) adjust their principal with the CPI, and they pay interest on the adjusted principal. They can be bought through TreasuryDirect or a brokerage. If you sell before maturity, the price can rise or fall with interest rates, so the protection is clearest when you hold to maturity."
+          },
+          {
+            "h": "Step 4: I Bonds, with rules you must know",
+            "p": "Series I savings bonds earn a fixed rate plus an inflation rate that is reset every six months. Rules confirmed on TreasuryDirect: you can buy up to $10,000 in electronic I Bonds per calendar year, you cannot cash them in during the first 12 months, and if you cash them in before 5 years you lose the last 3 months of interest. We do not quote the current rate here because it changes every May and November: read it on the TreasuryDirect rates page."
+          },
+          {
+            "h": "Step 5: stocks and index funds for the long run",
+            "p": "For money you will not need for many years, diversified stock index funds have historically outpaced inflation over long periods, although they can fall sharply in the short term and nothing is guaranteed. Low costs, diversification and regular contributions matter more than predicting the next inflation number."
+          },
+          {
+            "h": "Treasury and municipal bonds: a quick note",
+            "p": "Regular Treasury bonds pay fixed interest, so rising inflation hurts their real value if you sell early, while municipal bonds may offer tax advantages depending on your state and tax bracket. Both can fit a plan, but neither is a direct inflation hedge like TIPS or I Bonds."
+          },
+          {
+            "h": "Beware of inflation-proof promises",
+            "p": "Be careful with anyone who says gold, crypto, a special annuity or a secret strategy is inflation-proof or guaranteed. Gold can go up or down for years, and sales pitches that create urgency are a warning sign. Real protection is boring: cash earning interest, government inflation-linked bonds, and diversified investments held for a long time."
+          },
+          {
+            "h": "Where Valmont's guides fit",
+            "p": "Protecting savings is the first half of the job; the second is learning to invest the money you will not need soon. Our short guides are written for beginners in the U.S. and help you take clear first steps. You can start with the free introduction."
+          },
+          {
+            "h": "Sources and date checked",
+            "p": "Sources checked on 2026-12-18: U.S. Bureau of Labor Statistics, CPI news release (bls.gov/news.release/cpi.nr0.htm), published December 10, 2026; TreasuryDirect, Savings Bonds (treasurydirect.gov/savings-bonds/) and Buying savings bonds (treasurydirect.gov/savings-bonds/buy-a-bond/). Rates change often, so always confirm the current figures on the official sites before you act."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is the best way to protect savings from inflation?",
+            "a": "There is no single best tool. Many savers combine a high-yield savings or money market account for emergencies, inflation-linked Treasuries such as TIPS or I Bonds for safe money, and diversified index funds for the long term. This is educational content, not personalized financial advice."
+          },
+          {
+            "q": "How much can I invest in I Bonds each year?",
+            "a": "TreasuryDirect lets you buy up to $10,000 in electronic I Bonds per calendar year. You cannot redeem them during the first 12 months, and redeeming before 5 years costs the last 3 months of interest."
+          },
+          {
+            "q": "What is the difference between TIPS and I Bonds?",
+            "a": "Both are U.S. Treasury products linked to inflation. TIPS adjust their principal with the CPI and can be traded before maturity at a price that moves with interest rates. I Bonds pay a fixed rate plus an inflation rate, have a purchase limit and cannot be redeemed in the first 12 months."
+          },
+          {
+            "q": "Is gold a good inflation hedge?",
+            "a": "Not reliably. Gold can stay flat or fall for long periods even when prices rise, so it should not be sold as inflation-proof. If you hold any, keep it a small part of a diversified plan."
+          },
+          {
+            "q": "How is inflation measured in the U.S.?",
+            "a": "The Bureau of Labor Statistics publishes the Consumer Price Index (CPI) every month. The most quoted number is the 12-month percentage change in the CPI-U, which was 3.7% for the year ending November 2026."
+          }
+        ],
+        "products": [
+          "the-abcs-of-the-digital-stock-market-english-version",
+          "learn-about-the-stock-market-english-version-digital-guide",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version"
+        ],
+        "free": "the-gateway-to-valmont-global-market-entry-protocol-digital-edition-in-english-free-introduction"
+      },
+      "es": {
+        "slug": "guia-proteger-ahorros-de-la-inflacion-para-ahorradores",
+        "title": "Guía para proteger tus ahorros de la inflación",
+        "desc": "Guía para ahorradores en EE. UU.: qué hace la inflación al efectivo y las herramientas reales (cuenta de alto rendimiento, T-bills, TIPS, I Bonds, fondos).",
+        "h1": "Guía para ahorradores: protege tu dinero de la inflación con herramientas reales",
+        "intro": "Los precios suben y el dinero parado compra menos cada año. Esta guía explica cómo se mide la inflación y qué herramientas reales usan los ahorradores de EE. UU. para proteger su poder de compra, con sus límites y riesgos, y de qué desconfiar.",
+        "sections": [
+          {
+            "h": "Qué le hace la inflación al efectivo",
+            "p": "Si tus ahorros rinden menos que la inflación, tu dinero pierde poder de compra aunque el saldo no baje. La Oficina de Estadísticas Laborales (BLS) informó de que el Índice de Precios al Consumidor (IPC-U) subió un 3,7 % en los 12 meses hasta noviembre de 2026 (publicado el 10 de diciembre de 2026). Si una cuenta pagó menos que eso, el ahorrador se quedó por detrás de los precios en ese periodo."
+          },
+          {
+            "h": "Lo básico del IPC: cómo se mide la inflación",
+            "p": "El IPC mide el cambio medio de los precios que pagan los consumidores urbanos por una cesta de bienes y servicios como vivienda, comida, transporte y atención médica. La cifra que se cita es la variación porcentual a 12 meses. Tu inflación personal puede ser distinta de la nacional según dónde vives y qué compras."
+          },
+          {
+            "h": "Paso 1: tu dinero de emergencia, donde rinda algo",
+            "p": "El dinero que puedes necesitar pronto va en lugares seguros y líquidos: una cuenta de ahorro de alto rendimiento o una cuenta del mercado monetario en un banco o cooperativa con seguro federal. Las tasas son variables, pueden bajar y no siempre superan la inflación, pero reducen la diferencia y mantienen disponible tu fondo de emergencia. Revisa las reglas de cobertura de tu entidad."
+          },
+          {
+            "h": "Paso 2: letras del Tesoro para dinero con fecha",
+            "p": "Las letras del Tesoro (T-bills) son valores del gobierno de EE. UU. a corto plazo, de semanas o meses. Pagan un importe fijo al vencimiento, así que encajan con dinero que necesitarás en una fecha conocida. Un rendimiento fijo puede quedar por debajo de la inflación, y sus intereses tributan a nivel federal pero no estatal."
+          },
+          {
+            "h": "Paso 3: TIPS, bonos que se ajustan a la inflación",
+            "p": "Los TIPS (valores del Tesoro protegidos contra la inflación) ajustan su principal con el IPC y pagan intereses sobre el principal ajustado. Se compran en TreasuryDirect o en un bróker. Si vendes antes del vencimiento, el precio puede subir o bajar con los tipos de interés, así que la protección es más clara si los mantienes hasta el final."
+          },
+          {
+            "h": "Paso 4: I Bonds, con reglas que debes conocer",
+            "p": "Los bonos de ahorro Serie I pagan una tasa fija más una tasa de inflación que se revisa cada seis meses. Reglas confirmadas en TreasuryDirect: puedes comprar hasta 10.000 $ en I Bonds electrónicos por año natural, no puedes cobrarlos durante los primeros 12 meses y, si los cobras antes de 5 años, pierdes los últimos 3 meses de intereses. No citamos aquí la tasa actual porque cambia cada mayo y noviembre: consúltala en la página de tasas de TreasuryDirect."
+          },
+          {
+            "h": "Paso 5: acciones y fondos indexados a largo plazo",
+            "p": "Para dinero que no necesitarás en muchos años, los fondos indexados diversificados de acciones han superado históricamente a la inflación en periodos largos, aunque pueden caer con fuerza a corto plazo y nada está garantizado. Los costes bajos, la diversificación y las aportaciones regulares importan más que adivinar la próxima cifra de inflación."
+          },
+          {
+            "h": "Bonos del Tesoro y municipales: una nota breve",
+            "p": "Los bonos del Tesoro normales pagan un interés fijo, de modo que la inflación al alza reduce su valor real si vendes antes, mientras que los bonos municipales pueden tener ventajas fiscales según tu estado y tu tramo de impuestos. Ambos pueden encajar en un plan, pero ninguno cubre la inflación de forma directa como los TIPS o los I Bonds."
+          },
+          {
+            "h": "Cuidado con las promesas a prueba de inflación",
+            "p": "Desconfía de quien diga que el oro, las criptomonedas, una renta especial o una estrategia secreta están a prueba de inflación o garantizadas. El oro puede subir o bajar durante años, y las ventas con urgencia son una señal de alarma. La protección real es aburrida: efectivo que rinde intereses, bonos del gobierno ligados a la inflación e inversiones diversificadas mantenidas mucho tiempo."
+          },
+          {
+            "h": "Dónde encajan las guías de Valmont",
+            "p": "Proteger tus ahorros es la primera mitad del trabajo; la segunda es aprender a invertir el dinero que no necesitarás pronto. Nuestras guías son cortas y están escritas para quien empieza en EE. UU., para dar los primeros pasos con claridad. Puedes empezar por la introducción gratis."
+          },
+          {
+            "h": "Fuentes y fecha de consulta",
+            "p": "Fuentes consultadas el 2026-12-18: Oficina de Estadísticas Laborales de EE. UU. (BLS), comunicado del IPC (bls.gov/news.release/cpi.nr0.htm), publicado el 10 de diciembre de 2026; TreasuryDirect, Savings Bonds (treasurydirect.gov/savings-bonds/) y Buying savings bonds (treasurydirect.gov/savings-bonds/buy-a-bond/). Las tasas cambian a menudo: confirma siempre las cifras vigentes en las webs oficiales antes de actuar."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Cuál es la mejor forma de proteger los ahorros de la inflación?",
+            "a": "No hay una herramienta única. Muchos ahorradores combinan una cuenta de alto rendimiento o del mercado monetario para emergencias, valores del Tesoro ligados a la inflación como TIPS o I Bonds para el dinero seguro y fondos indexados diversificados para el largo plazo. Es contenido educativo, no asesoramiento financiero personalizado."
+          },
+          {
+            "q": "¿Cuánto puedo invertir en I Bonds cada año?",
+            "a": "TreasuryDirect permite comprar hasta 10.000 $ en I Bonds electrónicos por año natural. No se pueden cobrar durante los primeros 12 meses y cobrarlos antes de 5 años cuesta los últimos 3 meses de intereses."
+          },
+          {
+            "q": "¿Qué diferencia hay entre TIPS e I Bonds?",
+            "a": "Ambos son productos del Tesoro de EE. UU. ligados a la inflación. Los TIPS ajustan su principal con el IPC y pueden venderse antes del vencimiento a un precio que varía con los tipos de interés. Los I Bonds pagan una tasa fija más una tasa de inflación, tienen límite de compra y no se pueden cobrar en los primeros 12 meses."
+          },
+          {
+            "q": "¿Es el oro una buena protección contra la inflación?",
+            "a": "No de forma fiable. El oro puede quedarse plano o caer durante largos periodos aunque suban los precios, por lo que no debe venderse como a prueba de inflación. Si tienes algo, que sea una parte pequeña de un plan diversificado."
+          },
+          {
+            "q": "¿Cómo se mide la inflación en EE. UU.?",
+            "a": "La Oficina de Estadísticas Laborales publica cada mes el Índice de Precios al Consumidor (IPC). La cifra más citada es la variación a 12 meses del IPC-U, que fue del 3,7 % en el año hasta noviembre de 2026."
+          }
+        ],
+        "products": [
+          "el-abc-de-la-bolsa",
+          "get-to-know-the-stock-market-spanish-version",
+          "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version"
+        ],
+        "free": "the-valmont-gateway-global-market-entry-protocol-digital-edition-in-spanish-free-introduction"
+      }
     }
   ]
 }
