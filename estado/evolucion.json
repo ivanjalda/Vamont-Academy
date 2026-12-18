@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "estado": "ok",
  "resumen": "9 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -8,7 +8,7 @@
   {
    "unidad": "alt_imagenes",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -18,7 +18,7 @@
   {
    "unidad": "cambios_catalogo",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -28,7 +28,7 @@
   {
    "unidad": "catalogo_salud",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Fiabilidad y coste",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -38,7 +38,7 @@
   {
    "unidad": "cobertura_legal",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -48,7 +48,7 @@
   {
    "unidad": "disclaimers",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -58,7 +58,7 @@
   {
    "unidad": "esparta_calidad",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -68,7 +68,7 @@
   {
    "unidad": "secretos_pii",
    "tipo": "motor",
-   "score": 69,
+   "score": 68,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -86,12 +86,12 @@
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
-   "unidad": "asistente-telegram.yml",
+   "unidad": "academia.yml",
    "tipo": "workflow",
-   "score": 65,
-   "area": "Comunidad y soporte",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "score": 68,
+   "area": "Ventas y conversión",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
@@ -99,7 +99,7 @@
  "huecos": [],
  "cobertura_por_area": {
   "SEO y páginas nuevas": 76,
-  "Ventas y conversión": 94,
+  "Ventas y conversión": 95,
   "Captación por email": 36,
   "Redes sociales": 56,
   "Marketplaces y afiliados": 20,
@@ -109,7 +109,7 @@
   "Fiabilidad y coste": 191,
   "Analítica y competencia": 20,
   "Retención y recuperación": 9,
-  "Mercados e idiomas": 27
+  "Mercados e idiomas": 28
  },
  "solo_propone": true
 }
