@@ -1,24 +1,22 @@
 {
-  "date": "2026-12-17",
-  "time": "2026-12-17 19:24 UTC",
+  "date": "2026-12-18",
+  "time": "2026-12-18 12:36 UTC",
   "problems": [
-    "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ],
   "ok": [
     "catálogo: 23 productos revisados (fotos y botones)",
     "catálogo de Google: 17 productos",
-    "mapa del sitio: 113 direcciones",
+    "mapa del sitio: 119 direcciones",
     "portada: móvil y dirección principal",
     "publicaciones pendientes revisadas",
     "redes: turnos de 3 días y últimas 6 publicaciones revisadas",
     "web en Internet: 5 direcciones · 17 botones de Stripe",
     "motores de GitHub: 15 revisados",
-    "enlaces: 113 páginas y 174 direcciones internas comprobadas"
+    "enlaces: 117 páginas y 178 direcciones internas comprobadas"
   ],
-  "notified": "2026-12-17",
+  "notified": "2026-12-18",
   "notified_problems": [
-    "Redes: 1 turnos sin publicar en los últimos 3 días: 2026-12-14 a las 20:00",
     "Motores de GitHub con fallos:\n   - Subtítulos en inglés de los cursos (gratis) (subtitulos.yml) falló en su última vuelta (2026-11-29 22:29 UTC): https://github.com/ivanjalda/Vamont-Academy/actions/runs/46317894704"
   ]
 }

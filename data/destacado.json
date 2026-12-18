@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "id": "protect-yourself-from-inflation-english-version-digital-guide",
-  "title": "The Valmont Bulwark: How to Protect Your Savings From Inflation (English Edition)",
+  "date": "2026-12-18",
+  "id": "complete-trading-guide-english-version-digital",
+  "title": "The Valmont Vantage: Elite Trading Protocol (English Edition)",
   "history": [
     {
       "date": "2026-12-02",
@@ -62,6 +62,10 @@
     {
       "date": "2026-12-17",
       "id": "protect-yourself-from-inflation-english-version-digital-guide"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "complete-trading-guide-english-version-digital"
     }
   ]
 }

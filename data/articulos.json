@@ -1,6 +1,95 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "articulos": [
+    {
+      "slug": "volatilidad-que-es-y-como-convivir-con-ella",
+      "date": "2026-12-18",
+      "topic": 23,
+      "es": {
+        "title": "Volatilidad: qué es y cómo convivir con ella",
+        "summary": "Descubre qué es realmente la volatilidad y aprende a gestionar tus emociones para que las oscilaciones del mercado no arruinen tu estrategia de inversión.",
+        "takeaway": "La volatilidad es el precio a pagar por la rentabilidad; tu mejor defensa es una estrategia inalterable y una mente fría.",
+        "sections": [
+          {
+            "heading": "Entendiendo la naturaleza del mercado",
+            "paragraphs": [
+              "La volatilidad no es un fallo del sistema, sino su característica principal. Imagina que compras una cesta de activos por 1.000 euros. Mañana, el mercado podría valorarla en 950 euros y, al día siguiente, en 1.050 euros. Este movimiento constante de precios es la volatilidad: la rapidez y magnitud con la que los precios cambian en un periodo determinado.",
+              "Es fundamental distinguir entre volatilidad y riesgo real. El riesgo es la posibilidad de pérdida permanente de capital, mientras que la volatilidad es simplemente el precio que pagamos por la posibilidad de obtener rentabilidad a largo plazo. Si el mercado no fluctuara, probablemente no ofrecería oportunidades de crecimiento."
+            ],
+            "bullets": [
+              "La volatilidad mide la intensidad de las oscilaciones.",
+              "No confundir el ruido a corto plazo con el valor real."
+            ]
+          },
+          {
+            "heading": "La psicología detrás de los números",
+            "paragraphs": [
+              "El mayor peligro durante los periodos de alta volatilidad no es el mercado en sí, sino nuestra reacción ante él. Cuando vemos que nuestra inversión de 1.000 euros cae a 800 euros en una semana, el miedo suele impulsarnos a vender para evitar una pérdida mayor. Sin embargo, al hacerlo, transformamos una pérdida temporal en una real.",
+              "Aprender a convivir con la volatilidad requiere templanza. Aquellos inversores que mantienen su plan original ignorando el ruido diario suelen obtener mejores resultados que quienes intentan adivinar el suelo o el techo del mercado."
+            ],
+            "bullets": [
+              "La toma de decisiones emocional suele destruir valor.",
+              "La paciencia es la herramienta de gestión de riesgos más eficaz."
+            ]
+          },
+          {
+            "heading": "Estrategias para mantener el rumbo",
+            "paragraphs": [
+              "Una forma sencilla de suavizar el impacto emocional es la inversión periódica. Al invertir una cantidad fija, por ejemplo 100 euros cada mes, compramos más participaciones cuando los precios están bajos y menos cuando están altos. Esto promedia el coste de entrada y reduce la ansiedad de intentar acertar con el momento exacto.",
+              "En resumen, la volatilidad es el precio de admisión en los mercados financieros. Aceptarla como parte del proceso es el primer paso para convertirte en un inversor sólido y disciplinado."
+            ],
+            "bullets": [
+              "Automatiza tus aportaciones para evitar sesgos.",
+              "Mantén el foco en tus objetivos financieros a largo plazo."
+            ]
+          }
+        ],
+        "words": 359,
+        "html": "<h3>Entendiendo la naturaleza del mercado</h3><p>La volatilidad no es un fallo del sistema, sino su característica principal. Imagina que compras una cesta de activos por 1.000 euros. Mañana, el mercado podría valorarla en 950 euros y, al día siguiente, en 1.050 euros. Este movimiento constante de precios es la volatilidad: la rapidez y magnitud con la que los precios cambian en un periodo determinado.</p><p>Es fundamental distinguir entre volatilidad y riesgo real. El riesgo es la posibilidad de pérdida permanente de capital, mientras que la volatilidad es simplemente el precio que pagamos por la posibilidad de obtener rentabilidad a largo plazo. Si el mercado no fluctuara, probablemente no ofrecería oportunidades de crecimiento.</p><ul><li>La volatilidad mide la intensidad de las oscilaciones.</li><li>No confundir el ruido a corto plazo con el valor real.</li></ul><h3>La psicología detrás de los números</h3><p>El mayor peligro durante los periodos de alta volatilidad no es el mercado en sí, sino nuestra reacción ante él. Cuando vemos que nuestra inversión de 1.000 euros cae a 800 euros en una semana, el miedo suele impulsarnos a vender para evitar una pérdida mayor. Sin embargo, al hacerlo, transformamos una pérdida temporal en una real.</p><p>Aprender a convivir con la volatilidad requiere templanza. Aquellos inversores que mantienen su plan original ignorando el ruido diario suelen obtener mejores resultados que quienes intentan adivinar el suelo o el techo del mercado.</p><ul><li>La toma de decisiones emocional suele destruir valor.</li><li>La paciencia es la herramienta de gestión de riesgos más eficaz.</li></ul><h3>Estrategias para mantener el rumbo</h3><p>Una forma sencilla de suavizar el impacto emocional es la inversión periódica. Al invertir una cantidad fija, por ejemplo 100 euros cada mes, compramos más participaciones cuando los precios están bajos y menos cuando están altos. Esto promedia el coste de entrada y reduce la ansiedad de intentar acertar con el momento exacto.</p><p>En resumen, la volatilidad es el precio de admisión en los mercados financieros. Aceptarla como parte del proceso es el primer paso para convertirte en un inversor sólido y disciplinado.</p><ul><li>Automatiza tus aportaciones para evitar sesgos.</li><li>Mantén el foco en tus objetivos financieros a largo plazo.</li></ul><p><strong>Idea clave:</strong> La volatilidad es el precio a pagar por la rentabilidad; tu mejor defensa es una estrategia inalterable y una mente fría.</p>"
+      },
+      "en": {
+        "title": "Volatility: what it is and how to live with it",
+        "summary": "Understand the true nature of market fluctuations and learn how to manage your emotions so that price swings do not derail your long-term investment strategy.",
+        "takeaway": "Volatility is the price paid for returns; your best defense is an unwavering strategy and a cool head.",
+        "sections": [
+          {
+            "heading": "Understanding the nature of the market",
+            "paragraphs": [
+              "Volatility is not a system failure; it is a fundamental feature of the financial markets. Imagine you buy an asset basket for $1,000. Tomorrow, the market might value it at $950, and the day after at $1,050. This constant movement is volatility: the speed and magnitude at which prices change over a given period.",
+              "It is crucial to distinguish between volatility and actual risk. Risk is the possibility of permanent capital loss, while volatility is simply the price paid for the potential of long-term returns. If markets did not fluctuate, they would likely not offer growth opportunities."
+            ],
+            "bullets": [
+              "Volatility measures the intensity of price swings.",
+              "Do not confuse short-term noise with underlying value."
+            ]
+          },
+          {
+            "heading": "The psychology behind the numbers",
+            "paragraphs": [
+              "The greatest danger during high volatility is not the market itself, but our reaction to it. When we see our $1,000 investment drop to $800 in a week, fear often drives us to sell to avoid further losses. By doing so, we turn a temporary fluctuation into a realized loss.",
+              "Learning to live with volatility requires temperament. Investors who stick to their original plan while ignoring daily noise usually achieve better results than those who try to time the market bottoms and tops."
+            ],
+            "bullets": [
+              "Emotional decision-making often destroys value.",
+              "Patience is the most effective risk management tool."
+            ]
+          },
+          {
+            "heading": "Strategies to stay on course",
+            "paragraphs": [
+              "A simple way to soften the emotional impact is dollar-cost averaging. By investing a fixed amount, such as $100 every month, you buy more shares when prices are low and fewer when they are high. This averages out your entry cost and reduces the anxiety of trying to hit the perfect moment.",
+              "In short, volatility is the admission fee to the financial markets. Accepting it as part of the journey is the first step toward becoming a disciplined, successful investor."
+            ],
+            "bullets": [
+              "Automate your contributions to avoid behavioral biases.",
+              "Keep your focus on long-term financial goals."
+            ]
+          }
+        ],
+        "words": 328,
+        "html": "<h3>Understanding the nature of the market</h3><p>Volatility is not a system failure; it is a fundamental feature of the financial markets. Imagine you buy an asset basket for $1,000. Tomorrow, the market might value it at $950, and the day after at $1,050. This constant movement is volatility: the speed and magnitude at which prices change over a given period.</p><p>It is crucial to distinguish between volatility and actual risk. Risk is the possibility of permanent capital loss, while volatility is simply the price paid for the potential of long-term returns. If markets did not fluctuate, they would likely not offer growth opportunities.</p><ul><li>Volatility measures the intensity of price swings.</li><li>Do not confuse short-term noise with underlying value.</li></ul><h3>The psychology behind the numbers</h3><p>The greatest danger during high volatility is not the market itself, but our reaction to it. When we see our $1,000 investment drop to $800 in a week, fear often drives us to sell to avoid further losses. By doing so, we turn a temporary fluctuation into a realized loss.</p><p>Learning to live with volatility requires temperament. Investors who stick to their original plan while ignoring daily noise usually achieve better results than those who try to time the market bottoms and tops.</p><ul><li>Emotional decision-making often destroys value.</li><li>Patience is the most effective risk management tool.</li></ul><h3>Strategies to stay on course</h3><p>A simple way to soften the emotional impact is dollar-cost averaging. By investing a fixed amount, such as $100 every month, you buy more shares when prices are low and fewer when they are high. This averages out your entry cost and reduces the anxiety of trying to hit the perfect moment.</p><p>In short, volatility is the admission fee to the financial markets. Accepting it as part of the journey is the first step toward becoming a disciplined, successful investor.</p><ul><li>Automate your contributions to avoid behavioral biases.</li><li>Keep your focus on long-term financial goals.</li></ul><p><strong>Key takeaway:</strong> Volatility is the price paid for returns; your best defense is an unwavering strategy and a cool head.</p>"
+      }
+    },
     {
       "slug": "el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera",
       "date": "2026-12-17",
