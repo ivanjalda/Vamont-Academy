@@ -19,13 +19,13 @@ TX = {
            "freed": "Not ready to buy? Download a free introduction and try the Valmont method.",
            "recs": "Go deeper with our guides", "faq": "Frequently asked questions", "other": "Leer en español",
            "subs": "Get our free newsletter", "disc": "Educational content. Not personalized financial advice. Investing involves risk of loss.",
-           "secure": "Secure payment with Stripe · Instant download", "upd": "Updated"},
+           "secure": "Secure payment with Stripe · Instant download", "upd": "Updated", "rel": "Keep reading"},
     "es": {"home": "Academia", "hub": "Guías gratis de inversión", "hubd": "Guías en español para empezar a invertir en Estados Unidos. Contenido educativo de Valmont & Co.",
            "buy": "Comprar", "see": "Ver detalles", "free": "Descarga la introducción gratis", "freeh": "Empieza gratis",
            "freed": "¿Aún no quieres comprar? Descarga una introducción gratis y prueba el método Valmont.",
            "recs": "Profundiza con nuestras guías", "faq": "Preguntas frecuentes", "other": "Read in English",
            "subs": "Recibe el boletín gratis", "disc": "Contenido educativo. No es asesoramiento financiero personalizado. Invertir conlleva riesgo de pérdida.",
-           "secure": "Pago seguro con Stripe · Descarga inmediata", "upd": "Actualizado"},
+           "secure": "Pago seguro con Stripe · Descarga inmediata", "upd": "Actualizado", "rel": "Sigue leyendo"},
 }
 CSS = """*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#f3efe6;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 a{color:#e2c27d}header{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,4vw,60px);border-bottom:1px solid rgba(201,164,92,.3);flex-wrap:wrap}
@@ -44,6 +44,7 @@ aside{position:sticky;top:20px;align-self:start;display:grid;gap:16px}
 .free h3{margin:0 0 6px;font:700 20px Georgia,serif;color:#c9a45c}.muted{color:#a9a294;font-size:14px}details{border-bottom:1px solid rgba(201,164,92,.2);padding:12px 0}
 summary{cursor:pointer;font-weight:700;color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:clamp(24px,4vw,60px) clamp(16px,6vw,120px)}
 .tile{background:#111b30;border:1px solid rgba(201,164,92,.3);border-radius:14px;padding:22px;text-decoration:none;color:#f3efe6}.tile h3{font:700 21px Georgia,serif;color:#c9a45c;margin:0 0 8px}
+.rel{padding-left:20px}.rel li{margin:0 0 12px}
 footer{padding:28px clamp(16px,6vw,120px);border-top:1px solid rgba(201,164,92,.25);color:#a9a294;font-size:13px;text-align:center}"""
 
 
@@ -107,6 +108,7 @@ def build(db, site):
     tx = load_json("textos.json", {})
     urls = []
     hubs = {"en": [], "es": []}
+    por_id = {g.get("id"): g for g in cfg.get("guias", []) if g.get("id")}
     for g in cfg.get("guias", []):
         for lang in ("en", "es"):
             d = g.get(lang)
@@ -123,6 +125,13 @@ def build(db, site):
                   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                       {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in d.get("faq", [])]}]
             body = "".join(f'<h2>{_e(s["h"])}</h2><p>{_e(s["p"])}</p>' for s in d.get("sections", []))
+            rel = ""
+            for rid in g.get("related", []):
+                rd = por_id.get(rid, {}).get(lang)
+                if rd:
+                    rel += f'<li><a href="{site}/{DIRS[lang]}/{rd["slug"]}/">{_e(rd["h1"])}</a><br><span class="muted">{_e(rd["desc"])}</span></li>'
+            if rel:
+                body += f'<h2>{t["rel"]}</h2><ul class="rel">{rel}</ul>'
             faq = "".join(f'<details><summary>{_e(f["q"])}</summary><p>{_e(f["a"])}</p></details>' for f in d.get("faq", []))
             cards = "".join(_card(db[i], tx, lang, site) for i in d.get("products", []) if i in db and not db[i].get("hidden"))
             fp = db.get(d.get("free", ""))
