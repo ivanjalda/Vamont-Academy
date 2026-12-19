@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T11:54:35+00:00",
+ "actualizado": "2026-12-19T16:57:07+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -84,6 +84,51 @@
   ]
  },
  "ejecuciones": {
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T16:54:29Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T15:28:44Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T15:14:24Z",
+   "fallos_recientes": 0
+  },
+  "suscriptores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T13:32:47Z",
+   "fallos_recientes": 0
+  },
+  "reunion-semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T13:30:07Z",
+   "fallos_recientes": 0
+  },
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T13:21:26Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T12:30:02Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T11:59:28Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T11:54:43Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T10:57:55Z",
@@ -94,59 +139,14 @@
    "fecha": "2026-12-19T10:53:47Z",
    "fallos_recientes": 0
   },
-  "academia.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T06:25:16Z",
-   "fallos_recientes": 0
-  },
-  "asistente-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T06:15:40Z",
-   "fallos_recientes": 0
-  },
-  "redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T05:43:39Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T04:59:22Z",
-   "fallos_recientes": 0
-  },
   "aprendizaje.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T19:46:05Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T19:20:29Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T16:15:22Z",
-   "fallos_recientes": 0
-  },
-  "motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T15:59:47Z",
-   "fallos_recientes": 0
-  },
   "publicar-web.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T14:54:02Z",
-   "fallos_recientes": 0
-  },
-  "suscriptores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T14:20:59Z",
-   "fallos_recientes": 0
-  },
-  "reunion-semanal.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T14:18:34Z",
    "fallos_recientes": 0
   }
  },
