@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "estado": "ok",
  "resumen": "9 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -98,11 +98,11 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 76,
+  "SEO y páginas nuevas": 77,
   "Ventas y conversión": 95,
   "Captación por email": 36,
   "Redes sociales": 56,
-  "Marketplaces y afiliados": 20,
+  "Marketplaces y afiliados": 19,
   "Comunidad y soporte": 26,
   "Datos y producto": 43,
   "Calidad y cumplimiento": 80,

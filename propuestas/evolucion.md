@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-18
+# Evolución del equipo de motores · 2026-12-19
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Bóveda · Valmont & Co.
 
