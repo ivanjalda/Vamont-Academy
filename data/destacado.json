@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "id": "complete-trading-guide-english-version-digital",
-  "title": "The Valmont Vantage: Elite Trading Protocol (English Edition)",
+  "date": "2026-12-19",
+  "id": "learn-about-the-stock-market-course-in-spanish",
+  "title": "The Valmont Mastery: Curso en vídeo del mercado de valores (en español)",
   "history": [
     {
       "date": "2026-12-02",
@@ -66,6 +66,10 @@
     {
       "date": "2026-12-18",
       "id": "complete-trading-guide-english-version-digital"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "learn-about-the-stock-market-course-in-spanish"
     }
   ]
 }
