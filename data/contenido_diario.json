@@ -32,7 +32,8 @@
     "2026-12-17-13",
     "2026-12-17-20",
     "2026-12-18-13",
-    "2026-12-18-20"
+    "2026-12-18-20",
+    "2026-12-19-13"
   ],
   "lessons": [
     13,
@@ -87,7 +88,9 @@
     "protect-yourself-from-inflation-english-version-digital-guide",
     "get-to-know-the-stock-market-spanish-version",
     "learn-about-the-stock-market-english-version-digital-guide",
-    "el-abc-de-la-bolsa"
+    "el-abc-de-la-bolsa",
+    "the-abcs-of-the-digital-stock-market-english-version",
+    "protect-yourself-against-inflation-spanish-version"
   ],
   "log": [
     {
@@ -525,9 +528,30 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-19-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-19-13",
+      "slot": "2026-12-19-13",
+      "kind": "video",
+      "caption": "The ABCs of the Stock Market: A Step-by-Step Guide for Beginners (English Edition) · El Baluarte Valmont: Cómo proteger tus ahorros de la inflación (edición en español)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797684285.8806918,
+      "key": "video:protect-yourself-against-inflation-spanish-version+the-abcs-of-the-digital-stock-market-english-version",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-19-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 106,
+      "publish_at": 1797691491.186009
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -660,6 +684,12 @@
       "ts": 1797621347.429455,
       "key": "leccion:5",
       "hash": "d15e4482f25e46b9"
+    },
+    {
+      "id": "2026-12-19-13",
+      "ts": 1797684288.9819953,
+      "key": "video:protect-yourself-against-inflation-spanish-version+the-abcs-of-the-digital-stock-market-english-version",
+      "hash": "ac23ee9f7590a0bd"
     }
   ]
 }
