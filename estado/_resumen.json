@@ -1,28 +1,17 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "motores_hoy": 67,
- "ok": 57,
- "avisos": 10,
+ "ok": 56,
+ "avisos": 11,
  "errores": 0,
- "segundos": 111.3,
+ "segundos": 86.8,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
-  "articulos/adaptar-tu-cartera-al-ciclo-sectores-defensivos-vs-ciclicos/en/index.html",
-  "articulos/carrera-de-velocidad-o-maraton-dos-caminos-hacia-la-riqueza/index.html",
-  "articulos/desmontando-el-metal-rey-el-oro-en-tu-estrategia-de-inversion/index.html",
-  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/index.html",
-  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
-  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
-  "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
-  "articulos/el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera/en/index.html",
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/index.html",
-  "articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/index.html",
+  "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/en/index.html",
+  "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/index.html",
+  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
-  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
-  "articulos/mercados-emergentes-el-equilibrio-entre-crecimiento-y-riesgo/en/index.html",
-  "articulos/volatilidad-que-es-y-como-convivir-con-ella/en/index.html",
-  "articulos/volatilidad-que-es-y-como-convivir-con-ella/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
   "esparta/disciplina-financiera/index.html",
@@ -38,26 +27,20 @@
   "esparta/mentalidad-espartana/index.html",
   "esparta/rutina-de-manana/index.html",
   "feeds/articulos.xml",
-  "temas/empezar-a-invertir/index.html",
-  "temas/inflacion-y-ahorro/index.html",
-  "temas/trading-para-principiantes/index.html",
-  "topics/empezar-a-invertir/index.html",
-  "topics/inflacion-y-ahorro/index.html",
-  "topics/trading-para-principiantes/index.html"
+  "temas/analisis-fundamental/index.html"
  ],
  "propuestas": [
-  "propuestas/benchmark_semanal.md",
-  "propuestas/email_recuperacion.md",
-  "propuestas/emails_postcompra.md",
-  "propuestas/lead_magnets.md",
+  "propuestas/linkedin_hilos.md",
+  "propuestas/newsletter_semanal.md",
   "propuestas/precios_coherencia.md",
-  "propuestas/programas_afiliados_nuevos.md"
+  "propuestas/prueba_titulares.md",
+  "propuestas/reddit_quora.md"
  ],
  "ia": {
   "claves_disponibles": 2,
-  "gemini_http_429": 7,
-  "_gemini": 6,
-  "gemini_error": "The read operation timed out",
-  "gemini_http_503": 4
+  "gemini_http_503": 2,
+  "gemini_http_429": 11,
+  "_gemini": 5,
+  "gemini_error": "The read operation timed out"
  }
 }

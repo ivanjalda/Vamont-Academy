@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "49 páginas con problemas de encabezados de 123",
+ "resumen": "51 páginas con problemas de encabezados de 125",
  "detalle": [
   [
    "googleca7daaefe3656615.html",
@@ -79,6 +79,14 @@
    "salto de nivel"
   ],
   [
+   "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/index.html",
+   "salto de nivel"
+  ],
+  [
+   "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/en/index.html",
+   "salto de nivel"
+  ],
+  [
    "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
    "salto de nivel"
   ],
@@ -93,14 +101,6 @@
   [
    "articulos/bienes-raices-en-tu-cartera-la-guia-practica-sobre-los-reit/en/index.html",
    "salto de nivel"
-  ],
-  [
-   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
-   "salto de nivel"
-  ],
-  [
-   "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/en/index.html",
-   "salto de nivel"
   ]
  ],
  "acciones": [
@@ -110,6 +110,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "encabezados",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

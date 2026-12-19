@@ -1,21 +1,13 @@
 {
  "estado": "aviso",
- "resumen": "12 páginas con menos de 180 palabras (la más corta: temas/etf-y-fondos/index.html)",
+ "resumen": "10 páginas con menos de 180 palabras (la más corta: temas/etf-y-fondos/index.html)",
  "acciones": [
-  "Ampliar con FAQ y contexto: temas/etf-y-fondos/index.html, topics/inflacion-y-ahorro/index.html, temas/inflacion-y-ahorro/index.html"
+  "Ampliar con FAQ y contexto: temas/etf-y-fondos/index.html, topics/etf-y-fondos/index.html, topics/index.html"
  ],
  "detalle": [
   [
    142,
    "temas/etf-y-fondos/index.html"
-  ],
-  [
-   146,
-   "topics/inflacion-y-ahorro/index.html"
-  ],
-  [
-   147,
-   "temas/inflacion-y-ahorro/index.html"
   ],
   [
    147,
@@ -26,8 +18,16 @@
    "topics/index.html"
   ],
   [
+   151,
+   "topics/inflacion-y-ahorro/index.html"
+  ],
+  [
    154,
    "temas/index.html"
+  ],
+  [
+   155,
+   "temas/inflacion-y-ahorro/index.html"
   ],
   [
    167,
@@ -44,20 +44,12 @@
   [
    175,
    "topics/analisis-fundamental/index.html"
-  ],
-  [
-   177,
-   "topics/trading-para-principiantes/index.html"
-  ],
-  [
-   179,
-   "temas/trading-para-principiantes/index.html"
   ]
  ],
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Editor jefe",
  "motor": "contenido_delgado",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "firma": "— Equipo Bóveda · Valmont & Co., Editor jefe"
 }

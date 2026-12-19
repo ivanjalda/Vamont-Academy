@@ -295,6 +295,44 @@
    }
   ]
  },
+ "el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa": {
+  "en": [
+   {
+    "t": "Demystifying the P/E Ratio: How to Value Stocks Without Getting Fooled",
+    "url": "https://valmontco.com/articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/"
+   },
+   {
+    "t": "Demystifying company margins: gross, operating and net",
+    "url": "https://valmontco.com/articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/"
+   },
+   {
+    "t": "How to start investing from scratch",
+    "url": "https://valmontco.com/topics/empezar-a-invertir/"
+   },
+   {
+    "t": "Valmont & Co. free library",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ],
+  "es": [
+   {
+    "t": "La ventaja del inversor particular: el método de Peter Lynch",
+    "url": "https://valmontco.com/articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/"
+   },
+   {
+    "t": "El foso defensivo: cómo proteger los beneficios de un negocio",
+    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/"
+   },
+   {
+    "t": "Cómo empezar a invertir desde cero",
+    "url": "https://valmontco.com/temas/empezar-a-invertir/"
+   },
+   {
+    "t": "Biblioteca gratuita de Valmont & Co.",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ]
+ },
  "el-riesgo-de-divisa-la-variable-invisible-de-tu-cartera": {
   "en": [
    {
@@ -340,8 +378,8 @@
     "url": "https://valmontco.com/articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/en/"
    },
    {
-    "t": "Economic Moats: How Businesses Protect Their Long-Term Profits",
-    "url": "https://valmontco.com/articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/en/"
+    "t": "The Power of Waiting: Why Patience Beats Wall Street",
+    "url": "https://valmontco.com/articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -460,12 +498,12 @@
   ],
   "es": [
    {
-    "t": "Volatilidad: qué es y cómo convivir con ella",
-    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/"
+    "t": "El reloj a tu favor: el poder de esperar en bolsa",
+    "url": "https://valmontco.com/articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/"
    },
    {
-    "t": "Desmontando el PER: cómo valorar empresas sin caer en la trampa",
-    "url": "https://valmontco.com/articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/"
+    "t": "Volatilidad: qué es y cómo convivir con ella",
+    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/"
    },
    {
     "t": "Análisis fundamental paso a paso",
