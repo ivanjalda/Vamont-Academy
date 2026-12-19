@@ -33,7 +33,8 @@
     "2026-12-17-20",
     "2026-12-18-13",
     "2026-12-18-20",
-    "2026-12-19-13"
+    "2026-12-19-13",
+    "2026-12-19-20"
   ],
   "lessons": [
     13,
@@ -50,7 +51,8 @@
     0,
     21,
     24,
-    5
+    5,
+    17
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -543,9 +545,31 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-19-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-19-20",
+      "slot": "2026-12-19-20",
+      "kind": "leccion",
+      "caption": "Fondo de emergencia · Primero, tu colchón\nAntes de invertir, ahorra de 3 a 6 meses de gastos. Así nunca tendrás que vender en el peor momento.\n\nEN · Your safety net comes first: Before investing, save 3 to 6 months of expenses. That way you'll never have to sell at the worst moment.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797715624.7005954,
+      "key": "leccion:17",
+      "summary": "Lección del día: Fondo de emergencia",
+      "urls": {
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-19-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-19-20-leccion.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 111,
+      "publish_at": 1797722832.1000557
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -684,6 +708,12 @@
       "ts": 1797684288.9819953,
       "key": "video:protect-yourself-against-inflation-spanish-version+the-abcs-of-the-digital-stock-market-english-version",
       "hash": "ac23ee9f7590a0bd"
+    },
+    {
+      "id": "2026-12-19-20",
+      "ts": 1797715629.2303414,
+      "key": "leccion:17",
+      "hash": "3343b18ebaa65803"
     }
   ]
 }
