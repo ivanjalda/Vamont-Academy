@@ -550,26 +550,19 @@
       "slot": "2026-12-19-20",
       "kind": "leccion",
       "estado": "revisada: sale sola en 2 h si no la frenas"
-    }
-  ],
-  "pending": [
+    },
     {
       "id": "2026-12-19-20",
       "slot": "2026-12-19-20",
       "kind": "leccion",
-      "caption": "Fondo de emergencia · Primero, tu colchón\nAntes de invertir, ahorra de 3 a 6 meses de gastos. Así nunca tendrás que vender en el peor momento.\n\nEN · Your safety net comes first: Before investing, save 3 to 6 months of expenses. That way you'll never have to sell at the worst moment.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
-      "created": 1797715624.7005954,
-      "key": "leccion:17",
       "summary": "Lección del día: Fondo de emergencia",
-      "urls": {
-        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-19-20-leccion.jpg",
-        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-19-20-leccion.mp4"
-      },
-      "preview_sent": true,
-      "preview_msg": 111,
-      "publish_at": 1797722832.1000557
+      "decision": "sin veto en 2 h",
+      "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
+      "threads": "sin llave THREADS_TOKEN",
+      "tiktok": "sin llaves de TikTok"
     }
   ],
+  "pending": [],
   "recent": [
     {
       "id": "2026-12-07-13",
