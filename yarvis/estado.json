@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-20T04:50:14+00:00",
+ "actualizado": "2026-12-20T12:00:23+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -84,24 +84,34 @@
   ]
  },
  "ejecuciones": {
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T11:05:01Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T10:57:18Z",
+   "fallos_recientes": 0
+  },
   "academia.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T01:05:02Z",
+   "fecha": "2026-12-20T06:32:26Z",
    "fallos_recientes": 0
   },
   "asistente-telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T01:00:10Z",
+   "fecha": "2026-12-20T06:23:47Z",
    "fallos_recientes": 0
   },
   "redes.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T23:35:56Z",
+   "fecha": "2026-12-20T05:37:21Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T21:11:43Z",
+   "fecha": "2026-12-20T04:50:21Z",
    "fallos_recientes": 0
   },
   "aprendizaje.yml": {
@@ -132,16 +142,6 @@
   "reunion-semanal.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T13:30:07Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T10:57:55Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T10:53:47Z",
    "fallos_recientes": 0
   },
   "publicar-web.yml": {
