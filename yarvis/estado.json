@@ -3,7 +3,7 @@
  "repo": "Vamont-Academy",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T21:11:37+00:00",
+ "actualizado": "2026-12-20T04:50:14+00:00",
  "dominio": "valmontco.com",
  "web": {
   "responde": true,
@@ -84,6 +84,26 @@
   ]
  },
  "ejecuciones": {
+  "academia.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T01:05:02Z",
+   "fallos_recientes": 0
+  },
+  "asistente-telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T01:00:10Z",
+   "fallos_recientes": 0
+  },
+  "redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T23:35:56Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T21:11:43Z",
+   "fallos_recientes": 0
+  },
   "aprendizaje.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T19:07:07Z",
@@ -92,26 +112,6 @@
   "mantenimiento.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T18:55:10Z",
-   "fallos_recientes": 0
-  },
-  "redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T18:47:29Z",
-   "fallos_recientes": 0
-  },
-  "academia.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T17:43:11Z",
-   "fallos_recientes": 0
-  },
-  "asistente-telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T17:39:34Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T16:57:14Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
