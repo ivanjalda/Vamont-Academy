@@ -35,7 +35,8 @@
     "2026-12-18-20",
     "2026-12-19-13",
     "2026-12-19-20",
-    "2026-12-20-13"
+    "2026-12-20-13",
+    "2026-12-20-20"
   ],
   "lessons": [
     13,
@@ -53,7 +54,8 @@
     21,
     24,
     5,
-    17
+    17,
+    28
   ],
   "products": [
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
@@ -578,9 +580,31 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-20-20",
+      "kind": "leccion",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2026-12-20-20",
+      "slot": "2026-12-20-20",
+      "kind": "leccion",
+      "caption": "Bonos · Prestar a cambio de intereses\nUn bono es un préstamo a una empresa o a un Estado. Aporta ingresos estables y equilibra la volatilidad de las acciones.\n\nEN · Lending in exchange for interest: A bond is a loan to a company or government. It brings steady income and balances stock volatility.\n\nLee gratis el primer capítulo de nuestros libros · Free chapters at valmontco.com\nGuías gratis · Free guides: valmontco.com/aprende · valmontco.com/learn\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797804989.5752866,
+      "key": "leccion:28",
+      "summary": "Lección del día: Bonos",
+      "urls": {
+        "photo": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-20-20-leccion.jpg",
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-20-20-leccion.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 120,
+      "publish_at": 1797812197.2043283
+    }
+  ],
   "recent": [
     {
       "id": "2026-12-07-13",
@@ -731,6 +755,12 @@
       "ts": 1797771083.7757356,
       "key": "video:beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version+learn-about-the-stock-market-course-in-spanish",
       "hash": "d9739c15c7857716"
+    },
+    {
+      "id": "2026-12-20-20",
+      "ts": 1797804994.3372154,
+      "key": "leccion:28",
+      "hash": "d0bdf07592e785a7"
     }
   ]
 }
