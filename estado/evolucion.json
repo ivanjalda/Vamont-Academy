@@ -1,6 +1,6 @@
 {
  "motor": "evolucion",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "firma": "— Equipo Bóveda · Valmont & Co.",
  "estado": "ok",
  "resumen": "9 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
@@ -86,10 +86,10 @@
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   },
   {
-   "unidad": "academia.yml",
+   "unidad": "asistente.yml",
    "tipo": "workflow",
    "score": 68,
-   "area": "Ventas y conversión",
+   "area": "Comunidad y soporte",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [],
@@ -103,7 +103,7 @@
   "Captación por email": 36,
   "Redes sociales": 56,
   "Marketplaces y afiliados": 19,
-  "Comunidad y soporte": 26,
+  "Comunidad y soporte": 27,
   "Datos y producto": 43,
   "Calidad y cumplimiento": 80,
   "Fiabilidad y coste": 191,
