@@ -44,7 +44,7 @@
       artNone: "Muy pronto publicaremos el primer artículo.", artEnd: "Sigue aprendiendo gratis", artEndD: "Introducciones y capítulos completos de nuestros libros, sin registro y sin tarjeta.",
       seeProd: "Ver producto",
       from: "Desde", trust: "Pago seguro con Stripe · Descarga inmediata · Español e inglés", buyNow: "Comprar",
-      planFreeT: "Plan Gratis", planFreeP: "0 $ · para siempre", planFreeL: ["Biblioteca gratuita: introducciones y prólogos", "Capítulos completos para leer en la web", "Un artículo nuevo de inversión cada día", "Escuela de Mercados: bolsas del mundo, rutas y calculadora"],
+      planFreeT: "Plan Gratis", planFreeP: "$0 · para siempre", planFreeL: ["Biblioteca gratuita: introducciones y prólogos", "Capítulos completos para leer en la web", "Un artículo nuevo de inversión cada día", "Escuela de Mercados: bolsas del mundo, rutas y calculadora"],
       planFreeC: "Empezar gratis", planFreeM: "Recibir el artículo del día por correo", perMonth: "/mes", planPaidTag: "Premium · suscripción mensual por correo",
       subsSoon: "Muy pronto · Avísame", subsFree: "Gratis y Premium: empieza gratis hoy y pasa a Premium cuando quieras."
     },
@@ -172,7 +172,7 @@
     return '<section class="sec" id="suscripciones"><div class="sec-h"><h2>' + t("subs") + '</h2><p>' + t("subsFree") + '</p></div><div class="subs">' +
       planFree() + paid.map(planPaid).join("") + '</div></section>';
   }
-  function promo() { return ""; }  /* Valmont solo muestra sus propios productos (regla de no mezclar negocios) */
+  function promo() { return ""; }
   function byId(id) { return CAT.products.filter(function (x) { return x.id === id; })[0]; }
   function readCard(p) {
     var img = p.images && p.images[0] ? '<img loading="lazy" src="' + esc(p.images[0]) + '" alt="' + esc(p.title) + '">' : '<div class="ph">V</div>';
@@ -211,7 +211,6 @@
     return '<section class="school-t"><div><span class="tag">' + (L === "es" ? "Nuevo" : "New") + '</span><h2>' + t("schoolT") + '</h2><p>' + t("schoolD") + '</p><a class="btn" href="#/mercados">' + t("schoolCta") + ' →</a></div>' +
       '<div class="school-clock" id="mini-clock"></div></section>';
   }
-  /* Artículo del día y producto destacado (data/articulos.json y data/destacado.json, los crea web_diaria.py) */
   function artV(a) { return a[L] || a.es || a.en; }
   function artCard(a) {
     var v = artV(a);
@@ -235,7 +234,6 @@
   }
   function dayStrip() {
     var a = ART[0], p = DEST.id ? byId(DEST.id) : null, out = "";
-    /* El destacado sale en la edición del visitante (o la elegida en «Edición»): si es de otro idioma y tiene pareja, se enseña la pareja */
     var wantEd = ED === "auto" ? L : ED;
     if (p && wantEd !== "all" && p.kind !== "course" && p.lang !== wantEd && p.pair) { var tw = byId(p.pair); if (tw && tw.pay_url && tw.price_usd > 0) p = tw; }
     if (a) { var v = artV(a); out += '<a class="day-box" href="#/a/' + esc(a.slug) + '"><span class="tag">' + t("artDay") + '</span><h3>' + esc(v.title) + '</h3><p>' + esc(v.summary) + '</p><span class="price">' + t("readArt") + ' →</span></a>'; }
@@ -275,8 +273,6 @@
       '<div class="price big">' + (p.price_usd > 0 ? money(p.price_usd) : t("get")) + '</div>' + act +
       '<div class="body">' + (p.body || "") + '</div>' + nextStep(p) + '<p class="muted small">' + t("disc") + '</p></div></article>' + promo();
   }
-  /* «Tu siguiente paso»: el mismo camino de 3 libros de «Empieza aquí» (portada), en cada ficha del camino.
-     Solo enlaza a fichas que ya existen, con su precio real del catálogo. */
   var CAMINO = {
     en: ["the-abcs-of-the-digital-stock-market-english-version", "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version", "complete-trading-guide-english-version-digital"],
     es: ["el-abc-de-la-bolsa", "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-spanish-version", "complete-trading-guide-spanish-version"]
@@ -334,7 +330,7 @@
     $("foot").innerHTML = '<div>' + ["legal", "privacy", "terms", "refunds"].map(function (k) { return '<a href="' + (L === "en" ? "/legal/en/#" : "/legal/#") + k + '">' + t(k) + '</a>'; }).join(" · ") +
       '</div><p><a class="wa" target="_blank" rel="noopener" href="https://wa.me/15054375675">' + t("waT") + '</a></p><p><a href="https://www.instagram.com/valmont.investments/" target="_blank" rel="noopener">Instagram @valmont.investments</a> · <a href="https://www.tiktok.com/@elmetodovalmont" target="_blank" rel="noopener">TikTok @elmetodovalmont</a></p><p>' + t("disc") + '</p><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@valmontco.com · +1 505 437 5675</p><p>© ' + new Date().getFullYear() + ' Valmont &amp; Co. · Community16 LLC</p>';
     document.documentElement.lang = L;
-    (function pageMeta() {  // pestaña y descripción en el idioma del visitante y con el nombre de lo que está viendo
+    (function pageMeta() {
       var home = L === "en" ? "Valmont & Co. — Stock market & investing academy" : "Valmont & Co. — Academia de bolsa e inversión";
       var desc = L === "en" ? "Digital books, illustrated guides and video courses on the stock market, in English and Spanish. Free excerpts before you buy, secure payment with Stripe and instant download."
         : "Libros digitales, guías ilustradas y cursos en vídeo sobre bolsa e inversión, en español e inglés. Fragmentos gratis antes de comprar, pago seguro con Stripe y descarga inmediata.";
@@ -349,7 +345,7 @@
     [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.className = b.getAttribute("data-l") === L ? "on" : ""; });
     window.scrollTo(0, 0);
   }
-  (function brandLook() {  // sello V&C en la cabecera y como icono de la pestaña
+  (function brandLook() {
     try {
       var mk = document.querySelector(".brand .mark");
       if (mk && !mk.querySelector("img")) { mk.className = "mark mark-seal"; mk.innerHTML = '<img src="assets/brand/vc-seal-96.png" alt="V&amp;C">'; }
