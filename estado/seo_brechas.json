@@ -1,16 +1,16 @@
 {
- "resumen": "4 búsquedas objetivo sin página propia (2 ES, 2 EN); lista priorizada en propuestas/seo_brechas.md",
+ "resumen": "3 búsquedas objetivo sin página propia (1 ES, 2 EN); lista priorizada en propuestas/seo_brechas.md",
  "acciones": [
-  "Crear páginas para: roth ira vs 401k; what is dollar cost averaging; qué es el per y cómo se interpreta"
+  "Crear páginas para: roth ira vs 401k; what is dollar cost averaging; qué es una cuenta de corretaje"
  ],
  "metricas": {
-  "brechas": 4
+  "brechas": 3
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "seo_brechas",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-20",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

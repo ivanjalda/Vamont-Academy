@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "125 páginas revisadas · 35 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "127 páginas revisadas · 37 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
@@ -109,20 +109,20 @@
     "título largo (86)"
    ],
    [
+    "articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/index.html",
+    "título largo (76)"
+   ],
+   [
+    "articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/en/index.html",
+    "título largo (76)"
+   ],
+   [
     "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/index.html",
     "título largo (78)"
    ],
    [
     "articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/index.html",
     "título largo (76)"
-   ],
-   [
-    "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
-    "título largo (77)"
-   ],
-   [
-    "articulos/el-foso-defensivo-como-proteger-los-beneficios-de-un-negocio/index.html",
-    "título largo (77)"
    ]
   ],
   "duplicados": []
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO",
  "motor": "titulos_meta",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

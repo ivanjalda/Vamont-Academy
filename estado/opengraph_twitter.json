@@ -1,15 +1,15 @@
 {
  "estado": "ok",
- "resumen": "Todas las páginas se comparten bien en redes (sin twitter:card: 118)",
+ "resumen": "Todas las páginas se comparten bien en redes (sin twitter:card: 120)",
  "acciones": [],
  "detalle": [],
  "metricas": {
-  "sin_twitter_card": 118
+  "sin_twitter_card": 120
  },
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO",
  "motor": "opengraph_twitter",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "firma": "— Equipo Bóveda · Valmont & Co., Jefa de SEO"
 }

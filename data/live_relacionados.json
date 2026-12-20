@@ -202,12 +202,12 @@
   ],
   "es": [
    {
-    "t": "Volatilidad: qué es y cómo convivir con ella",
-    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/"
+    "t": "Radiografía del gráfico: la verdad sobre el análisis técnico",
+    "url": "https://valmontco.com/articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/"
    },
    {
-    "t": "Desmontando el PER: cómo valorar empresas sin caer en la trampa",
-    "url": "https://valmontco.com/articulos/desmontando-el-per-como-valorar-empresas-sin-caer-en-la-trampa/"
+    "t": "Volatilidad: qué es y cómo convivir con ella",
+    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/"
    },
    {
     "t": "Trading para principiantes",
@@ -518,12 +518,12 @@
  "leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias": {
   "en": [
    {
-    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
-    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
+    "t": "Decoding Price Charts: What Technical Analysis Really Offers",
+    "url": "https://valmontco.com/articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/en/"
    },
    {
-    "t": "Mastering Order Types: How to Control Every Trade",
-    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/en/"
+    "t": "Portfolio Rebalancing: How to Maintain Your Asset Allocation",
+    "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/en/"
    },
    {
     "t": "Fundamental analysis step by step",
@@ -536,12 +536,12 @@
   ],
   "es": [
    {
-    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
-    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
+    "t": "Radiografía del gráfico: la verdad sobre el análisis técnico",
+    "url": "https://valmontco.com/articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/"
    },
    {
-    "t": "Volatilidad: qué es y cómo convivir con ella",
-    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/"
+    "t": "Escudo protector: claves para identificar estafas en tus inversiones",
+    "url": "https://valmontco.com/articulos/escudo-protector-claves-para-identificar-estafas-en-tus-inversiones/"
    },
    {
     "t": "Análisis fundamental paso a paso",
@@ -576,6 +576,44 @@
    {
     "t": "El arte del rebalanceo: cómo mantener tu cartera en equilibrio",
     "url": "https://valmontco.com/articulos/el-arte-del-rebalanceo-como-mantener-tu-cartera-en-equilibrio/"
+   },
+   {
+    "t": "Análisis fundamental paso a paso",
+    "url": "https://valmontco.com/temas/analisis-fundamental/"
+   },
+   {
+    "t": "Biblioteca gratuita de Valmont & Co.",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ]
+ },
+ "radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico": {
+  "en": [
+   {
+    "t": "Reading the Chart: Understanding Supports, Resistances, and Trends",
+    "url": "https://valmontco.com/articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/"
+   },
+   {
+    "t": "Volatility: what it is and how to live with it",
+    "url": "https://valmontco.com/articulos/volatilidad-que-es-y-como-convivir-con-ella/en/"
+   },
+   {
+    "t": "Trading for beginners",
+    "url": "https://valmontco.com/topics/trading-para-principiantes/"
+   },
+   {
+    "t": "Valmont & Co. free library",
+    "url": "https://valmontco.com/#/s/free"
+   }
+  ],
+  "es": [
+   {
+    "t": "Leer el gráfico: cómo identificar soportes, resistencias y tendencias",
+    "url": "https://valmontco.com/articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/"
+   },
+   {
+    "t": "Dominar los tipos de orden: clave para ejecutar con precisión",
+    "url": "https://valmontco.com/articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/"
    },
    {
     "t": "Análisis fundamental paso a paso",

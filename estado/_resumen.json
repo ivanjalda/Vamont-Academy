@@ -1,17 +1,18 @@
 {
- "fecha": "2026-12-19",
- "motores_hoy": 67,
- "ok": 56,
- "avisos": 11,
+ "fecha": "2026-12-20",
+ "motores_hoy": 75,
+ "ok": 62,
+ "avisos": 13,
  "errores": 0,
- "segundos": 86.8,
+ "segundos": 126.9,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
   "MOTORES.md",
-  "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/en/index.html",
-  "articulos/el-reloj-a-tu-favor-el-poder-de-esperar-en-bolsa/index.html",
-  "articulos/entendiendo-los-margenes-bruto-operativo-y-neto/en/index.html",
-  "articulos/la-ventaja-del-inversor-particular-el-metodo-de-peter-lynch/index.html",
+  "articulos/dominar-los-tipos-de-orden-clave-para-ejecutar-con-precision/index.html",
+  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/en/index.html",
+  "articulos/leer-el-grafico-como-identificar-soportes-resistencias-y-tendencias/index.html",
+  "articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/en/index.html",
+  "articulos/radiografia-del-grafico-la-verdad-sobre-el-analisis-tecnico/index.html",
   "data/live_cta.json",
   "data/live_relacionados.json",
   "esparta/disciplina-financiera/index.html",
@@ -27,20 +28,23 @@
   "esparta/mentalidad-espartana/index.html",
   "esparta/rutina-de-manana/index.html",
   "feeds/articulos.xml",
-  "temas/analisis-fundamental/index.html"
+  "llms.txt",
+  "temas/trading-para-principiantes/index.html",
+  "topics/trading-para-principiantes/index.html"
  ],
  "propuestas": [
-  "propuestas/linkedin_hilos.md",
-  "propuestas/newsletter_semanal.md",
+  "propuestas/cta_variantes.md",
+  "propuestas/objeciones_faq.md",
   "propuestas/precios_coherencia.md",
-  "propuestas/prueba_titulares.md",
-  "propuestas/reddit_quora.md"
+  "propuestas/preguntas_sin_respuesta.md",
+  "propuestas/refresco_contenido.md",
+  "propuestas/resenas_reales.md",
+  "propuestas/seo_brechas.md",
+  "propuestas/youtube_guiones.md"
  ],
  "ia": {
   "claves_disponibles": 2,
-  "gemini_http_503": 2,
-  "gemini_http_429": 11,
-  "_gemini": 5,
-  "gemini_error": "The read operation timed out"
+  "gemini_error": "The read operation timed out",
+  "_gemini": 4
  }
 }
