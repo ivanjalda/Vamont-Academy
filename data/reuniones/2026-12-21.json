@@ -1,0 +1,80 @@
+{
+  "resumen": "La semana se cerró con cero ventas en Stripe y 23 productos totalmente gratuitos en el catálogo, evidenciando que nuestra estrategia de expansión sin coste necesita un empuje radical en conversión. Debemos capitalizar nuestra base de lectores gratuitos para derivar tráfico masivo hacia Nexus Terminal y Equity Intrinsic.",
+  "que_hacen_los_referentes": [
+    "Ofrecer herramientas interactivas gratuitas y calculadoras financieras en abierto para captar registros (como hace Investopedia Academy).",
+    "Publicar artículos de análisis de mercado colaborativos donde participan los propios usuarios para generar comunidad (estilo Rankia).",
+    "Hacer clases en vídeo abiertas en directo y grabadas alojadas sin coste para enganchar al alumno (similar al modelo de Udemy y Domestika)."
+  ],
+  "decisiones": [
+    "Diseño: Crear gráficos en Canva sin coste destacando el acceso abierto a Nexus Terminal y colocarlos como banners fijos en la portada.",
+    "Estructura web: Integrar un acceso directo a la calculadora de valor intrínseco de Equity Intrinsic dentro de la página de descarga de cada libro gratuito.",
+    "Ventas: Configurar una secuencia automática de correos electrónicos gratuitos para los lectores de los libros del ABC ofreciéndoles probar las señales de Nexus Terminal.",
+    "Redes: Publicar un vídeo corto diario en redes sociales explicando un concepto bursátil de nuestras guías gratuitas y mencionando Nexus Terminal.",
+    "Servicio al alumno: Enviar un mensaje automático de bienvenida en imagen con los pasos exactos para descargar y leer los PDF al instante."
+  ],
+  "frases_disenos": {
+    "hombre": [
+      "Wealth is built in silence",
+      "Master the market, own your time",
+      "Risk nothing, learn everything",
+      "Capital is a sovereign weapon"
+    ],
+    "mujer": [
+      "Designed for financial freedom",
+      "Knowledge is the ultimate asset",
+      "Decode the charts, claim your future",
+      "Intrinsic value over noise"
+    ]
+  },
+  "temas_redes": [
+    "Lunes: Cómo leer tu primer gráfico de bolsa con la Guía de Entrada de Valmont (Promo: Catálogo Gratis)",
+    "Martes: El secreto para calcular el valor real de una acción antes de comprar (Promo: Equity Intrinsic)",
+    "Miércoles: Por qué el 90% pierde dinero y cómo evitarlo con las señales de mercado (Promo: Nexus Terminal)",
+    "Jueves: Análisis paso a paso del libro 'Más allá del ABC' para multiplicar tu capital (Promo: Libros Digitales)",
+    "Viernes: Cómo proteger tu dinero en tiempos de crisis usando estrategias soberanas (Promo: Baluarte Valmont)",
+    "Sábado: Inversión inmobiliaria sin comprar ladrillo explicada simple (Promo: Valmont Realty Blueprint)",
+    "Domingo: Resumen semanal de los mejores conceptos bursátiles para empezar la semana con ventaja (Promo: Valmont & Co.)"
+  ],
+  "servicio_cliente": [
+    "Crear una sección de preguntas frecuentes visual y gratuita dentro de la plataforma para resolver dudas de acceso a los libros y guías al instante.",
+    "Enviar una felicitación y un recurso sorpresa gratuito en PDF a los alumnos que completen la lectura de su primer libro del catálogo."
+  ],
+  "tareas_dueno": [
+    "Revisar y autorizar la conexión técnica de la secuencia de correos automáticos gratuitos para los nuevos registros.",
+    "Grabar un vídeo de bienvenida de 60 segundos para la página principal explicando la misión de educación gratuita de Valmont & Co."
+  ],
+  "fecha": "2026-12-21",
+  "datos": {
+    "productos": 23,
+    "con_pago": 0,
+    "catalogo": [
+      "\"THE VALMONT VANTAGE: Elite Trading Protocol (Free Intro Edition) (Spanish Version)\"",
+      "\"LA VENTAJA VALMONT: Protocolo de trading de élite (Edición introductoria gratuita) (Versión en inglés)\"",
+      "«THE VALMONT GATEWAY: Protocolo de entrada al mercado global (Edición digital en español)» (Introducción gratuita)",
+      "«LA PUERTA DE ENTRADA A VALMONT: Protocolo de acceso al mercado global (Edición digital en inglés)» (Introducción gratuita)",
+      "El Nuevo Yugo: Cuando el poder abandonó al pueblo (versión en inglés) (Edición digital Soberana)",
+      "The New Yoke: When Power Abandoned the People (versión en español) Edición Digital Premier",
+      "\"VALMONT EQUITY ESTATE: Una clase magistral en bienes raíces sintéticos (Edición digital en inglés)\"",
+      "\"LA INICIATIVA VALMONT: Fundamentos del Mercado Global (Edición Digital en Ingles)\"",
+      "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Inglés)\"",
+      "\"THE VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Inglés)\"",
+      "\"THE VALMONT MASTERY: La Iniciación al Mercado Global (Video Masterclass – Versión en Español)\"",
+      "\"EL PROTOCOLO VALMONT REALTY: Inversión Inmobiliaria Estratégica en los Mercados Globales (Masterclass – Edición Digital en Español)\"",
+      "\"LA ASCENDENCIA VALMONT: Protocolo de Trading de Alto Rendimiento (Video Masterclass – Edición en Español)\"",
+      "\"VALMONT VANTAGE: El Protocolo de Trading de Élite (Edición Digital en Español)\"",
+      "\"EL BALUARTE VALMONT: Estrategias Soberanas para la Preservación del Capital (Edición Digital en Español)\"",
+      "\"VALMONT GATEWAY: Protocolo de Iniciación al Mercado Global (Edición digital en español)\"",
+      "\"THE VALMONT REALTY BLUEPRINT: El Protocolo Inmobiliario Líquido (Edición Digital en Español)\"",
+      "\"THE VALMONT INSIDER: Informe de Inteligencia de Mercado (Suscripción Mensual por Correo Electrónico)\"",
+      "\"EL PULSO DE VALMONT: Ejecución Táctica y Acción del Precio (Suscripción mensual por correo electrónico)\"",
+      "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Obra Maestra Digital)\" (Versión en Ingles)",
+      "\"MÁS ALLÁ DEL ABC: Estrategias Avanzadas para Multiplicar Tu Capital (Versión Digital)\" (Versión en Español)",
+      "\"LOS ABC DEL MERCADO DE VALORES (Edición Digital en Inglés)\"",
+      "El ABC del mercado de valores (edición digital en español)"
+    ],
+    "ventas_stripe": {
+      "pedidos_7_dias": 0,
+      "importe_7_dias": 0.0
+    }
+  }
+}
