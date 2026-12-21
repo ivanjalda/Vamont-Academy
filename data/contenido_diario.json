@@ -36,7 +36,8 @@
     "2026-12-19-13",
     "2026-12-19-20",
     "2026-12-20-13",
-    "2026-12-20-20"
+    "2026-12-20-20",
+    "2026-12-21-13"
   ],
   "lessons": [
     13,
@@ -97,7 +98,9 @@
     "the-abcs-of-the-digital-stock-market-english-version",
     "protect-yourself-against-inflation-spanish-version",
     "beyond-the-abcs-advanced-strategies-to-multiply-your-capital-english-version",
-    "learn-about-the-stock-market-course-in-spanish"
+    "learn-about-the-stock-market-course-in-spanish",
+    "the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+    "the-new-yoke-when-power-abandoned-the-people-english-version-digital"
   ],
   "log": [
     {
@@ -595,16 +598,31 @@
       "meta_error": "no encuentro la página de Facebook «Valmont & Co.» con esa llave",
       "threads": "sin llave THREADS_TOKEN",
       "tiktok": "sin llaves de TikTok"
+    },
+    {
+      "slot": "2026-12-21-13",
+      "kind": "video",
+      "estado": "revisada: sale sola en 2 h si no la frenas"
     }
   ],
-  "pending": [],
-  "recent": [
+  "pending": [
     {
-      "id": "2026-12-07-13",
-      "ts": 1796651029.2430413,
-      "key": "video:guide-to-real-estate-on-the-stock-market+real-estate-courses-on-the-stock-market-in-spanish",
-      "hash": "0199c5287bdc49a6"
-    },
+      "id": "2026-12-21-13",
+      "slot": "2026-12-21-13",
+      "kind": "video",
+      "caption": "El Nuevo Yugo: Cuando el poder abandonó al pueblo (edición en español, libro digital) · The New Yoke: When Power Abandoned the People (English Edition, eBook)\n\nAprende a invertir con método · Learn to invest with a method.\nEmpieza gratis: capítulos, Escuela de Mercados y calculadora en valmontco.com\nValmont & Co. · Academia de inversión\n\n#Valmont #Inversiones #Bolsa #EducacionFinanciera #Investing #StockMarket #FinanzasPersonales #ValorIntrinseco",
+      "created": 1797869429.8300922,
+      "key": "video:the-new-yoke-when-power-abandoned-the-people-english-version-digital+the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "summary": "Vídeo del día",
+      "urls": {
+        "video": "https://raw.githubusercontent.com/ivanjalda/Vamont-Academy/redes/redes/2026-12-21-13-video.mp4"
+      },
+      "preview_sent": true,
+      "preview_msg": 125,
+      "publish_at": 1797876637.337946
+    }
+  ],
+  "recent": [
     {
       "id": "2026-12-08-13",
       "ts": 1796744312.5034354,
@@ -754,6 +772,12 @@
       "ts": 1797804994.3372154,
       "key": "leccion:28",
       "hash": "d0bdf07592e785a7"
+    },
+    {
+      "id": "2026-12-21-13",
+      "ts": 1797869434.941919,
+      "key": "video:the-new-yoke-when-power-abandoned-the-people-english-version-digital+the-new-yoke-when-power-abandoned-the-people-spanish-version-digital",
+      "hash": "1ab69961701502c2"
     }
   ]
 }
