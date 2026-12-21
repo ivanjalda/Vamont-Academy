@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "competidores": [
     {
       "id": "morningstar",
@@ -256,6 +256,19 @@
     },
     {
       "fecha": "2026-12-20",
+      "comparados": [
+        "morningstar",
+        "mr-market",
+        "motley-fool"
+      ],
+      "huecos": [
+        "opiniones",
+        "plan_anual",
+        "comunidad"
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
       "comparados": [
         "morningstar",
         "mr-market",

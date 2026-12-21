@@ -1,7 +1,7 @@
 {
-  "fail_notified": "2026-12-02",
-  "notified": "2026-12-20",
-  "date": "2026-12-20",
+  "fail_notified": "2026-12-21",
+  "notified": "2026-12-21",
+  "date": "2026-12-21",
   "log": [
     {
       "date": "2026-12-02",
@@ -280,6 +280,13 @@
       "date": "2026-12-20",
       "nuevo": [],
       "fallo": ""
+    },
+    {
+      "date": "2026-12-21",
+      "nuevo": [
+        "destacado"
+      ],
+      "fallo": "gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.7-flash: HTTP 503 This model is currently experi"
     }
   ],
   "used_topics": [
