@@ -41,6 +41,18 @@ def gemini(prompt):
                     return json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
             except Exception:
                 continue
+    # Relevo gratuito: Groq -> OpenRouter
+    for url, k, model in (("https://api.groq.com/openai/v1/chat/completions", env("GROQ_API_KEY"), "openai/gpt-oss-120b"),
+                          ("https://openrouter.ai/api/v1/chat/completions", env("OPENROUTER_API_KEY"), "meta-llama/llama-3.3-70b-instruct:free")):
+        if not k:
+            continue
+        try:
+            b = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.4}).encode()
+            req = urllib.request.Request(url, data=b, headers={"Content-Type": "application/json", "Authorization": f"Bearer {k}"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())["choices"][0]["message"]["content"]
+        except Exception:
+            continue
     return None
 
 
